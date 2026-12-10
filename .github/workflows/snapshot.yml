@@ -2,6 +2,8 @@ name: snapshot
 # Fetch candles server-side and publish them to GitHub Pages (no commits, so no repo growth
 # and no branch-build limit). Every 10 min during US market hours (Mon-Fri 13-21 UTC), hourly otherwise.
 # Minutes are offset from :00 because GitHub delays or drops scheduled runs at the top of the hour.
+# GitHub never fired the cron for this brand-new repo, so the 'next' job also re-dispatches this workflow
+# on the same cadence using the built-in GITHUB_TOKEN (no stored credential). The cron stays as a backup.
 on:
   schedule:
     - cron: '3-59/10 13-21 * * 1-5'
@@ -39,3 +41,32 @@ jobs:
           path: _site
       - id: deploy
         uses: actions/deploy-pages@v4
+  next:
+    # Self-chain: wait for the next slot, then dispatch this workflow again. GITHUB_TOKEN may trigger
+    # workflow_dispatch runs. Only one waiter at a time; the newest replaces an older one.
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    permissions:
+      actions: write
+    concurrency:
+      group: snapshot-chain
+      cancel-in-progress: true
+    steps:
+      - name: Wait for next slot, then dispatch
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          python3 - <<'PY'
+          import datetime as d, time
+          def slot(t):  # market hours Mon-Fri 13-21 UTC: minute 3,13,..53; otherwise minute 35
+              mk = t.weekday() < 5 and 13 <= t.hour <= 21
+              return t.minute % 10 == 3 if mk else t.minute == 35
+          t = d.datetime.now(d.timezone.utc).replace(second=0, microsecond=0) + d.timedelta(minutes=1)
+          while not slot(t): t += d.timedelta(minutes=1)
+          wait = max(0, (t - d.datetime.now(d.timezone.utc)).total_seconds())
+          print('next run at', t.isoformat(), 'sleeping', int(wait), 's')
+          time.sleep(wait)
+          PY
+          for i in 1 2 3; do gh workflow run snapshot.yml --ref main && exit 0; sleep 20; done
+          exit 1
