@@ -6,9 +6,8 @@ import json, os, sys, time, urllib.request, urllib.error
 
 OUT = os.path.join(os.path.dirname(__file__), '..', 'data')
 UA = {'User-Agent': 'Mozilla/5.0'}  # Yahoo 429s full browser UAs from servers; the short form works
-TICKERS = [  # id, Yahoo symbol, source label
-    ('MSTR', 'MSTR'), ('STRK', 'STRK'), ('SPCX', 'SPCX'), ('TSLA', 'TSLA'), ('AMZN', 'AMZN'),
-    ('STRC', 'STRC'), ('PURR', 'PURR'), ('QQQ', 'QQQ'), ('DXY', 'DX-Y.NYB'), ('GOLD', 'GC=F'),
+TICKERS = [  # id, Yahoo symbol. TSLA/MSTR/AMZN/QQQ/SPCX/GOLD are read live from Binance tokens by the page, so not fetched here.
+    ('STRK', 'STRK'), ('STRC', 'STRC'), ('PURR', 'PURR'), ('DXY', 'DX-Y.NYB'),
     ('SILVER', 'SI=F'), ('VIX', '^VIX'), ('US10Y', '^TNX'), ('US30Y', '^TYX'),
 ]
 # app interval -> (yahoo interval, range, resample factor)
