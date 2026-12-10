@@ -1,9 +1,10 @@
 name: snapshot
 # Fetch candles server-side and publish them to GitHub Pages (no commits, so no repo growth
 # and no branch-build limit). Every 10 min during US market hours (Mon-Fri 13-21 UTC), hourly otherwise.
+# Minutes are offset from :00 because GitHub delays or drops scheduled runs at the top of the hour.
 on:
   schedule:
-    - cron: '*/10 13-21 * * 1-5'
+    - cron: '3-59/10 13-21 * * 1-5'
     - cron: '35 * * * *'
   workflow_dispatch:
 permissions:
