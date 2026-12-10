@@ -1,0 +1,40 @@
+name: snapshot
+# Fetch candles server-side and publish them to GitHub Pages (no commits, so no repo growth
+# and no branch-build limit). Every 10 min during US market hours (Mon-Fri 13-21 UTC), hourly otherwise.
+on:
+  schedule:
+    - cron: '*/10 13-21 * * 1-5'
+    - cron: '35 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch candles
+        run: python3 scripts/fetch.py
+      - name: Build site
+        run: |
+          mkdir -p _site
+          cp -r data _site/data
+          cp index.html _site/index.html
+          touch _site/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
