@@ -30,10 +30,18 @@ jobs:
           python-version: '3.12'
       - name: Fetch candles
         run: python3 scripts/fetch.py
+      - name: Fetch trend + events
+        # Never blocks the price snapshot. FRED_API_KEY is optional (keyless FRED fallbacks are used without it).
+        continue-on-error: true
+        timeout-minutes: 4
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: python3 scripts/macro.py
       - name: Build site
         run: |
           mkdir -p _site
           cp -r data _site/data
+          cp notes/l-notes.json _site/data/l-notes.json 2>/dev/null || true
           cp index.html _site/index.html
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
