@@ -1,0 +1,16 @@
+{
+ "schema": "chart-l-analysis/1",
+ "posts": [
+  {
+   "id": "2026-12-11T00:05:00Z",
+   "posted_at": "2026-12-11T00:05:00Z",
+   "for_date": "2026-12-10",
+   "title": "SAMPLE TEST POST (not real analysis)",
+   "body": "**SAMPLE: this paragraph only tests the page.** The 10-year yield at ==4.93%== and VIX at ==26.23== are made-up placeholders here, with a **bold key point containing ==an orange figure==** inside it.\n\n- **Key point bullet** with figure ==+15 bp==\n- Plain bullet.",
+   "sample": true
+  }
+ ],
+ "events": {},
+ "explanations": {},
+ "updated_at": "2026-12-11T00:55:12Z"
+}
