@@ -10,7 +10,17 @@
    "sample": true
   }
  ],
- "events": {},
+ "events": {
+  "CPI": {
+   "expected": "SAMPLE (test)",
+   "next_expected": "SAMPLE (test)",
+   "take_stocks": "SAMPLE take (test only)",
+   "take_crypto": "SAMPLE take (test only)",
+   "source": "test file, not real data",
+   "updated_at": "2026-12-11T00:56:40Z",
+   "sample": true
+  }
+ },
  "explanations": {},
- "updated_at": "2026-12-11T00:55:12Z"
+ "updated_at": "2026-12-11T00:56:40Z"
 }
