@@ -13,11 +13,13 @@ permissions:
   contents: read
   pages: write
   id-token: write
-concurrency:
-  group: pages
-  cancel-in-progress: false
 jobs:
   snapshot:
+    # Pages-deploy concurrency is on this job only, so a run's 'next' waiter never blocks a manual publish
+    # (e.g. L's notes upload): a new dispatch deploys right away and its own waiter replaces the old one.
+    concurrency:
+      group: pages
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 10
     environment:
