@@ -1,10 +1,29 @@
 {
  "schema": "chart-l-notes/1",
- "status": "awaiting",
- "date": null,
- "published_at": "2026-12-11T00:21:03Z",
+ "status": "sample",
+ "date": "2026-12-11",
+ "summary": "SAMPLE TEST UPLOAD. This is not L's analysis; it checks the upload path and will be removed.",
+ "indicators": {
+  "divergence": {
+   "note": "SAMPLE note for divergence (test only)."
+  },
+  "vix": {
+   "note": "SAMPLE note for VIX (test only).",
+   "explain": "SAMPLE explain text (test only)."
+  },
+  "flows": {
+   "note": "SAMPLE note for flows (test only)."
+  }
+ },
+ "events": {
+  "CPI": {
+   "expected": "SAMPLE (test)",
+   "next_expected": "SAMPLE (test)",
+   "take_stocks": "SAMPLE take (test only).",
+   "take_crypto": "SAMPLE take (test only).",
+   "source": "test file, not real data"
+  }
+ },
  "author": "L",
- "summary": null,
- "indicators": {},
- "events": {}
+ "published_at": "2026-12-11T00:30:51Z"
 }
