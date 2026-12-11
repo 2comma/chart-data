@@ -295,7 +295,20 @@ def treasury_month(ym):
             rows.append({'date': g('NEW_DATE')[:10], 'y3m': float(g('BC_3MONTH')), 'y2': float(g('BC_2YEAR')), 'y10': float(g('BC_10YEAR')), 'y30': float(g('BC_30YEAR'))})
         except Exception: pass
     return rows
+def yields_fred():
+    start = (NOW.date() - dt.timedelta(days=75)).isoformat()
+    cols = {}
+    for k, sid in (('y3m', 'DGS3MO'), ('y2', 'DGS2'), ('y10', 'DGS10'), ('y30', 'DGS30')):
+        for d, v in fred_series(sid, start)[0]: cols.setdefault(d, {})[k] = v
+    return [dict(date=d, **v) for d, v in sorted(cols.items()) if len(v) == 4]
+
 def yields():
+    try: return yields_from(treasury_rows(), 'U.S. Treasury Daily Par Yield Curve Rates (home.treasury.gov XML)')
+    except Exception as e:
+        log('Treasury failed, FRED backup', e)
+        return yields_from(yields_fred(), 'FRED DGS3MO/DGS2/DGS10/DGS30 (Treasury constant-maturity, backup source)')
+
+def treasury_rows():
     rows = []
     d = NOW.date().replace(day=1)
     for k in range(3):  # this month + two before (for 1-month change)
@@ -303,11 +316,15 @@ def yields():
         rows += treasury_month('%04d%02d' % (m // 12, m % 12 + 1))
     rows.sort(key=lambda r: r['date'])
     if not rows: raise ValueError('no Treasury rows')
+    return rows
+
+def yields_from(rows, src):
+    if not rows: raise ValueError('no yield rows')
     last, prev = rows[-1], rows[-2] if len(rows) > 1 else None
     ld = dt.date.fromisoformat(last['date'])
     m1 = next((r for r in reversed(rows) if dt.date.fromisoformat(r['date']) <= ld - dt.timedelta(days=30)), None)
     def ch(a, b): return None if b is None else rnd(a - b, 2)
-    out = {'date': last['date'], 'source': 'U.S. Treasury Daily Par Yield Curve Rates (home.treasury.gov XML)', 'as_of': iso(), 'tenors': {}}
+    out = {'date': last['date'], 'source': src, 'as_of': iso(), 'tenors': {}}
     for k, lab in (('y3m', '3M'), ('y2', '2Y'), ('y10', '10Y'), ('y30', '30Y')):
         out['tenors'][lab] = {'value': last[k], 'ch_1d': ch(last[k], prev and prev[k]), 'ch_1m': ch(last[k], m1 and m1[k])}
     out['spread_10y_2y'] = rnd(last['y10'] - last['y2'], 2)
@@ -446,9 +463,20 @@ def bls(series):
     if not any(out.values()): raise ValueError('BLS returned no data')
     return out, 'BLS Public Data API v1'
 
-FRED_EQUIV = {'CUSR0000SA0': 'CPIAUCSL', 'CUUR0000SA0': 'CPIAUCNS', 'WPSFD4': 'PPIFIS', 'WPUFD4': None, 'CES0000000001': 'PAYEMS', 'LNS14000000': 'UNRATE'}
+FRED_EQUIV = {'CUSR0000SA0': 'CPIAUCSL', 'CUUR0000SA0': 'CPIAUCNS', 'WPSFD4': 'PPIFIS', 'WPUFD4': 'PPIFID', 'CES0000000001': 'PAYEMS', 'LNS14000000': 'UNRATE'}
+def fred_macro():
+    data = {}
+    for s, f in FRED_EQUIV.items():
+        rows, _ = fred_series(f, (NOW.date() - dt.timedelta(days=800)).isoformat())
+        data[s] = {r[0][:7]: [r[1], None] for r in rows}
+    return data
+
 def macro_series(old_cache):
-    """BLS v1 allows ~25 queries/day per IP, so refresh at most every 3 h or right after a scheduled release; else reuse."""
+    """With FRED_API_KEY: FRED API every run (same BLS figures, no daily cap). Without it: BLS v1 (~25 queries/day per IP),
+    refreshed at most every 3 h or right after a scheduled release, with keyless FRED as the fallback."""
+    if FRED_KEY:
+        try: return fred_macro(), 'FRED API (BLS series: CPIAUCSL, CPIAUCNS, PPIFIS, PPIFID, PAYEMS, UNRATE)', int(NOW.timestamp())
+        except Exception as e: log('FRED macro failed, trying BLS', e)
     ser = list(FRED_EQUIV)
     oc = old_cache or {}
     age = NOW.timestamp() - (oc.get('fetched') or 0)
@@ -461,10 +489,9 @@ def macro_series(old_cache):
         log('BLS failed, trying FRED', e)
     data = {}
     for s, f in FRED_EQUIV.items():
-        if not f: continue
         try:
             rows, _ = fred_series(f, (NOW.date() - dt.timedelta(days=800)).isoformat())
-            data[s] = {r[0][:7]: [r[1], False] for r in rows}
+            data[s] = {r[0][:7]: [r[1], None] for r in rows}
         except Exception as e:
             log('FRED', f, e)
     if not data:
@@ -589,7 +616,7 @@ def events(old):
                 v, txt = stat_block(kind, data, ym)
                 pv, ptxt = stat_block(kind, data, ym_add(ym, -1))
                 ev.update({'period': ym_name(ym), 'actual': txt, 'actual_values': v, 'previous': ptxt, 'previous_values': pv, 'previous_period': ym_name(ym_add(ym, -1)),
-                           'preliminary': bool(series[ym][1]), 'data_source': dsrc, 'data_fetched': iso(dt.datetime.fromtimestamp(dfetched, UTC)) if dfetched else None})
+                           'preliminary': series[ym][1], 'data_source': dsrc, 'data_fetched': iso(dt.datetime.fromtimestamp(dfetched, UTC)) if dfetched else None})
                 ev['date'] = done[-1] if done else None
                 ev['datetime'] = et_iso(done[-1], 8, 30) if done else None
                 ev['next_period'] = ym_name(ym_add(ym, 1))
