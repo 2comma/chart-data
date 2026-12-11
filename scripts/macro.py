@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """Trend + Events data for /chart/trend/ and /chart/events/ (same-origin JSON, so the pages work on networks that
 only allow 2comma.github.io). Writes data/trend.json and data/events.json. Every value carries its source and as_of;
-anything that cannot be fetched is null with a 'reason', never a guess. L's notes (notes/l-notes.json, committed by L's
-publish script) are copied to data/l-notes.json unchanged.
+anything that cannot be fetched is null with a 'reason', never a guess. L's notes (notes/*.json, committed by the publish script) are copied to data/ unchanged.
 
 Optional env FRED_API_KEY (Actions secret of the same name): used for FRED API calls when set; without it the
 keyless fredgraph.csv download and the FRED release-calendar page are used instead."""
@@ -658,9 +657,11 @@ def main():
         log('FAIL events', e); ev = old_e or {'generated': iso(), 'events': []}
     ev['log'] = LOG[:]
     json.dump(ev, open(os.path.join(OUT, 'events.json'), 'w'), separators=(',', ':'))
-    # L's notes live in notes/l-notes.json (tracked; data/ is build output). Publish them next to the data.
-    src = os.path.join(os.path.dirname(__file__), '..', 'notes', 'l-notes.json')
-    if os.path.exists(src): open(os.path.join(OUT, 'l-notes.json'), 'w').write(open(src).read())
+    # L's published notes live in notes/*.json (tracked; data/ is build output). Copy them next to the data.
+    nd = os.path.join(os.path.dirname(__file__), '..', 'notes')
+    if os.path.isdir(nd):
+        for f in os.listdir(nd):
+            if f.endswith('.json'): open(os.path.join(OUT, f), 'w').write(open(os.path.join(nd, f)).read())
     print('trend:', {k: (v.get('ok') if isinstance(v, dict) else v) for k, v in trend.items() if k not in ('log',)})
     print('events:', [(e.get('type'), e.get('actual'), e.get('next_date')) for e in ev.get('events', [])])
 
