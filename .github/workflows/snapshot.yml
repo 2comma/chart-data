@@ -43,7 +43,7 @@ jobs:
         run: |
           mkdir -p _site
           cp -r data _site/data
-          cp notes/l-notes.json _site/data/l-notes.json 2>/dev/null || true
+          cp notes/*.json _site/data/ 2>/dev/null || true
           cp index.html _site/index.html
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
