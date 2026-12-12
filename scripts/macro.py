@@ -202,6 +202,117 @@ def fear_greed():
             'bands_observed': sorted([{'class': c, 'min': b[0], 'max': b[1]} for c, b in bands.items()], key=lambda x: x['min']),
             'source': 'alternative.me Crypto Fear & Greed Index (api.alternative.me/fng)', 'as_of': iso()}
 
+# ---------------------------------------------------------------- Market Sentiment AI (card on /chart/trend/)
+def _sub(name, fn, old):
+    """One metric of the sentiment card; on failure keep the last good value (stale) or null with a reason."""
+    try:
+        v = fn(); v['ok'] = True; return v
+    except Exception as e:
+        log('FAIL sentiment.' + name, repr(e)[:300])
+        o = (old or {}).get(name) or {}
+        if o.get('ok'):
+            o = dict(o); o['stale'] = True; o['stale_reason'] = 'latest fetch failed: %s' % str(e)[:160]; return o
+        return {'ok': False, 'value': None, 'reason': 'fetch failed: %s' % str(e)[:200]}
+
+def tradfi_fng():
+    d = jget('https://production.dataviz.cnn.io/index/fearandgreed/graphdata',
+             headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36',
+                      'Accept': 'application/json', 'Referer': 'https://www.cnn.com/markets/fear-and-greed'})['fear_and_greed']
+    s = float(d['score'])
+    return {'value': int(round(s)), 'score': rnd(s, 2), 'class': str(d['rating']).title(), 'prev_close': rnd(d.get('previous_close'), 1),
+            'prev_1w': rnd(d.get('previous_1_week'), 1), 'date': str(d.get('timestamp', ''))[:10],
+            'source': 'CNN Fear & Greed Index (production.dataviz.cnn.io)', 'as_of': iso()}
+
+def funding_rate():
+    try:
+        x = jget('https://www.okx.com/api/v5/public/funding-rate?instId=BTC-USDT-SWAP')['data'][0]
+        return {'value': rnd(float(x['fundingRate']) * 100, 5), 'interval_h': 8, 'next_funding': iso(dt.datetime.fromtimestamp(int(x['fundingTime']) / 1000, UTC)),
+                'source': 'OKX BTC-USDT-SWAP funding rate, current 8h period (okx.com/api/v5/public/funding-rate)', 'as_of': iso()}
+    except Exception as e:
+        log('okx funding failed, trying Hyperliquid', repr(e)[:200])
+    m, c = json.loads(http('https://api.hyperliquid.xyz/info', data=b'{"type":"metaAndAssetCtxs"}', headers={'Content-Type': 'application/json'}))
+    i = [u['name'] for u in m['universe']].index('BTC')
+    return {'value': rnd(float(c[i]['funding']) * 8 * 100, 5), 'interval_h': 8, 'note': 'Hyperliquid hourly rate x 8 (8h-equivalent)',
+            'source': 'Hyperliquid BTC perp funding (api.hyperliquid.xyz metaAndAssetCtxs)', 'as_of': iso()}
+
+def crypto_global():
+    errs = []
+    try:
+        d = jget('https://api.coingecko.com/api/v3/global')['data']
+        return {'btc_dominance': rnd(d['market_cap_percentage']['btc'], 2), 'total_mcap_usd': d['total_market_cap']['usd'],
+                'total_mcap_24h_pct': rnd(d['market_cap_change_percentage_24h_usd'], 2), 'source': 'CoinGecko /api/v3/global', 'as_of': iso()}
+    except Exception as e: errs.append(str(e)[:120])
+    try:
+        d = jget('https://api.coinpaprika.com/v1/global')
+        return {'btc_dominance': rnd(float(d['bitcoin_dominance_percentage']), 2), 'total_mcap_usd': d['market_cap_usd'],
+                'total_mcap_24h_pct': rnd(float(d['market_cap_change_24h']), 2), 'source': 'CoinPaprika /v1/global (CoinGecko unavailable)', 'as_of': iso()}
+    except Exception as e: errs.append(str(e)[:120])
+    d = jget('https://api.coinlore.net/api/global/')[0]
+    if errs: log('crypto_global fallbacks:', errs)
+    return {'btc_dominance': rnd(float(d['btc_d']), 2), 'total_mcap_usd': d['total_mcap'], 'total_mcap_24h_pct': rnd(float(d['mcap_change']), 2),
+            'source': 'CoinLore /api/global (CoinGecko and CoinPaprika unavailable)', 'as_of': iso()}
+
+def btc_4h():
+    """BTC 4H closed candles: RSI 14 (Wilder) and quote volume of the last 6 bars (24h) vs the 6 before. Price = live last trade."""
+    try:
+        k = jget('https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=4h&limit=300')
+        bars = [(int(r[0]) // 1000, float(r[4]), float(r[7]), int(r[6]) // 1000) for r in k]
+        src = 'Binance spot BTCUSDT 4H (data-api.binance.vision)'
+    except Exception as e:
+        log('binance 4h failed, trying OKX', repr(e)[:200])
+        k = jget('https://www.okx.com/api/v5/market/candles?instId=BTC-USDT&bar=4H&limit=300')['data'][::-1]
+        bars = [(int(r[0]) // 1000, float(r[4]), float(r[7]), int(r[0]) // 1000 + 4 * 3600 - 1) for r in k]
+        src = 'OKX spot BTC-USDT 4H (okx.com/api/v5/market/candles)'
+    price = bars[-1][1]
+    closed = [b for b in bars if b[3] < NOW.timestamp()]
+    rsi = wilder_rsi([b[1] for b in closed])[-1]
+    rec = sum(b[2] for b in closed[-6:]); pri = sum(b[2] for b in closed[-12:-6])
+    return {'price': rnd(price, 2), 'rsi': rnd(rsi, 1), 'rsi_bar': iso(dt.datetime.fromtimestamp(closed[-1][0], UTC)),
+            'vol_recent_usd': rnd(rec, 0), 'vol_prior_usd': rnd(pri, 0), 'volume_trend_pct': rnd((rec / pri - 1) * 100, 1) if pri else None,
+            'vol_window': 'last 6 closed 4H bars (24h) vs the 6 before', 'source': src, 'as_of': iso()}
+
+def sentiment(trend, old):
+    o = (old or {}).get('sentiment') or {}
+    s = {'tradfi_fg': _sub('tradfi_fg', tradfi_fng, o), 'funding': _sub('funding', funding_rate, o),
+         'global': _sub('global', crypto_global, o), 'btc_4h': _sub('btc_4h', btc_4h, o)}
+    fg = trend.get('fear_greed') or {}
+    s['crypto_fg'] = {'ok': bool(fg.get('ok')), 'value': fg.get('value'), 'class': fg.get('class'), 'date': fg.get('date'), 'source': fg.get('source')}
+    s['summary'] = sentiment_summary(s)
+    s['as_of'] = iso()
+    if not any(v.get('ok') for k, v in s.items() if isinstance(v, dict) and k != 'summary'): raise RuntimeError('every sentiment source failed')
+    return s
+
+def sentiment_summary(s):
+    """Plain rule-based read of the numbers (no model call); the page shows it as the terminal line."""
+    b, f, c, t, g = s['btc_4h'], s['funding'], s['crypto_fg'], s['tradfi_fg'], s['global']
+    parts, score = [], 0
+    if b.get('ok') and b.get('price'): parts.append('BTC trading at $%s.' % format(int(round(b['price'])), ','))
+    if f.get('ok') and f.get('value') is not None:
+        fr = f['value']
+        side = 'longs paying shorts' if fr > 0 else 'shorts paying longs' if fr < 0 else 'flat'
+        heat = ' (crowded longs)' if fr >= 0.03 else ' (heavy shorting)' if fr <= -0.01 else ''
+        parts.append('Funding %+.4f%%, %s%s.' % (fr, side, heat))
+        score += -1 if fr >= 0.03 else 1 if fr <= -0.01 else 0
+    if c.get('ok') and c.get('value') is not None:
+        x = 'Crypto Fear/Greed %d (%s)' % (c['value'], c['class'])
+        if t.get('ok') and t.get('value') is not None: x += ', TradFi %d (%s)' % (t['value'], t['class'])
+        parts.append(x + '.')
+        score += 1 if c['value'] <= 20 else -1 if c['value'] >= 80 else 0
+    if b.get('ok') and b.get('rsi') is not None:
+        r = b['rsi']
+        z = 'overbought' if r >= 70 else 'oversold' if r <= 30 else 'bullish momentum' if r >= 55 else 'bearish momentum' if r <= 45 else 'neutral momentum'
+        parts.append('4H RSI %.1f, %s.' % (r, z))
+        score += 1 if r >= 55 and r < 70 else -1 if r > 30 and r <= 45 else 0
+    if b.get('ok') and b.get('volume_trend_pct') is not None:
+        v = b['volume_trend_pct']
+        parts.append('Volume %+d%% vs the prior 24h%s.' % (round(v), ', participation fading' if v <= -20 else ', participation rising' if v >= 20 else ''))
+    if g.get('ok') and g.get('total_mcap_24h_pct') is not None:
+        m = g['total_mcap_24h_pct']; score += 1 if m >= 1 else -1 if m <= -1 else 0
+    bias = 'Bullish' if score >= 2 else 'Bearish' if score <= -2 else 'Lean bullish' if score == 1 else 'Lean bearish' if score == -1 else 'Neutral'
+    if parts: parts.append('Bias: %s.' % bias)
+    return {'text': ' '.join(parts), 'bias': bias, 'score': score,
+            'method': 'Rule-based from the numbers above: +1 each for extreme crypto fear (<=20), heavy shorting (funding <=-0.01%), 4H RSI 55-70, total market cap >=+1% 24h; -1 each for the opposites (greed >=80, funding >=0.03%, RSI 30-45, mcap <=-1%). Not investment advice.'}
+
 # ---------------------------------------------------------------- Halving cycle
 HALVING_HEIGHTS = [210000, 420000, 630000, 840000]
 def halving(old):
@@ -648,6 +759,7 @@ def main():
     trend['yields'] = safe('yields', yields, old_t)
     trend['liquidity'] = safe('liquidity', liquidity, old_t)
     trend['flows'] = safe('flows', flows, old_t)
+    trend['sentiment'] = safe('sentiment', lambda: sentiment(trend, old_t), old_t)
     trend['log'] = LOG[:]
     json.dump(trend, open(os.path.join(OUT, 'trend.json'), 'w'), separators=(',', ':'))
     old_e = load_old('events.json') or {}
