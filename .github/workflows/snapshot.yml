@@ -39,6 +39,11 @@ jobs:
         env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         run: python3 scripts/macro.py
+      - name: AI panel (levels, signals, estimated liquidation map)
+        # Never blocks the price snapshot; each ticker/endpoint is isolated inside the script too.
+        continue-on-error: true
+        timeout-minutes: 5
+        run: python3 scripts/ai_panel.py
       - name: Build site
         run: |
           mkdir -p _site
