@@ -306,7 +306,7 @@ def sentiment_summary(s):
         score += 1 if r >= 55 and r < 70 else -1 if r > 30 and r <= 45 else 0
     if b.get('ok') and b.get('volume_trend_pct') is not None:
         v = b['volume_trend_pct']
-        parts.append('Volume %+d%% vs the prior 24h%s.' % (round(v), ', participation fading' if v <= -20 else ', participation rising' if v >= 20 else ''))
+        parts.append('Volume %+d%% vs the prior 24h%s.' % (round(v), ', participation fading' if v <= -10 else ', participation rising' if v >= 10 else ''))
     if g.get('ok') and g.get('total_mcap_24h_pct') is not None:
         m = g['total_mcap_24h_pct']; score += 1 if m >= 1 else -1 if m <= -1 else 0
     bias = 'Bullish' if score >= 2 else 'Bearish' if score <= -2 else 'Lean bullish' if score == 1 else 'Lean bearish' if score == -1 else 'Neutral'
