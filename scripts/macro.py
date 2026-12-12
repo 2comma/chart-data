@@ -268,6 +268,7 @@ def btc_4h():
     rsi = wilder_rsi([b[1] for b in closed])[-1]
     rec = sum(b[2] for b in closed[-6:]); pri = sum(b[2] for b in closed[-12:-6])
     return {'price': rnd(price, 2), 'rsi': rnd(rsi, 1), 'rsi_bar': iso(dt.datetime.fromtimestamp(closed[-1][0], UTC)),
+            'chg_24h_pct': rnd((closed[-1][1] / closed[-7][1] - 1) * 100, 2) if len(closed) > 7 else None,
             'vol_recent_usd': rnd(rec, 0), 'vol_prior_usd': rnd(pri, 0), 'volume_trend_pct': rnd((rec / pri - 1) * 100, 1) if pri else None,
             'vol_window': 'last 6 closed 4H bars (24h) vs the 6 before', 'source': src, 'as_of': iso()}
 
