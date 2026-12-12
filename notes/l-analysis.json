@@ -2,10 +2,10 @@
  "schema": "chart-l-analysis/1",
  "posts": [
   {
-   "id": "2026-12-12T00:16:49Z",
-   "posted_at": "2026-12-12T00:16:49Z",
+   "id": "2026-12-12T00:43:22Z",
+   "posted_at": "2026-12-12T00:43:22Z",
    "for_date": "2026-12-11",
-   "body": "**A quiet Friday after Thursday's selloff, but traders now expect another Fed hike.** The S&P 500 rose ==0.28%== to ==7,066.17==, and the Nasdaq 100 gained ==1.28%== as chipmakers bounced (the Philadelphia chip index rose ==4.24%==) while energy stocks fell about ==4.8%==. It was not enough to save the week: the S&P 500 finished ==3.16%== lower than last Friday. Bitcoin barely moved, closing the day at ==46,941== (==+0.1%==).\n\n**Fear eased in stocks but not in crypto.** The VIX, Wall Street's \"fear gauge\" for expected stock swings, fell from ==26.23== to ==23.25==, back under 25 after one day above it. Crypto's Fear & Greed index (a 0–100 crowd-mood score) is still at ==7==, deep in \"Extreme Fear\" and close to its one-year low of ==5==.\n\n**What's next.** On betting market Polymarket, the chance of another quarter-point Fed hike on January 26–27 rose to ==74.5%==, up from ==64.5%== a day earlier. Next comes November PPI (wholesale prices) on Tuesday 12-15 at 8:30 AM ET. Economists expect ==-0.2%== for the month and ==+0.2%== excluding food and energy (Morningstar). This is an expectation, not a call: a hotter number would back up the hike bets and likely keep pressure on both stocks and crypto, while a cooler one could lower the odds and give fearful markets room to bounce. November retail sales follow on Wednesday 12-16.\n\n**What could be wrong:** one calm day after a big drop often just means a pause, and extreme fear can last for weeks before a real bottom."
+   "body": "**A quiet Friday after Thursday's selloff, but traders now expect another Fed hike.** The S&P 500 rose ==0.28%== to ==7,066.17==, and the Nasdaq 100 gained ==1.28%== as chipmakers bounced (the Philadelphia chip index rose ==4.24%==) while energy stocks fell about ==4.8%==. It was not enough to save the week: the S&P 500 finished ==3.16%== lower than last Friday. Bitcoin barely moved, closing the day at ==46,941== (==+0.1%==). Treasury yields eased: the 10-year fell ==0.05== points to ==4.88%== and the 2-year to ==4.74%==.\n\n**Fear eased in stocks but not in crypto.** The VIX, Wall Street's \"fear gauge\" for expected stock swings, fell from ==26.23== to ==23.25==, back under 25 after one day above it. Crypto's Fear & Greed index (a 0–100 crowd-mood score) is still at ==7==, deep in \"Extreme Fear\" and close to its one-year low of ==5==. Bitcoin's RSI (a 0–100 momentum gauge; under 30 means heavily sold) sits at ==30.1==, with no sign yet of momentum turning up.\n\n**What's next.** On betting market Polymarket, the chance of another quarter-point Fed hike on January 26–27 rose to ==74.5%==, up from ==64.5%== a day earlier. Next comes November PPI (wholesale prices) on Tuesday 12-15 at 8:30 AM ET. The TradingView calendar's consensus is ==-0.1%== for the month and ==+0.2%== excluding food and energy (Morningstar's survey has ==-0.2%==). This is an expectation, not a call: **a hotter number would back up the hike bets and likely keep pressure on both stocks and crypto**, while a cooler one could lower the odds and give fearful markets room to bounce. November retail sales follow on Wednesday 12-16.\n\n**What could be wrong:** one calm day after a big drop often just means a pause, and extreme fear can last for weeks before a real bottom."
   },
   {
    "id": "2026-12-11T02:21:56Z",
@@ -16,5 +16,5 @@
  ],
  "events": {},
  "explanations": {},
- "updated_at": "2026-12-12T00:16:50Z"
+ "updated_at": "2026-12-12T00:43:22Z"
 }
