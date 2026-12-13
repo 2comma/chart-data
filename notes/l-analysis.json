@@ -2,6 +2,13 @@
  "schema": "chart-l-analysis/1",
  "posts": [
   {
+   "id": "2026-12-13T00:43:25Z",
+   "posted_at": "2026-12-13T00:43:25Z",
+   "for_date": "2026-12-12",
+   "title": "Macro read for Dec 12",
+   "body": "**A small crypto bounce on a quiet Saturday.** US stock markets were closed, so Friday's numbers still stand: the S&P 500 at ==7,066.17== and the VIX, Wall Street's \"fear gauge,\" at ==23.25==. Bitcoin closed the UTC day near ==47,600==, up about ==1.4%==, and Ether rose about ==0.6%== to ==1,457.50==. Solana slipped about ==0.4%==. No new economic data came out.\n\n**Mood is still extremely fearful.** Crypto's Fear & Greed index (a 0–100 crowd-mood score) sits at ==7==, with a 7-day average of ==6==, near its one-year low of ==5==. CNN's stock-market version reads ==24==, also \"Extreme Fear.\" Bitcoin's RSI (a 0–100 momentum gauge; under 30 means heavily sold) is ==32.1==, and the chart shows no divergence (no sign that selling pressure is fading while price falls). Stablecoins, the \"cash\" waiting on crypto exchanges, total about ==$280.9 billion==: up ==0.7%== this week but down ==2.4%== over 30 days, so **fresh money is not flowing in yet**.\n\n**What's next.** Polymarket still prices a ==74.5%== chance of another quarter-point Fed hike on January 26–27, unchanged from Friday. November PPI (wholesale prices) comes Tuesday 12-15 at 8:30 AM ET; the TradingView calendar consensus is ==-0.1%== for the month and ==+0.2%== excluding food and energy, both below October's ==+0.3%==. **A hotter print would support the hike bets and likely weigh on stocks and crypto**, while a cooler one could ease them. November retail sales follow Wednesday 12-16.\n\n**What could be wrong:** weekend crypto moves happen on thin trading and often reverse when stocks reopen Monday, and extreme fear can last for weeks before a real bottom."
+  },
+  {
    "id": "2026-12-12T00:43:22Z",
    "posted_at": "2026-12-12T00:43:22Z",
    "for_date": "2026-12-11",
@@ -16,5 +23,5 @@
  ],
  "events": {},
  "explanations": {},
- "updated_at": "2026-12-12T00:43:22Z"
+ "updated_at": "2026-12-13T00:43:25Z"
 }
