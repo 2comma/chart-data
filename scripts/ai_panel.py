@@ -21,6 +21,7 @@ CRYPTO = [('BTC', 'Bitcoin', 'BTCUSDT'), ('HYPE', 'Hyperliquid', 'HYPEUSDT'), ('
 # id, name, source, symbol, fmt ('y' = yield in %)
 OTHER = [('MSTR', 'Strategy', 'yahoo', 'MSTR', ''), ('STRK', 'Strategy Strike preferred', 'yahoo', 'STRK', ''),
          ('SPCX', 'SpaceX', 'yahoo', 'SPCX', ''), ('TSLA', 'Tesla', 'yahoo', 'TSLA', ''), ('AMZN', 'Amazon', 'yahoo', 'AMZN', ''),
+         ('ORCL', 'Oracle', 'yahoo', 'ORCL', ''),
          ('STRC', 'Strategy Stretch preferred', 'yahoo', 'STRC', ''), ('PURR', 'Hyperliquid Strategies', 'yahoo', 'PURR', ''),
          ('DXY', 'US Dollar Index', 'yahoo', 'DX-Y.NYB', 'pts'), ('QQQ', 'Invesco QQQ', 'yahoo', 'QQQ', ''),
          ('GOLD', 'Gold (COMEX futures)', 'yahoo', 'GC=F', ''), ('SILVER', 'Silver futures', 'yahoo', 'SI=F', ''),
