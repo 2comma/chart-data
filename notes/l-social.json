@@ -1,5 +1,40 @@
 {
  "schema": "chart-l-social/1",
- "posts": [],
- "updated_at": "2026-12-15T23:57:57Z"
+ "posts": [
+  {
+   "id": "2026-12-16T05:15:53Z",
+   "posted_at": "2026-12-16T05:15:53Z",
+   "slot": "2026-12-15-pm",
+   "title": "Influencer tracking for Tue, Dec 15, 2026 · PM",
+   "intro": "**PM creator check, Dec 15.** Bitcoin about ==$45,000== (MEXC $45,013 at 21:20 PT).",
+   "notes": [
+    {
+     "slug": "meetkevin",
+     "name": "Meet Kevin",
+     "body": "- **QQQ**: \"It is another 630 bounce. Basically within 63 cents over here we get another 630 bounce\" (stream). \"we've got a good 6:30 support and that's usually where the buyers show up. We usually only get down to about 6:07 when we get massive liquidations.\"\n- **NVDA**: \"it doesn't seem to care about any of these lines right here. Next stop, ==108== at this rate.\"\n- On the debt-driven selling: there are opportunities to buy once the highly indebted sellers are out of the way."
+    },
+    {
+     "slug": "themoon",
+     "name": "The Moon (Carl)",
+     "body": "- Worst case for Bitcoin: \"My range is ==32 to 39== worst case scenario.\"\n- \"either rally to the golden pocket up now, that's placed at ==55 K==, or we go down to ==38 39== first and then go up to 55 K.\"\n- Balance price \"currently situated at ==$32,000==\", or \"between 32 to 35 grand depending on which software platform\".\n- **S&P 500**: bearish trend \"further confirmed if you move below ==6,875==\"; losing 6,800 points points toward \"the 6,400 territories\"; MRI support at ==6,238==.\n- **DXY**: if the dollar goes \"into the 109s\" and breaks its bull flag, Bitcoin goes \"into the 32 to 39 range\"; if the DXY is rejected, Bitcoin goes \"back into the mid-50s\".\n- Says he is \"buying like a maniac in every dip\"."
+    },
+    {
+     "slug": "ikagi",
+     "name": "Ikagi Academy",
+     "body": "- **Joe (CryptoSays) on X**: \"Back down to the bottom of the range it is, either way is the best option to bid right now. We won't see lows until we break ==43K==, and we won't see big moves until we break ==49K==.\" Also: \"Longs from 43K fully protected now.\"\n- Joe's 12-13 stream \"Bitcoin After the Fed: Was $40,800 the Bottom?\" (captions now available): \"I'm not ready to call 40,000 the final low\"; \"A daily close above ==49 150==, it's going to kill the bearish pattern\".\n- His scenarios for 12-14 to 12-18: stay in the ==45-49== range (40%); a daily close below the neckline near ==46,000== activates the downside case (35%), with 43K then 40K next; upside case 25%, killed by a daily close above ==$49,000==. Below 40K his model has \"a possible bottom zone between ==38 and 39==\". Options-implied range for the Dec 18 expiry: ==44 to 51==."
+    },
+    {
+     "slug": "asklivermore",
+     "name": "AskLivermore",
+     "body": "- \"The Nasdaq and the Dow just became negative for the year. The S&P 500 is ~0.5% away from turning negative for the year as well.\" \"Buy low, scale - into quality names.\"\n- Markets could \"come down closer to its 200-weekly moving average which is always possible as it's a magnet for corrections.\" \"We want to stay net long, but in the right names.\"\n- Expects \"more of a drag / long process to bottom rather than a V-shape recovery.\"\n- No changes to his Core or 10X portfolio sheet."
+    },
+    {
+     "slug": "bencowen",
+     "name": "Benjamin Cowen",
+     "body": "- \"Bitcoin: Dubious Speculation\" (now public): \"Bitcoin's currently trading at around ==$47,000==.\" He says it is still trading below the realized price.\n- \"If you look at the on-chain risk, it's currently ==0.09==\".\n- S&P \"around 7,000\", with the 200-week moving average \"another 17% down\"; the dollar is \"almost\" at \"the ==106 to 107== level\".\n- Ethereum is \"getting weekly closes below a multi-year support level\"; he expects \"a slow drift down\" into the end of the year unless it reclaims that level."
+    }
+   ]
+  }
+ ],
+ "updated_at": "2026-12-16T05:15:53Z"
 }
