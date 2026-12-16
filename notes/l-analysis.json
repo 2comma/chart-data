@@ -2,6 +2,13 @@
  "schema": "chart-l-analysis/1",
  "posts": [
   {
+   "id": "2026-12-16T00:17:12Z",
+   "posted_at": "2026-12-16T00:17:12Z",
+   "for_date": "2026-12-15",
+   "title": "Macro read for Tue, Dec 15, 2026",
+   "body": "**Wholesale inflation looked soft on the surface but ran hot underneath.** November's Producer Price Index (PPI, the prices businesses get for what they sell) fell ==0.1%== for the month, close to forecasts (Reuters poll ==-0.2%==, Dow Jones poll ==-0.1%==), and the yearly rate cooled to ==5.7%== from ==6.3%== (BLS, via CNBC and Reuters). But a cheaper-gasoline drop did most of that work: \"core\" PPI, which leaves out food and energy, rose ==0.4%== against a ==0.2%== forecast. Reuters said the report reinforced expectations of another Fed rate hike next month.\n\n**Stocks and crypto both kept falling.** The S&P 500 fell ==1.30%== to ==6,893.46==, its lowest close since April (Reuters), with all 11 sectors down and energy the weakest; the Nasdaq 100 fell ==0.86%==. Oracle jumped about ==10%== on earnings, but Nvidia fell about ==3.5%== (Reuters). The VIX, Wall Street's \"fear gauge,\" rose to ==25.40== (Yahoo), its highest close since Dec 10. Bitcoin fell ==3.14%== to ==44,281== on the UTC daily close (MEXC), and its daily RSI (a 0–100 momentum gauge; under 30 means heavily sold) is now ==27.5==. Crypto's Fear & Greed index (a 0–100 crowd-mood score) reads ==6== (alternative.me), still Extreme Fear. The 10-year Treasury yield slipped about ==2 bp== (bp = basis point, 0.01%) to ==4.84%== (MetaCap market wrap).\n\n**What's next.** November retail sales come out Wednesday 12-16 at 8:30 AM ET; economists expect ==0.0%== after ==+0.2%== in October (Wall Street Journal survey, via Morningstar). The next Fed decision is January 26–27: betting market Polymarket gives a ==78.5%== chance of another 25 bp hike, unchanged from a day earlier (gamma-api). Expectation, not a call: strong spending would add to hike worries and could press stocks and crypto further; a weak number could ease hike odds but also feed growth fears.\n\n**What could be wrong:** markets this fearful can snap back hard on little news, so a soft retail number or a quiet Fed could spark a sharp bounce; on the other side, extreme fear can last for weeks before a bottom forms."
+  },
+  {
    "id": "2026-12-15T00:43:09Z",
    "posted_at": "2026-12-15T00:43:09Z",
    "for_date": "2026-12-14",
@@ -37,5 +44,5 @@
  ],
  "events": {},
  "explanations": {},
- "updated_at": "2026-12-15T00:43:09Z"
+ "updated_at": "2026-12-16T00:17:12Z"
 }
