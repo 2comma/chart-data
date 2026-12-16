@@ -2,6 +2,40 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2026-12-16T17:22:01Z",
+   "posted_at": "2026-12-16T17:22:01Z",
+   "slot": "2026-12-16-am",
+   "title": "Influencer tracking for Wed, Dec 16, 2026 · AM",
+   "intro": "**AM creator check.** ==BTC 42,950== on MEXC at 09:19 PT, down from about 45,000 last evening. New from The Moon, Mango Research, Ikagi/CryptoSays, AskLivermore and a panel on the Benjamin Cowen channel.",
+   "notes": [
+    {
+     "slug": "themoon",
+     "name": "The Moon (Carl)",
+     "body": "- \"BITCOIN: THIS IS VERY BAD !!!\": he says he still has an open ==10x== leveraged long \"because I personally think that um we are at the bottom.\"\n- But he warns that fear around AI could mean \"Bitcoin nukes all the way down to like ==20K, 10K==\", and \"it is possible we nuke down to ==$30,000==. We have to be prepared for this scenario\".\n- Short \"$50K XLM TARGET !!!!\" (uploaded 2026-10-30): he shows an XLM long with liquidation at \"13.5 cents\", \"a 50% sell order\" at \"around ==55 cents==\", and the rest \"around like a dollar 70\". He says he raised leverage to ==12x==."
+    },
+    {
+     "slug": "mangoresearch",
+     "name": "Mango Research",
+     "body": "- \"NVIDIA Is Back in Its Once-in-4-Year Buy Zone. What Happened Last Time?\": she says Nvidia is back at its quarterly ==21 EMA==, as in 2019 and 2022.\n- \"120 is my buy zone.\" \"I don't yet have a position on Nvidia. I will, however, be scaling in starting today.\"\n- The zone \"comes in from around ==128 down to 110==. That is going to be our line in the sand. I personally am going to be gunning for a bid on ==110==.\""
+    },
+    {
+     "slug": "ikagi",
+     "name": "Ikagi Academy",
+     "body": "- CryptoSays (Joe) on X: \"Bitcoin ends a 1W cycle on this candle. These are the core levels, and the WP Range below.\"\n- \"Ideally we want to stay outside. Closing the 1D below opens the door for ==$27K==, and a longer correction in terms of time.\" \"Local resistance to invalidate more downside ==44500==.\"\n- Macro post: \"Dollar index: ~==106==, a 21-month high\", \"USD/JPY: ==162==, past the July intervention level\", \"BoJ Friday: seen at 1.50%\". \"Crypto certainly doesn't trade in a vacuum.\"\n- Stream promo: \"$BTC is down 24% this month. Fear & Greed has been under 10 for 13 straight days.\""
+    },
+    {
+     "slug": "asklivermore",
+     "name": "AskLivermore",
+     "body": "- \"Markets will recover. And this is how.\" He compares today with Q4 2018, when the Fed was hiking and the S&P 500 \"dropped nearly 20% by Christmas Eve\", then rallied \"nearly 29% in 2019\" after the Fed turned patient.\n- \"long-term investors should keep buying steadily.\" \"Warsh DOES have a tougher inflation fight ... with headline PCE at ==3.8%== and core PCE at ==3.3%==. Don't expect the Fed to pivot next week.\"\n- He says it will likely take \"credible evidence in early 2027 that tighter policy is working\".\n- In replies: \"stick to a balanced portfolio with both high growth and hedged with defensives\". \"Continue to stay invested.\" DCA \"Every two / four weeks, depending on your cash flow\"."
+    },
+    {
+     "slug": "bencowen",
+     "name": "Benjamin Cowen",
+     "body": "- New on his channel: the ITC Conference panel \"Preparing for the Next Major Collapse\" with Gareth Soloway and Alessio Rastani (Ben hosts, he is not a panelist).\n- Gareth: \"I don't view this as the start of the big one. I think this is a tremor.\" He expects \"plenty of 20% drawdowns\".\n- Alessio: a Dow Theory sell signal triggered \"on Tuesday, November 17th\". If the S&P and the Dow both break below the March lows (\"==6,300== approximately\"), that \"significantly increases the probability\" that a long-term top is in.\n- Alessio's bear-market targets for the S&P, once a top is confirmed: \"about ==3,800== ... and then potentially to ==3,000== and ==2,600==\".\n- Alessio on Bitcoin: \"I don't think Bitcoin is going to go to a million dollars before it drops down to about in the region of ==10 k to 20 k==.\"\n- Alessio would turn bullish if the S&P falls \"10% or more\" below its 50-day moving average (capitulation).\n- Ben on X: most of the cryptoverse \"eventually bleeds back to Bitcoin\" because altcoins, miners and treasury companies depend on other people's decisions, while Bitcoin has \"no CEO, no board of directors\"."
+    }
+   ]
+  },
+  {
    "id": "2026-12-16T05:15:53Z",
    "posted_at": "2026-12-16T05:15:53Z",
    "slot": "2026-12-15-pm",
@@ -36,5 +70,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-16T05:15:53Z"
+ "updated_at": "2026-12-16T17:22:01Z"
 }
