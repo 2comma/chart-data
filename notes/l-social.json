@@ -2,6 +2,35 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2026-12-17T05:21:02Z",
+   "posted_at": "2026-12-17T05:21:02Z",
+   "slot": "2026-12-16-pm",
+   "title": "Influencer tracking for Wed, Dec 16, 2026 · PM",
+   "intro": "**PM creator check.** ==BTC 45,155== on MEXC at 21:17 PT, up from about 42,950 this morning. New from The Moon, Ikagi/CryptoSays, Crypto Crew University and Benjamin Cowen.",
+   "notes": [
+    {
+     "slug": "themoon",
+     "name": "The Moon (Carl)",
+     "body": "- Stream \"Bitcoin: CONCERNING Admission From Strategy... [$40,800 Coming]\" (co-host Crypto Kid with guest Isaac Crypto). Crypto Kid: \"my range is between ==42,500 to 40,800== upon which we can sit down, um re-evaluate things\", and says the capitulation wick is \"more likely than not to be taken out\". Isaac agrees: \"I actually believe it's going to get taken out.\"\n- Crypto Kid: \"I'm still looking to deploy an additional ==100k== um at the ==38 39k== levels.\" \"I'm going to buy again at ==38 39==, but there is a window of potentially seeing a ==$32,000== Bitcoin.\"\n- He says the 0.786 Fibonacci level is at \"that ==39.2== level\", and the average midterm-year Q4 puts Bitcoin \"anywhere between ==32 to 35k==\". He puts the balanced price at ==$35,000==.\n- On a repeat of the 2022 second leg: \"I know that my mental health cannot take a ==$28,000== Bitcoin cuz that's where it would put you.\"\n- He expects a maximum \"70 to a 71% correction. That would be ==36, 37, 38 K==\", and says his 1.5X leverage trade \"has a liquidation at ==24==\".\n- On Strategy's preferred STRC: \"I'm thinking of buying some stretch at ==89==. And if we go into the low 80s, potentially 70s\"."
+    },
+    {
+     "slug": "ikagi",
+     "name": "Ikagi Academy",
+     "body": "- CryptoSays (Joe) on X: \"Fake break out sellers so angry right now!\" \"The importance of patience, and why you need to VERIFY. Next, price has to deal with that Kijun.\"\n- His chart (BTC/USDT 4H, Binance) marks \"4H TREND SUPPORT\" around ==43,500–44,256==, \"BELOW WE RETEST THE LOCAL LOW\" under ==49,005.67==, and levels at ==47,425.65==, ==40,807.12== and ==51,189.48==."
+    },
+    {
+     "slug": "cryptocrewuniversity",
+     "name": "Crypto Crew University",
+     "body": "- Steve on X: \"BITCOIN IS TRAPPED IN QUICKSAND!\" Time in the Gaussian Channel: \"2018: ==364 days==\", \"2022: ==539 days==\", \"Current cycle: ==~400 days==\".\n- \"Historically, escaping the Gaussian Channel has preceded explosive bull runs.\" \"What am I looking for? A full weekly candle body above ==$90K==, holding it as support. Patience is key!\""
+    },
+    {
+     "slug": "bencowen",
+     "name": "Benjamin Cowen",
+     "body": "- \"Bitcoin: The Nature of Capitulations\": \"Bitcoin's currently trading between ==$42 and $43,000==.\" \"weakness will likely persist through the end of the year.\"\n- After past high-volume capitulation candles, Bitcoin often had \"the same short-term outcome over the next two to three weeks.\" He adds there is \"precedent like 2015 for the weakness to even extend into the early part of the following year.\"\n- Social interest in Bitcoin \"is currently ==0.099==\". Sometimes the price \"just quietly drifts lower\" because nobody cares.\n- \"it would take about a month of holding ==40k== before you would really start to see a more durable bounce. And if you can't hold ==40k== over that month, then you go into the ==30 to 40k== range\".\n- The dollar is at \"==106 to 107==\", headline inflation \"about ==3.7%==\", and he calls 2026 \"a worse version of 2018\" on fundamentals.\n- \"it's Q4 of a midterm year. People telling me the four-year cycle broke. What are you talking about? It looks intact to me.\" \"I don't think anything's broken. It's just that overfitted models are broken.\""
+    }
+   ]
+  },
+  {
    "id": "2026-12-16T17:22:01Z",
    "posted_at": "2026-12-16T17:22:01Z",
    "slot": "2026-12-16-am",
@@ -70,5 +99,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-16T17:22:01Z"
+ "updated_at": "2026-12-17T05:21:02Z"
 }
