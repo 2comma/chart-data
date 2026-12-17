@@ -2,6 +2,13 @@
  "schema": "chart-l-analysis/1",
  "posts": [
   {
+   "id": "2026-12-17T00:11:34Z",
+   "posted_at": "2026-12-17T00:11:34Z",
+   "for_date": "2026-12-16",
+   "title": "Macro read for Wed, Dec 16, 2026",
+   "body": "**What happened.** US stocks rebounded on Wednesday, Dec 16. The S&P 500 rose ==+1.17%== to ==6,974.08== and the Nasdaq 100 gained ==+2.04%== to ==26,252.68== (Yahoo Finance closes). Reuters said tech shares led the rally, and chipmakers rose on hopes for U.S.-China trade progress (Motley Fool). November retail sales came in flat from October, as cheaper gasoline offset gains elsewhere (Census report, via WSJ and Bloomberg). The VIX, Wall Street's \"fear gauge\" for expected stock swings, fell ==-6.4%== to ==23.77==, back under 25 after one day above it.\n\n**Crypto did not join the bounce.** Bitcoin closed the UTC day at ==44,020.4== (==-0.59%==), after dipping to 42,490.9 intraday (MEXC perpetual-futures data). Ether fell ==-1.51%== to 1,359.84. The Crypto Fear & Greed Index, a 0-100 crowd-mood gauge, is ==8== (Extreme Fear; alternative.me). Strategy (MSTR), the largest corporate bitcoin holder, fell ==-5.51%== to 53.63, a new 52-week low (Yahoo Finance; Seeking Alpha).\n\n**What's next.** The next Fed meeting is Jan 26-27, 2027. Polymarket traders put a ==78.5%== chance on another 0.25-point rate hike (Polymarket, Dec 17 00:08 UTC; unchanged from a day earlier). Expectation, not a call: hot inflation or spending data before then would likely firm up hike bets, which has tended to weigh on both tech stocks and crypto; softer data would likely ease that pressure.\n\n**What could be wrong.** One up day does not end a downtrend. The S&P 500 is still below its 200-day average (7,375.43), and crypto stayed weak even as stocks rallied, so the stock bounce may not last."
+  },
+  {
    "id": "2026-12-16T00:17:12Z",
    "posted_at": "2026-12-16T00:17:12Z",
    "for_date": "2026-12-15",
@@ -44,5 +51,5 @@
  ],
  "events": {},
  "explanations": {},
- "updated_at": "2026-12-16T00:17:12Z"
+ "updated_at": "2026-12-17T00:11:34Z"
 }
