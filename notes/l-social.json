@@ -2,6 +2,45 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2026-12-17T17:15:58Z",
+   "posted_at": "2026-12-17T17:15:58Z",
+   "slot": "2026-12-17-am",
+   "title": "Influencer tracking for Thu, Dec 17, 2026 · AM",
+   "intro": "**AM creator check.** ==BTC 46,074== on MEXC at 09:12 PT. New from EmperorBTC, Mango Research, Ikagi/CryptoSays, Jake Claver, AskLivermore and the Ben Cowen channel.",
+   "notes": [
+    {
+     "slug": "emperorbtc",
+     "name": "EmperorBTC",
+     "body": "- \"Why Good Traders Still Blow Their Accounts | How to Trade Crypto Ep. 2\" (risk management lesson, no market levels). \"For most people, ==0.5 to 1%== of the account per trade.\"\n- Daily loss limit \"something like ==three R==\": at 1% risk per trade that is a 3% account loss, then \"you stop for the day.\"\n- \"You decide the dollar amount you're willing to lose first, then distance to your stop tells you how big the position is.\" Size = risk in dollars divided by distance to the stop.\n- Stops: put the stop \"beyond the obvious level which proves your trade idea wrong\", beyond the wicks; \"A more volatile coin like an altcoin needs a bigger buffer.\" Use stop-market orders, trail only behind structure, \"never widening our stop losses.\"\n- Leverage: \"With a ==2%== stop at ==75 x== leverage, liquidation is roughly ==1.3%== away.\" Keep liquidation beyond the stop; he recommends isolated margin."
+    },
+    {
+     "slug": "mangoresearch",
+     "name": "Mango Research",
+     "body": "- \"ALL Bitcoin Signals Are Pointing to the Same Critical Level.\": \"zone of oscillation\" from around ==54.5 K== down to ==46.2 K==; \"for as long as the weekly holds ==46.2 K==, this is still going to be the primary support of interest.\" BTC is \"currently hovering underneath the zone.\"\n- 1H inverted head and shoulders: \"A break of ==45.3 K== triggers the pattern to the upside.\" Bid zone \"from around ==44.6 K== going all the way down to ==44.3 K==.\" Measured move \"takes Bitcoin back up to ==48.2 K==. That's a 7% from the break.\"\n- If BTC gets back into the zone by Sunday, \"there's a higher chance that it actually gets up to ==54.5 K== instead of getting down to the ==30 K== handle.\" \"a lot of people are looking for ==$38,000== right now\".\n- Crypto fear and greed is \"still sitting on single digit extreme fear\"; on-chain, \"most holders are currently sitting in losses\", which lined up with reversals in 2019 and 2022.\n- Short \"NVIDIA at $110\": \"It comes in from around ==128== down to ==110==. That is going to be our line in the sand. I personally am going to be gunning for a bid on ==110==.\""
+    },
+    {
+     "slug": "ikagi",
+     "name": "Ikagi Academy",
+     "body": "- Stream \"Bitcoin's $43,500–$45,600 Range: When Does Patience Cost You?\": \"43500 and 45600\" are the numbers given last Sunday. Question on the record: \"From now through Sunday's daily close, which come firsts? A close above ==45600== or a close below ==43500== or neither?\"\n- \"if we close the daily above ==43500==, that's going to be a major red flag for the bears\"; \"If we close below ... ==43500== then we're probably going to go to the lower levels.\" \"below ==43500== then it's impossible to call for a bottom call.\"\n- Upside repair: \"above 45600 which is well it's a little bit lower here above about 45 ==44 500== ... Then we start to have the first signs of repair.\"\n- Lower levels: \"if we close under ==40K== ... that opens the door for lower levels\"; range \"from ==40K== to ==27K==\", with ==38,360== in between. Local 4H support ==42,500==; \"the main one is a ==35500==\". Upside resistance \"between ==47 and 49==\".\n- Ichimoku: \"43500 is the area to to hold or break ... it's at the kumo\"; losing it would also break the Tenkan and Kijun. 4H \"bullish divergence\".\n- Solana \"is at ==$53==\"; he hopes a capitulation could take Solana to ==$28==.\n\nOn X (CryptoSays):\n- \"Yesterday $BTC lost ==$43K== on a research paper nobody had verified. This morning it's back above ==$45K==.\"\n- \"RIGHT at support ... Price hitting resistance right now. A good place to lock some profits or hedge ... if by any chance price breaks those levels, and the cloud, it is going to be extremely bullish.\" His chart (BTC/USDT) marks a support band at ==43,407.64–43,754.44== and resistance lines at ==45,958.56==, ==46,225.08== and ==48,405.44== (read off the chart image).\n- On THE CLOCK: \"the technical reasoning on how I longed ==42.6K==.\""
+    },
+    {
+     "slug": "jakeclaver",
+     "name": "Jake Claver",
+     "body": "- Live Q&A: MicroStrategy \"just moved ==$1.5 billion== worth of Bitcoin this morning ... that would be a big headwind for BTC.\"\n- Gold outlook: \"I still think gold's coming back to ==21 and 2200==.\" Silver \"pull back to its all-time high, even below that at ==44, $43== an ounce\"; gold \"back at ==34 to 3500==\".\n- XRP: XRP at \"==76 cents==\"; he says less than $2 billion of inflows \"through ETFs or other structured products\" could move it, and repeats his view that XRP is \"made to operate at ==$10,000== a piece\"."
+    },
+    {
+     "slug": "asklivermore",
+     "name": "AskLivermore",
+     "body": "- Reply on X: \"this is not the time to be too bearish.\" \"A lot of AI names are at much better reaction levels - hence why we bought ==$ARM== a few sessions ago.\"\n- \"Markets are still short-term bearish until we can finally make some higher lows and higher highs. Until then, we buy the big dips on AI, and hedge with defensives as the markets grind up.\"\n- \"Our next rebalancing with the subs is ==Dec 21==, with secondary weightings check on ==Dec 30==.\" \"Never worry about red days. Stay net long.\""
+    },
+    {
+     "slug": "bencowen",
+     "name": "Benjamin Cowen",
+     "body": "- Posted guest talk \"Randi Hipper: Money For A New Generation\" from the ITC Conference in Miami (Nov 20-22, 2026): a Bitcoin-adoption talk for Gen Z. No market levels or metrics."
+    }
+   ]
+  },
+  {
    "id": "2026-12-17T05:21:02Z",
    "posted_at": "2026-12-17T05:21:02Z",
    "slot": "2026-12-16-pm",
@@ -99,5 +138,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-17T05:21:02Z"
+ "updated_at": "2026-12-17T17:15:58Z"
 }
