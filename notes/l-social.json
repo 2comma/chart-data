@@ -2,6 +2,30 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2026-12-18T17:25:30Z",
+   "posted_at": "2026-12-18T17:25:30Z",
+   "slot": "2026-12-18-am",
+   "title": "Influencer tracking for Fri, Dec 18, 2026 · AM",
+   "intro": "**AM creator check.** ==BTC 45,399== on MEXC at 09:25 PT. New from the Ben Cowen channel, CryptoSays on X and a Jake Claver short.",
+   "notes": [
+    {
+     "slug": "bencowen",
+     "name": "Benjamin Cowen",
+     "body": "- Posted guest talk \"Mark Yusko: The Three M's of Macro: Money, Markets & Mayhem\" (ITC Conference, Miami, Nov 20-22). Yusko: money is \"an asset that exists in the absence of a liability\"; paper currency \"has no value\".\n- Dollar since 1913: \"how much is that dollar worth? ==2 and 1/2 cents==. ==97 1/2%== of your wealth has been stolen by this silent stealth tax.\"\n- \"Bitcoin is money. It's better money than gold.\" Leverage \"can never make a bad investment good, but it can and often does make a good investment bad.\"\n- \"The dollar will no longer be the world reserve currency, probably within ==five or six years==, maybe maybe ==seven to 10==.\" No price levels, no whale score stated."
+    },
+    {
+     "slug": "ikagi",
+     "name": "Ikagi Academy",
+     "body": "- On X (CryptoSays), replying about NVDA: \"Thats not a target that was the \"next\" support IF price were to break ==127== which comes first. You can see both levels on the quoted tweet boss.\""
+    },
+    {
+     "slug": "jakeclaver",
+     "name": "Jake Claver",
+     "body": "- New short \"Why Isn't XRP's Price Moving Despite All the Good News?\" (title only)."
+    }
+   ]
+  },
+  {
    "id": "2026-12-18T05:19:30Z",
    "posted_at": "2026-12-18T05:19:30Z",
    "slot": "2026-12-17-pm",
@@ -172,5 +196,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-18T05:19:30Z"
+ "updated_at": "2026-12-18T17:25:30Z"
 }
