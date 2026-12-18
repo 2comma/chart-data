@@ -2,6 +2,40 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2026-12-18T05:19:30Z",
+   "posted_at": "2026-12-18T05:19:30Z",
+   "slot": "2026-12-17-pm",
+   "title": "Influencer tracking for Thu, Dec 17, 2026 · PM",
+   "intro": "**PM creator check.** ==BTC 44,618== on MEXC at 21:18 PT. New from The Moon, Ikagi Academy/CryptoSays, Meet Kevin, the Ben Cowen channel and Crypto Crew University.",
+   "notes": [
+    {
+     "slug": "themoon",
+     "name": "The Moon (Carl)",
+     "body": "- Stream \"BULLISH NEWS FOR NVIDIA! [Stocks Surge, Bitcoin Will Follow?]\": Carl: on the 4H \"we went as low as ==42500== which was my bearish target\"; his expected range was \"==42 and a half== to 4800\" (upper bound as captioned). 4H neckline: \"at ==$46,200== exactly\"; \"the most important territory to keep an eye on for the bulls is going to be ==$46,200==.\"\n- Carl: if BTC revisits ==46200==, \"a strong chance that we push in towards ==47 and a half== leading to ==$48,000==\"; golden pocket \"at ==55K==\"; no daily bullish divergence yet.\n- Guest Isaac Crypto: \"My key level is sitting here at ==$47,000==\"; volume-profile point of control \"at ==46700== along with the second one at ==47,500==\"; \"volume support here at ==45100==\"; \"the next long opportunity is down here at ==$40,000==.\" Key levels \"==46800== or ==47,500== ... especially for the short trade up here\". He thinks the low \"will be taken out\"."
+    },
+    {
+     "slug": "ikagi",
+     "name": "Ikagi Academy",
+     "body": "- \"Is Bitcoin Ready to Push to $60K? | COTD × QUMO\": support area \"between ==43,500== and ==42200==\"; his long entry \"==42600==\" (past trade). Main level now: \"the area between ==45900== and ==46==\". \"If on the 4 hour we're able to stay above this area then there's a strong chance that we keep the bullish momentum.\" A 4H close under it: \"Maybe ==44==, maybe ==45==, maybe ==43== again.\"\n- Falling channel breakout target \"around ==49K==\"; daily Kijun resistance \"at ==52k==\"; major range \"from ==40== to ==51==\". If support breaks: \"retest ==40K== or find lower levels.\"\n\nOn X (CryptoSays):\n- \"WP says the 4H is fully ready in time, and mature enough to start trending above the Cloud any time soon. The ONLY thing that can invalidate this is the price closing on THIS time frame under ==43500== one more time.\"\n- \"Was a good day to take some profits and hedge with a short as price rejected the WP Level, and the Cloud. Support/Bid area still the same.\" His chart marks ==46,000.00== resistance and a support band ==42,266.94–43,500.00== (read off the chart image).\n- NVDA: \"Right now tapping a CORE WP/Gann level, not precisely the time to get bearish\". His chart shows NVDA ==137.77== with lines at ==131.00== and ==127.00==.\n- Macro: \"Four central banks, one week ... When the room is this split... I cut size, not conviction.\""
+    },
+    {
+     "slug": "meetkevin",
+     "name": "Meet Kevin",
+     "body": "- Stream on the Lutnick chip testimony and \"Why Lutnick's Testimony just SKYROCKETED Stocks\": political/market commentary, no trade levels. AMD \"almost over ==$500==\"."
+    },
+    {
+     "slug": "bencowen",
+     "name": "Benjamin Cowen",
+     "body": "- Posted guest talk \"James Check: Rethinking Bear Markets\" (ITC Conference, Nov 20-22): realized price and coin-time price \"both at ==53k==\"; mean reversion index bottom-10% band \"Right now that's at ==60k==\"; true market mean ~==76k==, ETF cost basis ~==82k== (as of recording). \"25% of the on-chain capital in a very narrow band\" suggests a significant low may be forming. No whale score stated."
+    },
+    {
+     "slug": "cryptocrewuniversity",
+     "name": "Crypto Crew University",
+     "body": "- On X: \"When fear dominates the market, emotions can become your biggest enemy. This is why I follow the charts, not the crowd. Is this capitulation, or is there more pain ahead?\" Reply: \"Extreme fear alone doesn't confirm a bottom.\" No levels."
+    }
+   ]
+  },
+  {
    "id": "2026-12-17T17:15:58Z",
    "posted_at": "2026-12-17T17:15:58Z",
    "slot": "2026-12-17-am",
@@ -138,5 +172,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-17T17:15:58Z"
+ "updated_at": "2026-12-18T05:19:30Z"
 }
