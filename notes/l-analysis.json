@@ -2,6 +2,13 @@
  "schema": "chart-l-analysis/1",
  "posts": [
   {
+   "id": "2026-12-18T00:21:50Z",
+   "posted_at": "2026-12-18T00:21:50Z",
+   "for_date": "2026-12-17",
+   "title": "Macro read for Thu, Dec 17, 2026",
+   "body": "**What happened.** The S&P 500 jumped ==+3.19%== to ==7,196.60== (Yahoo Finance), its second-biggest daily gain of 2026, while the Nasdaq 100 rose ==+4.39%== to ==27,406.29== and the VIX (a stock market volatility index) dropped ==-14.26%== to ==20.38==. Tech and chip stocks led the rally — Nvidia climbed ==+11.75%== on reports of a potential $17B Anthropic chip order and U.S.-China chip export optimism, per Reuters and Motley Fool — while U.S. initial jobless claims fell to ==181K== (Department of Labor) and housing starts and permits cooled to ==1.19M== (Census Bureau). Crypto bounced too, with Bitcoin up ==+1.82%== to ==$44,820== and Ether up ==+5.68%== to ==$1,437== (MEXC), yet the Crypto Fear & Greed Index (a 0-100 crowd mood index; under 25 is extreme fear) stayed at ==8== (alternative.me).\n\n**What's next.** Next up is Wednesday, Dec 23 at 8:30 AM ET, when the Bureau of Economic Analysis releases Core PCE (the Federal Reserve's preferred inflation gauge) and GDP, with Friday, Dec 18 University of Michigan Consumer Sentiment and options expiration before that. On Polymarket (as of Dec 18 UTC), odds of a ==+25 bp== (basis point, 0.01%) Fed rate hike at the Jan 26-27 meeting climbed to ==82.5%== (up ==4.0== points from ==78.5%== yesterday), with ==16.5%== pricing no change. Expectation, not a call: a hotter Core PCE print would likely firm up hike odds and weigh on both growth stocks and crypto, while a cooler print could ease rate pressure and extend the rebound.\n\n**What could be wrong.** Single-day tech surges in a volatile market often fade when driven by headline optimism and short covering; the S&P 500 still closed below its 200-day moving average (==7,377.06==, Yahoo Finance), and Bitcoin remains below its 20-, 50-, and 200-day moving averages."
+  },
+  {
    "id": "2026-12-17T00:11:34Z",
    "posted_at": "2026-12-17T00:11:34Z",
    "for_date": "2026-12-16",
@@ -51,5 +58,5 @@
  ],
  "events": {},
  "explanations": {},
- "updated_at": "2026-12-17T00:11:34Z"
+ "updated_at": "2026-12-18T00:21:50Z"
 }
