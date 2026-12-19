@@ -2,6 +2,40 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2026-12-19T05:19:33Z",
+   "posted_at": "2026-12-19T05:19:33Z",
+   "slot": "2026-12-18-pm",
+   "title": "Influencer tracking for Fri, Dec 18, 2026 · PM",
+   "intro": "**PM creator check.** ==BTC 46,937== on MEXC at 21:18 PT. New from Ikagi Academy, The Moon, the Ben Cowen channel, Jake Claver shorts and a CCU short.",
+   "notes": [
+    {
+     "slug": "ikagi",
+     "name": "Ikagi Academy",
+     "body": "- Video \"The HODL Trap: What Happens If Bitcoin Revisits $51K?\": a 4-hour close above ==46,000== \"is going to bring higher levels\"; a breakout above ==46== and a retest that holds \"is going to certainly give us ==48== ==47==\" [01:01, 14:13].\n- Invalidation: \"closing on the 4 hour below ==45K==\" because that is the Tenkan [42:03]. At 12:16 the caption says a close \"below 4500\", which conflicts with the ==45K== he repeats at the end.\n- Buy-again area \"around ==44K==\" was described as academy/subscriber context [01:39]. Next support named in the HODL example: ==43,500== [15:33].\n- On X, CryptoSays posted subscriber swings: \"Long ==42== > ==46==\", \"Short ==46== > ==44==\", \"Long ==44== >\" with the next target hidden [post 2134105669334638801]. He also wrote the price may trend above the cloud and \"we see ==51/52== again\" [post 2133989879059263587].\n- XRP on the 1-hour: hold above \"basically ==74== ==75==\" cents; next area \"about ==94==\" cents if it breaks bullish [26:56, 27:54]."
+    },
+    {
+     "slug": "themoon",
+     "name": "The Moon (Carl)",
+     "body": "- Stream \"Bitcoin: Why Japan's Rate Hike Matters Now\" (retry; transcript now available). Guest scenario: if BTC falls below ==41,000== and makes a new lower low, supports at ==38,500==, then ==35,000==, and \"most barecase\" ==30,800== [28:53-29:18].\n- Bull case: back above ==49,300==, then \"60 uh ==65,000==\" over a couple of months. Range stated as ==49,000== and ==41,000== [29:48-30:37].\n- Also said a revisit of ==$40,800== was possible [01:40], and later \"likely $40,800 was the bottom\" if a scenario plays out [37:27]."
+    },
+    {
+     "slug": "bencowen",
+     "name": "Benjamin Cowen",
+     "body": "- Panel \"Conviction vs. Flexibility\" (ITC Conference, recorded Nov 20-22, posted Dec 18). Ben: it is \"not okay to be a bear in a bull market,\" and he stayed with a weak-Q4 view after Q4 weakness arrived.\n- On Bitcoin priced in gold, he said it \"hasn't done that against gold yet, and I think it probably will. And that is still lower from here\" [27:59]. Gold and silver \"tend to bottom out first.\"\n- Risk metric: \"like ==0.15== I think\" [27:07]. Hedged, and from the November recording, so stale versus later readings near 0.09. Not labeled as the whale score.\n- He does not think the four-year cycle is broken yet [18:08]. No entry or stop."
+    },
+    {
+     "slug": "jakeclaver",
+     "name": "Jake Claver",
+     "body": "- New shorts, title only: \"24 Million XRP Could Be Burned\"; \"This Is the Market Cap XRP Needs to Reach to Become Tier-1 Collateral\"; \"Are Your XRP Cold Wallets Really Safe?\""
+    },
+    {
+     "slug": "cryptocrewuniversity",
+     "name": "Crypto Crew University",
+     "body": "- New short, title only: \"Bitcoin Broke Into the Red, Then This Happened\". No level in the title. Steve's X reply had no level and no GPS trigger comment."
+    }
+   ]
+  },
+  {
    "id": "2026-12-18T17:25:30Z",
    "posted_at": "2026-12-18T17:25:30Z",
    "slot": "2026-12-18-am",
@@ -196,5 +230,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-18T17:25:30Z"
+ "updated_at": "2026-12-19T05:19:33Z"
 }
