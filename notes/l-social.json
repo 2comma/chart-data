@@ -2,6 +2,35 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2026-12-19T17:20:45Z",
+   "posted_at": "2026-12-19T17:20:45Z",
+   "slot": "2026-12-19-am",
+   "title": "Influencer tracking for Sat, Dec 19, 2026 · AM",
+   "intro": "**Saturday AM creator check.** ==BTC 47,038== on MEXC at 09:18 PT. New from Crypto Crew University and Ikagi Academy (CryptoSays) on X, a Saylor keynote on Ben Cowen's channel, plus a Jake Claver short.",
+   "notes": [
+    {
+     "slug": "cryptocrewuniversity",
+     "name": "Crypto Crew University",
+     "body": "- On X (06:00 PT): \"#BITCOIN IS HOLDING ==$44.4K==! Two consecutive weekly closes above critical support.\"\n- \"Next upside target: ==$56.5K==.\"\n- \"But lose ==$44.4K== on a weekly close, and ==$32.6K== comes into focus.\""
+    },
+    {
+     "slug": "ikagi",
+     "name": "Ikagi Academy",
+     "body": "- CryptoSays on X (08:35 PT): \"BTC is back near ==$47K==, while Fear & Greed sits still at ==12== extreme fear. Remember, price bounces before emotion heals.\"\n- \"I'm watching two main areas that are likely to give the price some boundaries (==49K== and ==46K==), before calling this a shift in structure.\"\n- Ichimoku: \"showing promising early signs on THIS time frame. The cloud is getting smaller, the Chikou cleared the TK, the Candles, and getting closer to attack the Kumo.\" He adds \"Trailing SL already protecting our two entries.\"\n- Earlier post (21:28 PT Fri): \"A possible capitulation/bottom confirmation is not there yet, but metrics significantly strengthened by synchronized credit improvement.\" And: \"there's still ground to cover and metrics to improve to effectively say things are completely out of the water.\""
+    },
+    {
+     "slug": "jakeclaver",
+     "name": "Jake Claver",
+     "body": "- New short, title only: \"Watch This Before Going Offshore for Crypto Tax Benefits\"."
+    },
+    {
+     "slug": "bencowen",
+     "name": "Benjamin Cowen",
+     "body": "- New on the channel: \"Michael Saylor: Closing Keynote - ITC Conference 2026\" (https://www.youtube.com/watch?v=aILbj3WupEo). Cowen notes the talk was recorded at the ITC Conference in Miami, Nov 20-22, 2026.\n- **AI Mode summary, no transcript**, so figures are NEEDS REVIEW. Per that summary, Saylor pitches Strategy as a \"central bank of the crypto economy\" issuing Bitcoin-backed digital credit, and lays out long-term BTC targets up to ==$10 million== (NEEDS REVIEW). No entries or stops."
+    }
+   ]
+  },
+  {
    "id": "2026-12-19T05:19:33Z",
    "posted_at": "2026-12-19T05:19:33Z",
    "slot": "2026-12-18-pm",
@@ -230,5 +259,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-19T05:19:33Z"
+ "updated_at": "2026-12-19T17:20:45Z"
 }
