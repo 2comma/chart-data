@@ -2,6 +2,45 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2026-12-20T05:19:53Z",
+   "posted_at": "2026-12-20T05:19:53Z",
+   "slot": "2026-12-19-pm",
+   "title": "Influencer tracking for Sat, Dec 19, 2026 · PM",
+   "intro": "**Saturday evening run.** ==BTC 46,378== on MEXC at 21:19 PT.",
+   "notes": [
+    {
+     "slug": "themoon",
+     "name": "The Moon (Carl)",
+     "body": "- New video \"VERY BAD NEWS FOR THE BITCOIN BEARS !!!!\": says `BTC` is forming an **inverse head and shoulders** that \"already broke to the upside\", and price is now back-testing previous resistance as new support.\n- Calls the retest \"a great entry point\" for a long and shows opening a ==50X== leveraged `BTC` position on Bybit. **No entry, stop or target price is stated**; he only says the stop sits \"around the lower parts of that wick\".\n- Says his `XMR` trade is up ==550%==, while his `SOL` and `SUI` trades were stopped out."
+    },
+    {
+     "slug": "tradeiq",
+     "name": "TradeIQ",
+     "body": "- New roundup \"Top 10 Free TradingView Indicators for Beginners\". His ranking, #1 first: all-in-one toolkit (his own), trade manager (his own), 200 EMA, support/resistance with breaks and retests, ATR, volume, Supertrend, VWAP, RSI, all candlestick patterns.\n- Says candlestick patterns on their own are \"close to a coin flip\", and that adding a 200 EMA filter to \"more than 50\" indicators \"improved almost every one of them\" (no sample size, costs or full test details given).\n- Risk rule he teaches: stop at ==two ATR== from entry, risk ==half a percent== of the account."
+    },
+    {
+     "slug": "jakeclaver",
+     "name": "Jake Claver",
+     "body": "- Two new shorts, titles only: \"Why Crypto Investors Are Setting Up Wyoming LLCs\" and \"XRP Repricing: Could Exchange Holders Lose Their XRP?\". No levels."
+    },
+    {
+     "slug": "bencowen",
+     "name": "Benjamin Cowen",
+     "body": "- New upload \"Michael Saylor × Benjamin Cowen: Closing 1-on-1 - ITC Conference 2026\" is **members-only**, so it couldn't be reviewed.\n- New short \"The most likely outcome.\" Title only."
+    },
+    {
+     "slug": "ikagi",
+     "name": "Ikagi Academy",
+     "body": "- Joe (@CryptoSays on X): in a reply under his $BTC post, says \"**I shorted ==47100==**\" (7:37 PM PT). No stop or target given.\n- Replying to \"So we are not going down to 40k, as promised?\", he says it \"can\" happen and the market is \"**FAR from being out of the water**\", adding \"Maybe we never go below ==42K== ever again.\"\n- Macro post: says CPI of 3% or more with rising 10-year yields has historically given an ==82.1%== win rate and a ==+18.34%== median next-year return, and that \"extreme valuation without Fed easing\" is what breaks bull markets. Promotes a 2027 report out December 29."
+    },
+    {
+     "slug": "cryptocrewuniversity",
+     "name": "Crypto Crew University",
+     "body": "- Steve (@CryptoCrewU on X, 2:00 PM PT): \"**US Dollar is approaching major resistance at ==107.00==**.\" A rejection \"could fuel a relief rally in stocks and crypto\"; a breakout means \"more pressure on risk assets.\""
+    }
+   ]
+  },
+  {
    "id": "2026-12-19T17:20:45Z",
    "posted_at": "2026-12-19T17:20:45Z",
    "slot": "2026-12-19-am",
@@ -259,5 +298,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-19T17:20:45Z"
+ "updated_at": "2026-12-20T05:19:53Z"
 }
