@@ -2,6 +2,40 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2026-12-20T17:26:24Z",
+   "posted_at": "2026-12-20T17:26:24Z",
+   "slot": "2026-12-20-am",
+   "title": "Influencer tracking for Sun, Dec 20, 2026 · AM",
+   "intro": "**Sunday morning run.** ==BTC 46,747== on MEXC at 09:25 PT.",
+   "notes": [
+    {
+     "slug": "mmcrypto",
+     "name": "MMCrypto",
+     "body": "- New video \"BITCOIN: THAT’s IT, I’VE HAD ENOUGH!!!!!\": says his current Bitcoin trade is in profit, with a liquidation price \"at ==39,000== US dollars give or take\" [01:32].\n- Worst case: \"my theoretical Bitcoin bottom low\" is \"==38,000== give or take 38, 38.5 maybe some wick below\" [08:32]. If he gets liquidated one more time, he believes it would be the last time.\n- Says the current fear narrative (quantum computing) is a theoretical threat with a solution already in place, and compares it with earlier scares (Mt. Gox, the Bitcoin Cash split, FTX)."
+    },
+    {
+     "slug": "themoon",
+     "name": "The Moon (Carl)",
+     "body": "- New video \"Just Shorted Bitcoin (Live Trading)\". The title says he shorted Bitcoin. No captions are available yet, so no entry, stop or target could be read."
+    },
+    {
+     "slug": "jakeclaver",
+     "name": "Jake Claver",
+     "body": "- New short, title only: \"Why Lottery Winners Go Broke in 3–5 Years\". No levels."
+    },
+    {
+     "slug": "bencowen",
+     "name": "Benjamin Cowen",
+     "body": "- Fireside chat \"Michael Saylor × Benjamin Cowen: Closing 1-on-1 - ITC Conference 2026\" is now public (it was members-only on Saturday evening). Mostly Saylor: the surprise of this cycle is AI pulling capital away from other assets, with AI capital \"250 billion in 24\" to \"500 billion in 25\" to \"1.5 trillion\" [03:12]. On cycles, Saylor says they look at the premium to the 200-week moving average, and that a \"3x multiple\" of a support level tends to get frothy [05:12-05:52]. Strategy now has \"three and a half years of cash\" [15:04]. No trade levels, no whale score.\n- On X (6:43 AM PT): compares 2-week candles of the SPX in 2018 and 2026. \"They both start with 3 red Then have 2 green with long wicks\". \"2018 finished with 2 more red candles\". \"**If 2026 follows, then SPX could show weakness a bit longer.**\" \"**The main risk to Bitcoin in the short-term IMO is not quantum risk etc., it's just if SPX weakness continues like it did in 2018.**\""
+    },
+    {
+     "slug": "cryptocrewuniversity",
+     "name": "Crypto Crew University",
+     "body": "- Steve (@CryptoCrewU on X, 4:00 AM PT): \"Bitcoin spent 490, 364 and 539 days in quicksand during previous cycles. This cycle? Around 400 days. **We're still on schedule.**\" \"**The key level: ==$90K==.** A weekly close above it could change everything.\""
+    }
+   ]
+  },
+  {
    "id": "2026-12-20T05:19:53Z",
    "posted_at": "2026-12-20T05:19:53Z",
    "slot": "2026-12-19-pm",
@@ -298,5 +332,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-20T05:19:53Z"
+ "updated_at": "2026-12-20T17:26:25Z"
 }
