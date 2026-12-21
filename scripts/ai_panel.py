@@ -21,7 +21,7 @@ CRYPTO = [('BTC', 'Bitcoin', 'BTCUSDT'), ('HYPE', 'Hyperliquid', 'HYPEUSDT'), ('
 # id, name, source, symbol, fmt ('y' = yield in %)
 OTHER = [('MSTR', 'Strategy', 'yahoo', 'MSTR', ''), ('STRK', 'Strategy Strike preferred', 'yahoo', 'STRK', ''),
          ('SPCX', 'SpaceX', 'yahoo', 'SPCX', ''), ('TSLA', 'Tesla', 'yahoo', 'TSLA', ''), ('AMZN', 'Amazon', 'yahoo', 'AMZN', ''),
-         ('ORCL', 'Oracle', 'yahoo', 'ORCL', ''),
+         ('ANT', 'Anthropic', 'yahoo', 'ANT', ''), ('ORCL', 'Oracle', 'yahoo', 'ORCL', ''),
          ('STRC', 'Strategy Stretch preferred', 'yahoo', 'STRC', ''), ('PURR', 'Hyperliquid Strategies', 'yahoo', 'PURR', ''),
          ('DXY', 'US Dollar Index', 'yahoo', 'DX-Y.NYB', 'pts'), ('QQQ', 'Invesco QQQ', 'yahoo', 'QQQ', ''),
          ('GOLD', 'Gold (COMEX futures)', 'yahoo', 'GC=F', ''), ('SILVER', 'Silver futures', 'yahoo', 'SI=F', ''),
@@ -29,6 +29,8 @@ OTHER = [('MSTR', 'Strategy', 'yahoo', 'MSTR', ''), ('STRK', 'Strategy Strike pr
          ('US10Y', 'US 10Y yield', 'yahoo', '^TNX', 'y'), ('US30Y', 'US 30Y yield', 'yahoo', '^TYX', 'y')]
 YIV = {'15': ('15m', '1mo', 1), '60': ('60m', '3mo', 1), '240': ('60m', '6mo', 4), 'D': ('1d', '2y', 1)}
 KEEP = 300
+# Newly listed tickers have too little history for the default 30 daily bars; ANT (listed Nov 19, 2026) needs RSI/ATR only.
+MIN_DAILY = {'ANT': 20}
 
 def get(url, data=None, tries=3):
     err = None
@@ -432,7 +434,7 @@ def others():
             iv = cnbc_iv() if srcn == 'cnbc' else yahoo_iv(sym)
             meta = iv.pop('_meta', {})
             d1 = iv.get('D') or []; h4 = iv.get('240') or []; h1 = iv.get('60') or []
-            if len(d1) < 30: raise ValueError('not enough daily candles')
+            if len(d1) < MIN_DAILY.get(tid, 30): raise ValueError('not enough daily candles (%d)' % len(d1))
             price = meta.get('regularMarketPrice') or (h1 or d1)[-1][4]
             # previous close = last daily close before the latest session
             last_day = time.strftime('%Y-%m-%d', time.gmtime((meta.get('regularMarketTime') or d1[-1][0]) - 5 * 3600))
