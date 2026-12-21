@@ -2,6 +2,13 @@
  "schema": "chart-l-analysis/1",
  "posts": [
   {
+   "id": "2026-12-21T00:43:59Z",
+   "posted_at": "2026-12-21T00:43:59Z",
+   "for_date": "2026-12-20",
+   "title": "Macro read for Sun, Dec 20, 2026",
+   "body": "**Crypto gave back part of Saturday's rebound on a quiet Sunday while US stock and bond markets were closed.** Bitcoin slipped ==-1.35%== to ==$46,443== on Binance spot (and ==-1.37%== to ==$46,415== on MEXC perpetuals), with Ether down ==-1.43%==, Solana off ==-1.34%==, and XRP falling ==-1.93%== into the weekly close. US markets carry over from Friday's Dec 18 close, when the S&P 500 finished at ==7,301.33==, the VIX (Wall Street's \"fear gauge\" for expected stock swings) sat at ==17.39== (down from ==20.38==), and the 10-year Treasury yield ended at ==4.98%== alongside the 2-year at ==4.81%==.\n\n**Sentiment remains stuck in extreme fear and momentum is still weak.** The Crypto Fear & Greed Index (a 0 to 100 crowd-mood score; under 25 is extreme fear) ticked up one point from ==13== to ==14==, barely above its 30-day average of ==9.5==, while Wall Street's CNN Fear & Greed Index ended Friday at ==40== (\"Fear\"). Bitcoin's daily RSI (a 0 to 100 momentum gauge where under 30 signals heavy selling) eased from ==37.7== to ==36.5== with no bullish divergence, and price remains below its 20-, 50-, and 200-day moving averages (==$47,925==, ==$59,644==, and ==$68,835==). Total stablecoin supply (dollar-pegged crypto cash) is ==$279.0B==, down ==-0.74%== over 7 days and ==-1.26%== over 30 days, showing sidelined capital is still drifting out rather than stepping back in.\n\n**What's next.** Traders are bracing for Wednesday, Dec 23 at 8:30 AM ET, when November Core PCE (the Federal Reserve's preferred inflation gauge) is expected at ==+0.2%== for the month versus ==+0.3%== prior, alongside final Q3 GDP (expected at ==4.3%==) and November Durable Goods Orders (expected at ==-0.5%==). Into January, TradingView's economic calendar schedules December Nonfarm Payrolls (the US jobs report) for Jan 8 with consensus at ==+75k== jobs and ==4.1%== unemployment (after November's ==-6k== jobs and ==4.0%== rate), followed by December CPI on Jan 13 and December PPI on Jan 14 (consensus not yet posted; November CPI was ==-0.1%== m/m / ==+3.7%== y/y and PPI was ==-0.1%== m/m / ==+5.7%== y/y). Ahead of the Jan 26–27 Fed meeting, Polymarket odds of another ==25 bp== (0.25 percentage point) hike from ==4.00–4.25%== climbed to ==84.5%== (up from ==82.5%== Saturday), versus ==13.5%== for no change. A cooler Core PCE print could soften those hike odds and help risk assets stabilize when Wall Street reopens; a hotter print would reinforce rate pressure.\n\n**What could be wrong:** thin holiday-week liquidity can exaggerate moves in either direction once US stocks and bond yields reopen Monday, and with Bitcoin still below its major moving averages and stablecoin supply shrinking, extreme fear can linger well before a lasting bottom forms."
+  },
+  {
    "id": "2026-12-20T00:38:35Z",
    "posted_at": "2026-12-20T00:38:35Z",
    "for_date": "2026-12-19",
@@ -72,5 +79,5 @@
  ],
  "events": {},
  "explanations": {},
- "updated_at": "2026-12-20T00:38:36Z"
+ "updated_at": "2026-12-21T00:43:59Z"
 }
