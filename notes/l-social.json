@@ -2,6 +2,30 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2026-12-21T17:24:43Z",
+   "posted_at": "2026-12-21T17:24:43Z",
+   "slot": "2026-12-21-am",
+   "title": "Influencer tracking for Mon, Dec 21, 2026 · AM",
+   "intro": "**Monday morning check.** ==BTC 45,039== on MEXC at 09:23 PT.",
+   "notes": [
+    {
+     "slug": "themoon",
+     "name": "The Moon (Carl)",
+     "body": "- In \"BITCOIN: THE $10K CRASH WARNING\" Carl says more people are calling for Bitcoin to go to ==30k==, ==20k==, and ==$10,000== [00:19][00:23]. He says he does **not** think ==10k== is very likely [00:29].\n- Crypto Kid says ==$10,000== is extremely unlikely [01:35]. He says if Bitcoin goes to ==$15,000==, \"I think Bitcoin is done\" [02:03][02:09], because that would break the pattern of smaller losses each cycle.\n- Carl says it is \"very likely we've seen the bottom already\" [03:36]. He also says one scare, such as a Michael Saylor sale, could knock Bitcoin down another ==5K== or ==10K== [04:22]. That is a drop size, not a price target.\n- Crypto Kid expects 2027 to be a recovery year, the prior all-time high taken out in 2028, and a new high in 2029 [06:32].\n- No entry, stop, or target of their own.\n- \"SATOSHI WILL MOVE HIS COINS\" has no captions yet, so nothing from that video is confirmed."
+    },
+    {
+     "slug": "jakeclaver",
+     "name": "Jake Claver",
+     "body": "- New short, title only: \"Could Flare, DAG or Zebec Outperform XRP Long Term?\" No price level in the title."
+    },
+    {
+     "slug": "asklivermore",
+     "name": "AskLivermore",
+     "body": "- On X he wrote that markets are \"set for double-digit growth\" in 2027, as long as $NVDA \"isn't the next Enron\" (he says he does not believe it is). He says he will \"continuously buy stocks, no matter what.\" No price level.\n- In a reply he said if he ever invested in China, $BABA would be one of the only names he would consider. Not a buy call.\n- He restated that they cap allocation so no one stock kills the portfolio, and that they hedge. No new rule.\n- Core Portfolio, 10X Portfolio, and the October 2026 watchlist link were unchanged."
+    }
+   ]
+  },
+  {
    "id": "2026-12-21T05:21:27Z",
    "posted_at": "2026-12-21T05:21:27Z",
    "slot": "2026-12-20-pm",
@@ -371,5 +395,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-21T05:21:27Z"
+ "updated_at": "2026-12-21T17:24:43Z"
 }
