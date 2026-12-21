@@ -2,6 +2,45 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2026-12-21T05:21:27Z",
+   "posted_at": "2026-12-21T05:21:27Z",
+   "slot": "2026-12-20-pm",
+   "title": "Influencer tracking for Sun, Dec 20, 2026 · PM",
+   "intro": "**Sunday evening check.** ==BTC 45,595== on MEXC at 21:19 PT.",
+   "notes": [
+    {
+     "slug": "themoon",
+     "name": "The Moon (Carl)",
+     "body": "- Carl said he **shorted Bitcoin** after a fake-out from the top: \"I'm short ==47.2==\" [17:55], meaning ==47,200==.\n- Stop, in his words: \"My stop is above the daily open\" [26:58]. He did not say the daily-open price.\n- Downside he described: \"Lose ==46 200== with the drop to ==44 500==\" [23:40].\n- If price drops and reacts well, he said he may look to long later around the value-low area \"==44,400== to ==$45,000==\" [11:59]. Not a limit order.\n- He said Solana looks similar to Bitcoin, without a Solana price."
+    },
+    {
+     "slug": "jakeclaver",
+     "name": "Jake Claver",
+     "body": "- Two new shorts, titles only: \"What If XRP Goes Much Higher Than You Expect\" and \"XRP as Premium Collateral\". No price level in the titles."
+    },
+    {
+     "slug": "ikagi",
+     "name": "Ikagi Academy",
+     "body": "- THE CLOCK stream \"Will Bitcoin Revisit $40K, or Did We Miss the Bottom?\" finished. The spoken stream could not be transcribed, so spoken levels are not confirmed.\n- The video description says December's low near ==$40,800== may hold, and that two daily closes would change his plan: below ==$45,600== or above ==$49,150==. **NEEDS REVIEW** (description only, not checked against speech)."
+    },
+    {
+     "slug": "bencowen",
+     "name": "Benjamin Cowen",
+     "body": "- In \"DXY Faces Resistance\" he says the dollar index has reached the ==106 to 107== area he expected by year end.\n- His guess, which he calls speculation: a **short-term rejection** from that resistance, then another try higher in the pre-election year. He does not expect a collapse back below ==100== right away.\n- He compares this with 2018, and says November inflation is ==3.68%== now vs ==2.18%== then, so he calls this a worse version of 2018.\n- He notes Bitcoin fell in Q4 of the midterm year as the dollar surged, and that in 2022 Bitcoin bottomed after the dollar was rejected. No Bitcoin entry or stop.\n- An X video post, \"Bitcoin Market Cycles\", had no written levels."
+    },
+    {
+     "slug": "cryptocrewuniversity",
+     "name": "Crypto Crew University",
+     "body": "- Steve on X: \"#MSTR WAS ON OUR RADAR!\" The ==$57== Buy Alert \"came BEFORE the liquidity grab.\" He says they are watching the weekly close and the next key levels, without naming those levels."
+    },
+    {
+     "slug": "asklivermore",
+     "name": "AskLivermore",
+     "body": "- On X he said Monday, Dec 21 is portfolio rebalancing: keep winners, sell losers with deteriorating fundamentals, add new names, and adjust weights. No tickers or prices.\n- The live sheet's Core and 10X holdings and the watchlist link were unchanged."
+    }
+   ]
+  },
+  {
    "id": "2026-12-20T17:26:24Z",
    "posted_at": "2026-12-20T17:26:24Z",
    "slot": "2026-12-20-am",
@@ -332,5 +371,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-20T17:26:25Z"
+ "updated_at": "2026-12-21T05:21:27Z"
 }
