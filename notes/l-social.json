@@ -2,6 +2,40 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2026-12-22T17:22:06Z",
+   "posted_at": "2026-12-22T17:22:06Z",
+   "slot": "2026-12-22-am",
+   "title": "Influencer tracking for Tue, Dec 22, 2026 · AM",
+   "intro": "Morning creator check. New public notes from EmperorBTC, Steve, Jake Claver, AskLivermore and Joe. Notes only, not trade calls.",
+   "notes": [
+    {
+     "slug": "emperorbtc",
+     "name": "EmperorBTC",
+     "body": "- **BTC** is consolidating after the move from ==60k== down to ==40k== [00:45]. He thinks crypto is at or around the bottom; ==35k== is \"maybe possible\" [09:10].\n- **ETH**: calls the current area a strong buy zone for long-term or spot buying, with other levels around ==2K== [07:21]. Says ETH is valuable around the sub ==1300== level [08:49], and he would be surprised by sub ==1,000== [11:32]. Flags wallets tied to the October Binance hack still holding about ==160,000== ETH and still selling [15:05].\n- **SOL**: the ==$50== to ==$40== region is value [12:02]. He expects the ==$52== low to be taken out at some stage [12:26], but is not looking for alt trades right now [12:43].\n- **HYPE**: anything around the sub ==$60== region is probably value [17:05].\n- Episode 3 of \"How to Trade Crypto in 2027\" is due tomorrow or Thursday [17:29]."
+    },
+    {
+     "slug": "cryptocrewuniversity",
+     "name": "Crypto Crew University",
+     "body": "- Steve says the weekly 50/200 **mega death cross** is on schedule and looks unavoidable [03:48], and is scheduled for the **beginning of January** [13:18].\n- Avoiding it would take a pump to maybe ==100k== within about a week, which he calls unrealistic [04:07].\n- To look like February 2023, price would need to rally to ==69,000== [09:17].\n- He points back to a Bitcoin Bottom Blueprint buy alert at ==40,860== [12:19].\n- \"**This is not a time for selling. This is a market for buying.**\" [13:30] He says to watch the weekly and two-week stochastic RSI, and that 2027 is likely to be a strong year [14:31]."
+    },
+    {
+     "slug": "jakeclaver",
+     "name": "Jake Claver",
+     "body": "- Live Q&A: he repeats that he told Gary he thought **XRP** would be ==$10,000== plus in the next three quarters, dated from the October debate [09:50].\n- \"**I don't think we're that far from a ==$10== XRP**\" [17:45]. No entry, stop or target.\n- Short custody clip \"Is Institutional XRP Custody Worth the Cost?\": fee talk only, no price levels."
+    },
+    {
+     "slug": "asklivermore",
+     "name": "AskLivermore",
+     "body": "- On X: \"**We are at the Anxiety and Aversion phase.** Prices need to hold, and the dip needs to be bought up quickly for the bottom to be officially in for 2026.\" No price given.\n- Live sheet: Core and 10X holdings unchanged. Watchlist link still the October 2026 StockCharts URL."
+    },
+    {
+     "slug": "ikagi",
+     "name": "Ikagi Academy",
+     "body": "- Joe (@CryptoSays): \"**no business right now but scalps**. Nasty range on a EXTREMELY mixed trend.\" No level.\n- He notes Fear & Greed at ==12== and Bitcoin near ==$45.5K==, and asks whether a confirmed higher low or a sentiment headline would get traders to deploy."
+    }
+   ]
+  },
+  {
    "id": "2026-12-22T05:26:21Z",
    "posted_at": "2026-12-22T05:26:21Z",
    "slot": "2026-12-21-pm",
@@ -429,5 +463,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-22T05:26:21Z"
+ "updated_at": "2026-12-22T17:22:06Z"
 }
