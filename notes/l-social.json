@@ -2,6 +2,40 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2026-12-22T05:26:21Z",
+   "posted_at": "2026-12-22T05:26:21Z",
+   "slot": "2026-12-21-pm",
+   "title": "Influencer tracking for Mon, Dec 21, 2026 · PM",
+   "intro": "**Evening run.** ==BTC 45,237== on MEXC at 21:25 PT. Levels from Ikagi, The Moon and Ben Cowen below come from AI Mode summaries, not transcripts, so they are marked NEEDS REVIEW.",
+   "notes": [
+    {
+     "slug": "ikagi",
+     "name": "Ikagi Academy",
+     "body": "COTD video \"$1.07B in 8-Year-Old Bitcoin Just Moved. Are we going to $38K?\" (AI Mode summary, no transcript; figures NEEDS REVIEW).\n- Calls ==44,600== to ==45,600== a neutral **no-trade chop zone** for the thin holiday week; says entering mid-range has no edge.\n- A daily close below ==45,600== would confirm weekend support is lost; reclaiming it is step one for bulls.\n- A 4H close below ==44,600== would invalidate the bounce; losing ==44k== or ==43,800== targets ==43== to ==42,451==, possibly the ==40== to ==38k== buy area.\n- Reclaiming ==46,455== repairs the bounce; clearing ==47,445== (weekend double top) opens ==48==, ==49== and ==51==.\n- Says he is hedged from the range extremes, with longs from ==42k== and shorts from ==46k==. Risk ==0.5% to 1%== per trade.\n- On X, Joe (@CryptoSays) called ONDO \"likely a final capitulation, good area to evaluate\" ahead of a new cycle in a few weeks. No level."
+    },
+    {
+     "slug": "themoon",
+     "name": "The Moon (Carl)",
+     "body": "\"SATOSHI WILL MOVE HIS COINS\" stream, reviewed from an AI Mode summary (no transcript; figures NEEDS REVIEW).\n- Sees a **bearish pennant** on BTC. Downside target shifted to ==27 to 32K==.\n- ==43,000== is key support; if it breaks he expects a move toward ==30,000==.\n- A break above ==46.7== ($46,700) invalidates the bearish pennant.\n- Argues Satoshi moving old coins to quantum-resistant addresses would be bullish."
+    },
+    {
+     "slug": "bencowen",
+     "name": "Benjamin Cowen",
+     "body": "\"Bitcoin: The Capitulation Process\" (AI Mode summary, no transcript; figures NEEDS REVIEW).\n- **Main point:** BTC is in the capitulation phase near ==$45,000==, but he expects subdued price until spring.\n- Weekly volume shows a big capitulation spike; in 2018 and 2022 bottoms came about 2 to 3 weeks after such spikes.\n- On-chain risk is below 0.1, around ==0.085==, which he reads as the capitulation zone.\n- If the S&P 500 drops to its 200-week moving average, BTC could fall into the ==$30K to $40K== range. He watches S&P weeks of Dec 21, Jan 4 and Jan 19.\n- BTC fell below its realized price; expects a local top around June-July and weakness Aug-Sep."
+    },
+    {
+     "slug": "cryptocrewuniversity",
+     "name": "Crypto Crew University",
+     "body": "- On X, Steve said the **Stoch RSI is showing early signs of a bullish crossover**, but still needs momentum and confirmation above 20.\n- New short \"3-Min Recap: What Bitcoin's Crash Means for Your Altcoins\" (title only)."
+    },
+    {
+     "slug": "jakeclaver",
+     "name": "Jake Claver",
+     "body": "- New shorts (titles only): \"Is It Possible to Create More XRP?\", \"Could Banks Pay You for Your XRP?\", \"Chasing XRP Yield? Understand This Risk First\".\n- \"Jake Claver Live Q&A | XRP, Macro, Markets & More\" could not be reviewed yet: no transcript and no AI Mode summary."
+    }
+   ]
+  },
+  {
    "id": "2026-12-21T17:24:43Z",
    "posted_at": "2026-12-21T17:24:43Z",
    "slot": "2026-12-21-am",
@@ -395,5 +429,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-21T17:24:43Z"
+ "updated_at": "2026-12-22T05:26:21Z"
 }
