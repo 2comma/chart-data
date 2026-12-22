@@ -1,0 +1,98 @@
+{
+ "schema": "chart-l-social-asklivermore-other/1",
+ "updated_at": "2026-12-22T18:34:53Z",
+ "note": "L's concise summaries of AskLivermore subscriber-only posts shared by the owner. Summaries only; no post text or links.",
+ "items": [
+  {
+   "id": "2026-12-22-pct",
+   "date": "2026-12-22",
+   "shared_at": "2026-12-22T18:12:00Z",
+   "title": "Rebalance in percent allocations",
+   "body": "- Restates the Dec 21 rebalance as percentages, showing each change and the new allocation.\n- **Core, sold entirely:** UNH ==2.31%==, MRK ==2.21%==.\n- **Core, trimmed (trim, then new weight):** CVX ==4.17%== to ==3.60%==, KO ==1.97%== to ==3.40%==, PG ==1.91%== to ==3.79%==, PLTR ==0.73%== to ==2.40%==, MSFT ==0.43%== to ==8.62%==, TXN ==0.41%== to ==6.06%==, BX ==0.38%== to ==4.21%==, AAPL ==0.34%== to ==9.48%==, CSCO ==0.33%== to ==3.14%==, LMT ==0.31%== to ==3.04%==, ADP ==0.25%== to ==3.08%==.\n- **Core, new positions:** COP ==3.59%==, PEP ==3.19%==, PANW ==2.03%==, STX ==0.54%==.\n- **Core, added (add, then new weight):** AMGN ==2.19%== to ==4.80%==, ABT ==1.81%== to ==4.25%==, NVDA ==0.96%== to ==8.28%==, MU ==0.81%== to ==3.51%==, AVGO ==0.35%== to ==4.53%==, AMD ==0.28%== to ==3.77%==.\n- **Core, unchanged:** HD ==3.68%==, VZ ==3.22%==, APH ==2.08%==, IBM ==1.72%==.\n- **10X, sold entirely:** XBI ==5.04%==, GLW ==1.79%==, CRM ==1.67%==, SNDK ==0.52%==.\n- **10X, trimmed (trim, then new weight):** ARM ==4.06%== to ==3.31%==, MSFT ==2.92%== to ==7.31%==, AAPL ==1.26%== to ==7.57%==, AMZN ==0.71%== to ==5.55%==, GOOGL ==0.65%== to ==5.66%==, META ==0.54%== to ==3.75%==, WMT ==0.53%== to ==5.71%==, NVDA ==0.43%== to ==6.98%==, AVGO ==0.35%== to ==3.80%==.\n- **10X, new positions:** ANT ==3.31%==, MRNA ==3.31%==, RKLB ==3.31%==, PLTR ==2.83%==, PANW ==2.39%==, STX ==0.59%==.\n- **10X, added (add, then new weight):** UMAC ==1.89%== to ==3.31%==, CAT ==1.60%== to ==3.31%==, SPCX ==1.22%== to ==5.51%==.\n- **10X, unchanged:** MU at ==5.38%==, AMD at ==4.93%==, TSLA at ==4.09%==, ISRG at ==3.91%==, CSCO at ==2.39%== and INTC at ==1.79%==."
+  },
+  {
+   "id": "2026-12-21-rebalance",
+   "date": "2026-12-21",
+   "shared_at": "2026-12-22T04:37:00Z",
+   "title": "Rebalance posted (dollar amounts)",
+   "body": "- Changes are made at the next day's market open. Subscribers can finish by the start of 2027.\n- **Core, sold entirely:** UNH and MRK, both outranked in his healthcare list.\n- **Core, trimmed:** CVX $4,247, KO $2,006, PG $1,940, PLTR $733, MSFT $411, TXN $391, BX $371, CSCO $330, AAPL $313, LMT $301, ADP $244.\n- **Core, new positions:** COP $3,684, PEP $3,272, PANW $2,084, STX $553.\n- **Core, added:** AMGN $2,263, ABT $1,866, MU $844, NVDA $659, AVGO $378, AMD $299.\n- **Core, unchanged:** HD, VZ, APH, IBM.\n- **10X, sold entirely:** XBI $4,383, GLW $1,561, CRM $1,454 (its software spot goes to PLTR), SNDK $448.\n- **10X, trimmed:** ARM $3,516, MSFT $2,505, AAPL $1,056, AMZN $585, GOOGL $532, META $451, WMT $428, NVDA $335, AVGO $282.\n- **10X, new positions:** ANT $2,899, MRNA $2,899, RKLB $2,899, PLTR $2,473, PANW $2,093, STX $519.\n- **10X, added:** UMAC $1,661, CAT $1,405, SPCX $688.\n- **10X, unchanged:** MU, AMD, ISRG, TSLA, CSCO, INTC.\n- A secondary weightings check is planned for Dec 30 to Jan 1."
+  },
+  {
+   "id": "2026-12-21",
+   "date": "2026-12-21",
+   "shared_at": "2026-12-21T21:47:00Z",
+   "title": "Rebalance expected that night",
+   "body": "- Says the rebalance is coming that night, once more large-institution inflow data arrives.\n- **Core:** not many changes expected; weight changes may be the main update.\n- **10X:** expects new names such as **ANT**, plus other adjustments."
+  },
+  {
+   "id": "2026-12-20",
+   "date": "2026-12-20",
+   "shared_at": "2026-12-21T03:36:00Z",
+   "title": "Rebalance pushed to Tuesday morning, Dec 22",
+   "body": "- Corrects the timing: Monday, Dec 21 will be used to review order flow, institutional inflows and timing cycles.\n- The actual rebalance moves to **Tuesday morning, Dec 22**.\n- Plan: keep winners, sell losers with deteriorating fundamentals, add new names, and adjust weights, most likely trimming defensives to add to tech."
+  },
+  {
+   "id": "2026-12-17",
+   "date": "2026-12-17",
+   "shared_at": "2026-12-18T23:53:00Z",
+   "title": "Tech's first big chance to hold a low: QQQ, SMH, XLK",
+   "body": "- Another strong portfolio day.\n- Calls this the first big chance in the downtrend for tech to hold its low and turn up. It is not confirmed and the rally could fail, but he says the setup is leaning bullish.\n- Points to **QQQ**, **SMH** and **XLK**. On the charts he attached, all three had broken above their Nov-Dec falling trendlines and were testing horizontal resistance."
+  },
+  {
+   "id": "2026-12-16",
+   "date": "2026-12-16",
+   "shared_at": "2026-12-17T09:49:00Z",
+   "title": "Strong day; watchlist adds COHR, ARM, RKLB and MU",
+   "body": "- Strong day for the portfolios. Markets are still weak short term, but he sees early bullish momentum building.\n- Watchlist adds: **COHR**, possibly starting an inverse head and shoulders as long as ==160== holds; **ARM**, held in the portfolio and looking for a low; **RKLB**, choppy sideways action that he reads as early accumulation; **MU**, held already and showing better signs.\n- He would not be too bearish, expecting at least a relief rally, while bases may take time to form. Rebalance on Dec 21."
+  },
+  {
+   "id": "2026-12-15",
+   "date": "2026-12-15",
+   "shared_at": "2026-12-15T08:58:00Z",
+   "title": "Rates backdrop and a sizing rule for high-risk names",
+   "body": "- Portfolios continue to hold up in weak markets. He thinks a rising-rate environment could take two to four earnings cycles to stabilize, though he sees early signs of buying ahead of a possible relief rally.\n- Positioning: stay only in top names with the strongest cash flows and keep rebalancing each cycle.\n- Risk rule: keep any single high-risk name at ==2.5%== or less, and all such names together at ==10%== or less of the portfolio.\n- Rebalance still set for Dec 21, with the secondary weightings check on Dec 30."
+  },
+  {
+   "id": "2026-12-13",
+   "date": "2026-12-13",
+   "shared_at": "2026-12-14T05:57:00Z",
+   "title": "Weekend note through the tech correction",
+   "body": "- Says both portfolios held up well through one of the worst tech corrections in recent years, which leaves room to adjust at the Dec 21 rebalance.\n- Expects markets to stay weak. He would not be too bearish, since many stocks are at levels where buyers may step in, but would not get aggressive either until a low is confirmed.\n- No tickers or changes."
+  },
+  {
+   "id": "2026-12-10",
+   "date": "2026-12-10",
+   "shared_at": "2026-12-11T02:20:00Z",
+   "title": "Since-start returns; watchlist adds AVAV, XLV, XME and NRG",
+   "body": "- Since start: **Core** ==-1.53%== against SPY at ==-6.43%==. **10X** ==-20.23%== against SMH at ==-36.10%==.\n- No changes in either portfolio ahead of the Dec 21 rebalance. His stated goal is to hold up until a bounce.\n- Watchlist highlights: **AVAV** after strong earnings, with dips acceptable while ==84== holds; **XLV** on dips if it forms a bull flag; **XME** metals as a discounted long-term hedge; **NRG**, a utility trying to turn into an uptrend.\n- He expects short-term weakness to continue and says the only goal is beating the benchmarks."
+  },
+  {
+   "id": "2026-12-07",
+   "date": "2026-12-07",
+   "shared_at": "2026-12-07T17:35:00Z",
+   "title": "Rebalance reminder for Monday, Dec 21",
+   "body": "- Confirms the rebalance for **Monday, Dec 21**, with a secondary weightings check on **Wednesday, Dec 30**.\n- Plan: keep winners, sell losers whose fundamentals are deteriorating, add potential new leaders, and adjust weights, most likely trimming defensives to lean toward high growth.\n- No tickers, entries or targets given."
+  },
+  {
+   "id": "2026-12-04",
+   "date": "2026-12-04",
+   "shared_at": "2026-12-04T18:40:00Z",
+   "title": "No changes; rebalance set for Dec 21-22; watchlist adds ASTS, XHB, GLD and MP",
+   "body": "- **Core** ==+2.87%== against SPY at ==-1.69%==. **10X** ==-13.72%== against SMH at ==-27.50%==.\n- No changes in either portfolio. The rebalance is set for Mon Dec 21 to Tue Dec 22, with a secondary weightings and cap check on Dec 30.\n- Watchlist highlights: **ASTS**, trying to confirm a low near its 200-week average; **XHB** and homebuilders, which may benefit from new-construction incentives; **GLD** as a long-term hedge on dips; **MP** and metals and mining, near the weekly 200 average.\n- He says markets are still searching for a low and asks subscribers to stay patient.\n- L's note: on the ASTS chart he attached, price (==30.39==) was below the labeled 200-week average (==33.95==)."
+  },
+  {
+   "id": "2026-12-02",
+   "date": "2026-12-02",
+   "shared_at": "2026-12-02T23:53:00Z",
+   "title": "Hold day; watchlist adds TSLA, PFE, CAVA and NBIS",
+   "body": "- Portfolios held up while markets closed red. **Core** ==+2.41%== against SPY at ==-1.73%==. **10X** ==-14.26%== against SMH at ==-29.62%==.\n- No changes in either portfolio. The rebalance is still about two weeks out.\n- Watchlist highlights: **TSLA** as a breakout candidate; **PFE**, a defensive healthcare name with a monthly golden cross forming; **CAVA** and **CMG**, fast-casual restaurants that may be forming bases; **NBIS**, said to be at its 200-week moving average, which he sees as a long-term add area.\n- He says it is too early to call a market bottom, though early signs are showing.\n- L's note: the NBIS chart he attached starts around Oct 2024, so a true 200-week average can't be computed from it. Treat that claim as unverified."
+  },
+  {
+   "id": "2026-11-29",
+   "date": "2026-11-29",
+   "shared_at": "2026-11-29T09:17:00Z",
+   "title": "Thanksgiving weekend update: 10X sells BEAM, EWZ and MSTR to buy ARM",
+   "body": "- Returns so far: **Core** ==+1.50%== against SPY at ==-3.13%==. **10X** ==-16.09%== against SMH at ==-32.00%==.\n- **Core:** no changes. A larger rebalance is planned in about two weeks, likely cutting defensive weights and adding to high growth.\n- **10X sells:** **BEAM** (biotech exposure already comes through XBI), **EWZ** (moving too slowly), and **MSTR** (prefers discounted companies over a Bitcoin proxy).\n- **10X buys:** **ARM** with the proceeds, which he sees at a better level for starting a position.\n- The attached weekly ARM chart (Nov 27) showed a close of ==171.55==, up ==12.71%== on the week."
+  }
+ ]
+}
