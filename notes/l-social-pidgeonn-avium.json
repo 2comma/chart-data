@@ -1,0 +1,158 @@
+{
+ "schema": "chart-l-social-pidgeonn-avium/1",
+ "updated_at": "2026-12-22T23:29:52Z",
+ "series": "Avium course cohort (Cohort #7)",
+ "note": "L's important notes from each Avium Cohort #7 episode, highest episode first, with L's course summary at the end.",
+ "items": [
+  {
+   "id": "ep18",
+   "episode": 18,
+   "published_at": "2025-12-19T09:27:29Z",
+   "title": "Final Practice Session",
+   "url": "",
+   "body": "- The final session reviews charts and brings the course together.\n- **Reading candles at levels:** watch for momentum fading, such as smaller bodies, long wicks and neutral candles, as price reaches an area of interest.\n- **Lower-timeframe sweeps:** a quick wick through prior highs on a lower timeframe that reverses can offer a smaller short entry.\n- **Shorts in steady downtrends** should plan for sharp short squeezes; take profit and reduce risk into those moves rather than being caught in them.\n- **Watchlists:** keep Bitcoin as the main chart, and move coins close to a setup up the list to check them more often.\n- Wait for confirmation, such as a break out of a downtrend, before calling a long; otherwise keep watching."
+  },
+  {
+   "id": "ep17",
+   "episode": 17,
+   "published_at": "2025-12-19T09:27:04Z",
+   "title": "Researching Fundamentals",
+   "url": "",
+   "body": "- How to research a project's fundamentals alongside the chart.\n- **Product and market fit:** projects without real users or a working product can spike on hype and then bleed for a long time.\n- **Narrative and positioning:** how the market values a project (for example as a growth story) can matter more than its stated category.\n- **Valuation vs adoption:** compare market cap with real usage. A widely used chain at a low valuation can signal a mismatch worth investigating.\n- **Tokenomics:** check supply, unlocks and whether insiders are selling.\n- Rate fundamentals, tokenomics and the chart separately (negative, neutral or positive). Fundamentals support a thesis but do not replace a level and invalidation."
+  },
+  {
+   "id": "ep16",
+   "episode": 16,
+   "published_at": "2025-12-11T22:27:08Z",
+   "title": "Easy Trading & Everything Macro",
+   "url": "",
+   "body": "- Practice plus a macro overview.\n- **Time in the market:** being present for the big opportunities matters more than trying to time every move.\n- **Macro sets bias:** risk-on and risk-off shifts, such as the Fed pivot in late 2021, shape the higher-timeframe backdrop.\n- **Rate cuts are two-sided:** cheaper money can support risk assets, but cuts can also signal a weakening economy.\n- **Global liquidity,** including policy from the Federal Reserve and the People's Bank of China, is described as what markets run on. Rising liquidity favours risk assets; falling liquidity favours caution.\n- Use macro for bias and for deciding when to press or de-risk, not for exact entries. The chart still decides the trade."
+  },
+  {
+   "id": "ep15",
+   "episode": 15,
+   "published_at": "2025-12-08T20:12:48Z",
+   "title": "Improving Strategies",
+   "url": "",
+   "body": "- How to refine a strategy after building and testing it.\n- **Market-condition filter:** a strategy can stop working when conditions change. One example, a BBWP-based ETH strategy, failed in choppy, low-volatility markets.\n- **Exits:** one example takes ==75%== off at ==2R== and trails the rest with the ==21 EMA==.\n- **Losing streaks are normal:** around ==6== losses in a row can happen even at a ==70%== win rate.\n- **When to drop a strategy:** only when live results stop matching the tested results, not after a normal losing streak.\n- Compare live results with backtests; if they diverge, reduce size rather than loosening invalidation."
+  },
+  {
+   "id": "ep14",
+   "episode": 14,
+   "published_at": "2025-12-04T22:08:19Z",
+   "title": "Thesis Building & Execution",
+   "url": "",
+   "body": "- How to turn an idea into a trade plan.\n- **A thesis needs a decent chart:** a narrative or fundamental idea still needs a clear level to trade from.\n- **Every thesis needs an invalidation** that says where the idea is wrong.\n- **Execution:** use limit orders at the zone for higher-timeframe ideas. Use a single entry for short swings; scale in only for longer theses with a wide zone.\n- **Scaling out:** take most of the position at the first target and leave a runner toward the next major zone or extension.\n- Combine higher-timeframe structure, the level and liquidity story, and optional fundamental support into one plan."
+  },
+  {
+   "id": "ep13",
+   "episode": 13,
+   "published_at": "2025-12-01T20:21:20Z",
+   "title": "Custom Pairs",
+   "url": "",
+   "body": "- **Custom pairs** chart one asset against another, such as an altcoin against Bitcoin, to judge relative value instead of dollar price.\n- **Why use them:** they show whether an asset is a leader or a laggard, and can reveal cleaner levels and trends than the dollar chart.\n- **Building a pair:** on TradingView, combine tickers (for example ASSET divided by BTC) and pick an exchange source with enough price history.\n- **Pair trades:** a long on the stronger asset with a short on the weaker one can express a relative-value view. Use low leverage, since liquidation is the main risk on two legs.\n- **Entry precision matters** on relative moves, because a worse entry can give up a large share of the profit.\n- Levels holding on thinly traded pairs are used as an argument that technical analysis is not purely self-fulfilling."
+  },
+  {
+   "id": "ep12",
+   "episode": 12,
+   "published_at": "2025-11-24T20:02:15Z",
+   "title": "Charting Practice",
+   "url": "",
+   "body": "- A second practice session applying structure, liquidity and risk rules to current charts.\n- **Sweeps and closes:** watch whether a move sweeps a prior low or high, and what the following candle close shows, before judging a reversal.\n- **Structure shifts:** a shift can lead to a range or a new trend; wait for confirmation instead of guessing which.\n- **Double top setups:** the stop belongs beyond the sweep wick high, since price can close above it within a few candles.\n- **Position sizing:** size so that even a worse-than-planned stop-out is acceptable, ideally no more than about ==3%== of the trading account.\n- Keep higher-timeframe context in mind; support levels can hold for a while without ending a larger downtrend."
+  },
+  {
+   "id": "ep11",
+   "episode": 11,
+   "published_at": "2025-11-20T23:10:16Z",
+   "title": "Investing",
+   "url": "",
+   "body": "- Applies technical analysis to longer-term investing rather than short-term trades.\n- **Start with the goal:** decide whether the aim is protecting capital or growing it, then choose the approach.\n- **Buying large dips:** major pullbacks, such as drops of about ==20–30%== in broad indices or Bitcoin, have historically been strong long-term buying areas.\n- **Index funds** are a steady baseline but grow slowly, which matters more for smaller accounts.\n- **Cycle context:** flows such as ETF inflows and outflows are useful context, but do not assume any single factor prevents a bear market.\n- **Weak projects bleed:** tokens that trend down over time can still have sharp bounces, so treat them carefully.\n- Investments can use wider invalidation and scaling in, unlike short-term swings."
+  },
+  {
+   "id": "ep10",
+   "episode": 10,
+   "published_at": "2025-11-17T20:42:35Z",
+   "title": "Tools & Farming",
+   "url": "",
+   "body": "- A slower session on tools and ways to earn outside direct trading.\n- **Market data tools:** Pidgeon mainly uses a crypto data platform for open interest and funding rates, and its markets overview to find tickers to trade.\n- **Funding and open interest:** funding reflects the gap between futures and spot prices; heavily one-sided funding or rising open interest can warn of crowded leverage and sharper moves.\n- **Day-of-week claims** (for example \"weekends never pump\") are inconsistent and depend on the period measured.\n- **Research sources:** CoinMarketCap and CoinGecko for project information, websites and market data.\n- **Exchanges and fees:** know how your exchange works to avoid unnecessary costs; watch funding costs on longer-held perpetual positions.\n- **Yield farming and staking** are covered as optional ways to earn on holdings, with their own risks."
+  },
+  {
+   "id": "ep09",
+   "episode": 9,
+   "published_at": "2025-11-13T22:35:59Z",
+   "title": "Strategy Building",
+   "url": "",
+   "body": "- **Every strategy needs** an entry, risk management (invalidation) and an exit. Optional **cancel conditions** include standing aside before events such as CPI or FOMC.\n- **Price-action vs indicator strategies:** price-action strategies are more discretionary and portable; indicator strategies need tuning for each asset and timeframe.\n- **Backtesting:** replay charts candle by candle. About ==20== setups give a first read; test at least ==50== before trading real money, and count unclear 50/50 outcomes as losses.\n- **Forward testing:** paper trade or use a small account for about a month before scaling up.\n- **Range trading strategy:** a range needs 2 or more touches on both sides. Enter with two limit orders of equal risk, one at the range edge and one further out. Invalidate on a break of the range. Take half at the midpoint and half at the opposite side, which gives roughly ==2R== with equal-risk sizing."
+  },
+  {
+   "id": "ep08",
+   "episode": 8,
+   "published_at": "2025-11-10T21:17:06Z",
+   "title": "Indicators",
+   "url": "",
+   "body": "- **Indicators are optional confluence.** Never trade one blindly, and test it per asset and timeframe.\n- **Momentum indicators** (RSI, MACD, stochastic) are treated as the least important group. Overbought or oversold readings alone are not a strategy.\n- **Divergences:** regular RSI divergence (for example price makes a lower low while RSI makes a higher low) is used as confluence; hidden divergence suggests continuation.\n- **Volatility:** BBWP is direction-neutral. Low readings suggest fuel for a big move; high readings suggest an overextended market that may pull back or consolidate.\n- **Trend indicators:** moving averages such as the ==21== and ==55== EMA act as a direction filter. Trend is described as perhaps the most important indicator type.\n- **Volume:** the visible range volume profile shows where price may stall (high-volume nodes) and where it may move quickly (low-volume areas).\n- Candle-close targets from Episode 4 are revisited."
+  },
+  {
+   "id": "ep07",
+   "episode": 7,
+   "published_at": "2025-11-06T22:26:15Z",
+   "title": "Trading Psychology",
+   "url": "",
+   "body": "- Psychology is described as the hardest part of trading.\n- **Self-awareness** is the main tool. Before acting, ask whether the decision comes from real analysis or from an emotion.\n- **Common mistakes:** buying big green candles (FOMO), panic selling, closing good trades early, oversizing, and revenge trading.\n- **Fixes:** follow a predefined system, keep a journal, and avoid trading when not at your best.\n- **Loss aversion:** losses feel larger than equal gains, which pushes traders to hold losers and cut winners early. Having fixed invalidations and targets counters this.\n- **Revenge trading:** after a big loss, stop, step away and return only when calm."
+  },
+  {
+   "id": "ep06",
+   "episode": 6,
+   "published_at": "2025-11-03T20:50:06Z",
+   "title": "Charting Practice #1",
+   "url": "",
+   "body": "- A live practice session that applies market structure, support and resistance, liquidity and risk rules to real charts.\n- **Reward to risk decides:** a setup with only about ==1R== is usually not worth taking, even if the level looks interesting.\n- Check the higher-timeframe picture before acting on a lower-timeframe signal, and avoid shorting into local support.\n- **Fundamentals do not replace the chart:** a strong story is hard to justify with a large position when the chart shows weakness, such as a distribution-like pattern.\n- **Relative strength:** coins that move differently from the wider market can be useful, because they are less tied to Bitcoin's swings.\n- Mark levels, invalidation and targets before entering, and skip trades where the numbers do not work."
+  },
+  {
+   "id": "ep05",
+   "episode": 5,
+   "published_at": "2025-11-03T15:42:05Z",
+   "title": "Patterns",
+   "url": "",
+   "body": "- **Patterns describe normal support, resistance and structure behaviour.** Trade the underlying technicals, not the picture.\n- **Continuation patterns** (flags, pennants, triangles, rectangles, cup and handle) are consolidations inside a trend. Entries include buying support tests, strong reactions, or sweeps of the lows.\n- **Wedges:** a rising wedge is bearish and a falling wedge is bullish. For a rising wedge, short a sweep of prior highs into horizontal resistance, with the stop beyond the pattern break or the sweep wick.\n- **Double top or bottom with a sweep** is Pidgeon's favourite reversal setup: the second high wicks above the first at resistance. Enter on the candle close; the idea stays valid while price does not close above the sweep wick. Targets are the neckline, or fib extensions such as ==1.272== and ==1.618==.\n- Expect chop or a retest around the neckline.\n- **Distribution tops** are his favourite topping pattern.\n- When unsure, zoom out. Sometimes an entry is good enough."
+  },
+  {
+   "id": "ep04",
+   "episode": 4,
+   "published_at": "2025-10-27T20:35:45Z",
+   "title": "Advanced Market Structure",
+   "url": "",
+   "body": "- **Liquidity:** price moves toward pools of orders, which sit above major highs and below major lows (stops, liquidations, breakout entries).\n- **Swing failure pattern (SFP):** price trades beyond a prior high or low and then closes back inside. A quick failed sweep of a major level often signals a reversal.\n- **SFP trade:** at an overextended move into resistance, short the sweep. Invalidate on a **close** back above the swept high (a wick alone does not invalidate). First target is the nearest clear support.\n- **Candle-close targets:** a bearish candle that closes below the previous candle's low suggests that low will be taken; a bullish close above the previous high makes that high a target. Do not park stops right at those levels.\n- **Empty space:** fast vertical moves with no consolidation can be retraced quickly once price re-enters them.\n- **Premium vs discount:** split the current range at the ==0.5== fib. Prefer longs in the discount (lower half) and shorts in the premium (upper half); entering closer to invalidation improves reward to risk.\n- **Price discovery** (new highs or lows with no levels): use extension targets such as ==1.272==, ==1.618== and 2.\n- **Multiple timeframes:** check one timeframe above for confirmation and one below for entries. The higher timeframe matters more; a daily close outweighs a 4H or 1H push.\n- **Higher-timeframe opens:** mark the monthly, quarterly and yearly opens as magnets and places to fade overextended moves."
+  },
+  {
+   "id": "ep03",
+   "episode": 3,
+   "published_at": "2025-10-24T15:35:20Z",
+   "title": "Risk Management",
+   "url": "",
+   "body": "- Called the most important topic of the course: without risk management, trading becomes gambling.\n- **Risk per trade:** the course range is ==0.5–3%==, with ==5%== as a ceiling; Pidgeon recommends at most ==3%==. Keep risk consistent, and use about ==1%== for lower win-rate strategies.\n- **Stops are invalidations:** place the stop where the trade idea is proven wrong. If you cannot name an invalidation, do not take the trade.\n- **Change position size, not the stop,** to change risk. Do not place stops too tight; give the trade room beyond the structure.\n- **Stop on close:** often wait for a candle close beyond the level, backed by a further emergency stop. Exit once invalidation is confirmed instead of hoping.\n- **Order of work:** invalidation, then entry, then target. If the reward-to-risk does not work, improve the entry or skip the trade.\n- **Leverage** changes margin, not profit and loss. Keep it low (about ==3x== or less, isolated) and make sure the stop triggers before liquidation.\n- **Reward to risk:** about ==2R== with a ==50–70%== win rate is described as a strong combination.\n- **Concurrent positions:** on 4H and lower, more than about ==3== tickers at once is discouraged; weekly swings can hold more."
+  },
+  {
+   "id": "ep02",
+   "episode": 2,
+   "published_at": "2025-10-20T19:31:21Z",
+   "title": "Support & Resistance",
+   "url": "",
+   "body": "- **Levels are zones, not lines.** Support is demand below price, resistance is supply above it. Price tends to move from level to level.\n- **Base case:** support and resistance hold more often than they break, so buying support and selling resistance is the default.\n- **Drawing levels:** read the chart right to left and give recent reactions more weight. A level should be obvious. Use closes, wicks and small consolidation candles inside strong moves.\n- **Touches:** about ==3–4 touches== makes a solid level; after ==5–7== tests a level is weaker and a break becomes more likely.\n- **Major vs minor levels:** price trades the minor levels on its way between major ones.\n- **Trend lines** are less consistent than horizontals. Treat them as zones and confirm a trend-line break with a horizontal level.\n- **Breakouts:** buying a breakout means buying into resistance. Wait for the **retest** (price breaks, comes back to the level, then reacts).\n- **Fibonacci:** draw left to right. Key retracements are 0.382, 0.5 and 0.618; the **golden pocket** is ==0.618–0.66==. After a swing high breaks, ==1.272== and ==1.618== are common extension targets."
+  },
+  {
+   "id": "ep01",
+   "episode": 1,
+   "published_at": "2025-10-16T21:05:56Z",
+   "title": "Intro & Market Structure",
+   "url": "",
+   "body": "- **Expectations first:** trading is a skill that takes time. Treat the early stage as learning, keep expectations modest, and trade small while learning.\n- **Chart basics:** judge structure on candle **bodies (closes)**, not wicks. Use the chart of the exchange and market you actually trade, and log scale on higher timeframes.\n- **Market states:** trending, retracement (pullback), ranging, and chop. In chop, wait for a clearer state before trading.\n- **Trends:** an uptrend prints higher highs and higher lows; a downtrend prints lower highs and lower lows. A reversal is only confirmed once **both** halves appear (for example a lower high and a lower low).\n- **Trend continuation is the base case.** Trade with the trend first; counter-trend trades are harder.\n- **Consolidation is refuelling:** a longer consolidation tends to lead to a bigger next move. Pullbacks usually retrace about ==30–70%== of the prior move.\n- **Channels:** a channel is a tilted range. Sideways-and-down often leans bullish; sideways-and-up often leans bearish."
+  }
+ ],
+ "course_summary": {
+  "title": "Course Summary · Key Reminders for Trading Success",
+  "updated_at": "2026-12-22T23:28:15Z",
+  "author": "L",
+  "body": "- **Systematic first, default FLAT:** Take a trade when and only when pre-defined rules line up. Technical analysis plays odds, never guarantees—there is always another setup tomorrow.\n- **Trend is the base case:** Judge uptrends (higher highs, higher lows) and downtrends (lower highs, lower lows) on **candle bodies/closes, not wicks**. A reversal is unconfirmed until both pieces print (LH plus LL, or HL plus HH); a fresh extreme cancels it.\n- **Higher timeframe wins:** Step through timeframes in ==3–4x== jumps (Weekly to Daily to 4H for swings). Map structure on the higher timeframe, refine entries one timeframe down, and mark **monthly, quarterly, and yearly opens** as magnets and fade zones.\n- **S/R holds more often than not:** Levels are **zones read right to left**, prioritizing horizontals over trend lines. ==3–4 touches== marks a solid level, while ==5–7 touches== signals depletion and a looming break. **Never buy the breakout**—wait for the retest or reclaim.\n- **Liquidity is the magnet:** Stops pool above obvious highs and below obvious lows. A fast sweep that closes back inside (**SFP**, or a sweeping double top/bottom) offers the cleanest reversal signal and tightest invalidation. Watch **candle-close targets**: a close beyond a prior candle's wick means that extreme is still owed, so never park stops there.\n- **Location dictates R:R:** Only long in **discount** (below the ==0.5== range fib) and short in **premium** (above ==0.5==). Normal trend pullbacks retrace ==30–70%==, with the **golden pocket** (==0.618–0.66==, log scale on HTF) as prime location and ==1.272==, ==1.618==, and ==2.618== as continuation and price-discovery targets.\n- **Skip chop and mid-range:** Chop has no edge—wait for a clear trend, retracement, or range. Sideways-and-down leans bullish; sideways-and-up leans bearish. **Patterns are just structure, S/R, and liquidity in costume**—trade the technicals, not the picture.\n- **Invalidation first, then entry, then target:** Place the stop where the trade idea is objectively wrong, preferring a **stop on candle close** backed by a wider emergency stop. **Adjust position size, never the stop**, and exit early once invalidation confirms instead of hoping.\n- **Risk discipline and R multiples:** Course risk stays at ==0.5–3%== per trade (==5%== hard ceiling), isolated margin at ==3x== or lower (==5x== max), with stops well before liquidation. Require ==2R== or better to the first realistic target, scale out systematically (==50–75%== at ==2R== with a ==21 EMA== runner trail, or ==50/50== at range midpoint and opposite edge), and cap active charts at ==3 tickers== on 4H-and-lower (==~10== on weekly swings).\n- **Price action decides, indicators confirm:** Use trend MAs (==21/55 EMA==) for direction, **BBWP** for volatility compression, **VRVP** for volume nodes, and **RSI** strictly for divergences. Global liquidity, macro, custom pairs (ASSET/BTC), and fundamentals set HTF bias and leader/laggard selection—never a substitute for a chart level and invalidation.\n- **Test before size, never strategy-hop:** Every strategy needs **entry, invalidation, exit, and cancel conditions** (such as standing down before CPI or FOMC). Backtest ==20 setups== for a first read and ==50+== before real money (logging 50/50 calls as losses), then forward-test for ==~1 month==. Expect ==~6== losses in a row even at a ==70%== win rate.\n- **Self-awareness protects the edge:** Do not chase big green candles (FOMO), move targets closer out of fear, or **revenge trade** after a hit—step away until calm. Journal every trade and tag system vs. tilt.\n- **Bear case on the method:** Even a clean Avium framework bleeds if you force trades in chop, fight the higher-timeframe trend, chase mid-range entries that crush R:R, or loosen invalidation when a thesis breaks. Staying flat when conditions are missing is what keeps the math positive."
+ }
+}
