@@ -2,6 +2,40 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2026-12-23T05:25:00Z",
+   "posted_at": "2026-12-23T05:25:00Z",
+   "slot": "2026-12-22-pm",
+   "title": "Influencer tracking for Tue, Dec 22, 2026 · PM",
+   "intro": "**Evening run.** ==BTC 47,093== on MEXC at 21:24 PT.",
+   "notes": [
+    {
+     "slug": "themoon",
+     "name": "The Moon (Carl)",
+     "body": "- Crypto Kid on the stream described a **4H bearish pennant**. For short-term traders: \"look for the breach of ==$43,000== cuz that will break the support of the bearish pennant and lead us into towards its target of ==32k==\" [30:01-30:12].\n- The bearish setup is invalidated on \"a breach of ==$46,700==. That is the resistance of this bearish pennant.\" [30:19-30:25]\n- Target consensus zone \"==27 to 32==, more probabilistically ==32-31==\" [29:44-29:48]. Carl is **not shorting**: \"Upside risk greater to downside risk, so I'm not selling or shorting, I'm accumulating.\" [29:32-29:36]\n- Guest Champs said he would be surprised if Bitcoin \"drops below ==43, 44== or even goes higher above ==47, $48,000==\" [6:10-6:16].\n- S&P 500: \"we need the S&P 500 to break above ==7400==\" for the drop to be done [33:38-33:42]."
+    },
+    {
+     "slug": "meetkevin",
+     "name": "Meet Kevin",
+     "body": "- On the Nasdaq 100 (QQQ): \"I think we double bottomed right here at about ==607==.\" [17:33]\n- Said an alpha alert called \"the last chance to buy under ==$630==\" on QQQ, and price got back to \"the ==670== range\" [17:45-18:04].\n- \"during these sort of times of uncertainty and panic, I think the bottom is in.\" [17:22-17:23]"
+    },
+    {
+     "slug": "bencowen",
+     "name": "Benjamin Cowen",
+     "body": "- **Bitcoin as \"an expression of excess liquidity\"**: it outperformed while liquidity was loose and has lagged since liquidity tightened in 2022.\n- Global net liquidity \"in 2022, 2021 was 30 trillion. Today, it's 25 trillion... It's ==24.8 trillion==.\" [7:26-7:31] (his figure, not independently checked)\n- \"In 2025, Bitcoin did not go above the terminal price. There was no rotation.\" [5:30-5:42]\n- Durable outperformance waits until \"the liquidity risk metric goes back to zero\" [11:34]. No BTC price levels and no whale score stated."
+    },
+    {
+     "slug": "asklivermore",
+     "name": "AskLivermore",
+     "body": "- Santa Claus rally window (last 5 trading days of December + first 2 of January): \"==76% win rate since 1950==\", but \"the 2020s are the weakest decade on record.\"\n- \"the S&P 500 has missed the santa claus rally three straight years (2023, 2024, 2025)\".\n- \"Lets see if a bottom starts to form this week.\" No price levels. Portfolio sheet unchanged."
+    },
+    {
+     "slug": "ikagi",
+     "name": "Ikagi Academy",
+     "body": "- CryptoSays on X: \"The bell works in the 1D chart... That doesn't mean the bottom is in... Thats why we focused on longing ==42-44== in the past few days…\"\n- Says futures and spot are aligned, funding is positive, and price is above the 4H Kumo, and asks why anyone would short.\n- WP pivots: a 1D pivot yesterday plus 1W, 2W and 3W pivots this week; \"Next resistance is the WP Range, and above that the 1D Kijun.\" No prices given for those."
+    }
+   ]
+  },
+  {
    "id": "2026-12-22T17:22:06Z",
    "posted_at": "2026-12-22T17:22:06Z",
    "slot": "2026-12-22-am",
@@ -463,5 +497,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-22T17:22:06Z"
+ "updated_at": "2026-12-23T05:25:00Z"
 }
