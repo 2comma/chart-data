@@ -2,6 +2,13 @@
  "schema": "chart-l-analysis/1",
  "posts": [
   {
+   "id": "2026-12-23T00:09:26Z",
+   "posted_at": "2026-12-23T00:09:26Z",
+   "for_date": "2026-12-22",
+   "title": "Macro read for Tue, Dec 22, 2026",
+   "body": "**What happened and why.** Crypto staged a sharp rebound on Tuesday, December 22, decoupling from softer US stocks. Bitcoin rose ==+6.66%== to close near ==$48,020== (MEXC perpetuals), with Ether up ==+4.01%== and Solana up ==+4.16%==, while Zcash surged ==+28.36%== following recent attention around its December 17 post-quantum network upgrade (MEXC perpetuals). Even after the bounce, the Crypto Fear & Greed Index (a 0–100 crowd mood gauge; 10 or below signals extreme fear) sits at ==10== (Alternative.me), showing investors remain deeply defensive. US stocks lagged: the S&P 500 slipped ==-0.42%== to ==7,318.07==, staying below its 200-day moving average (a long-term trend line) of ==7,385.07== (Yahoo Finance), while the VIX (a stock-market volatility gauge) ticked up to ==17.35== (Yahoo Finance), still inside its calm 15–25 middle band.\n\n**What's next.** The next major scheduled macro event is the Federal Reserve's January 26–27, 2027 interest-rate decision (Federal Reserve calendar), following the ==25 bp== (basis points, each 0.01%) hike on December 9 to a ==4.00%–4.25%== target range (FRED). Prediction-market odds on Polymarket currently price an ==84.5%== chance of another ==25 bp== hike and a ==14.5%== chance of no change (gamma-api.polymarket.com, $23.1M volume). As a market expectation, not a trade call: if upcoming inflation data or Fed commentary cools rate-hike odds toward a pause, both stocks and crypto typically rally as borrowing-cost pressure eases; if hike expectations firm further or shift toward a larger move, risk assets usually face renewed selling.\n\n**What could be wrong.** One-day crypto rallies out of extreme fear often fade when major longer-term trend lines remain overhead and the Fed is still leaning hawkish, and thin late-December holiday liquidity can exaggerate price swings in both directions."
+  },
+  {
    "id": "2026-12-22T00:46:57Z",
    "posted_at": "2026-12-22T00:46:57Z",
    "for_date": "2026-12-21",
@@ -86,5 +93,5 @@
  ],
  "events": {},
  "explanations": {},
- "updated_at": "2026-12-22T00:46:57Z"
+ "updated_at": "2026-12-23T00:09:27Z"
 }
