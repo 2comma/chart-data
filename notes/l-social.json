@@ -2,6 +2,30 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2026-12-23T17:27:07Z",
+   "posted_at": "2026-12-23T17:27:07Z",
+   "slot": "2026-12-23-am",
+   "title": "Influencer tracking for Wed, Dec 23, 2026 · AM",
+   "intro": "**Morning run.** ==BTC 47,011.87== on MEXC at 09:25 PT. No new price levels from anyone this run.",
+   "notes": [
+    {
+     "slug": "meetkevin",
+     "name": "Meet Kevin",
+     "body": "- Short \"the bill sucks\": says the Export Control Modernization Act, passed by the House and Senate, is \"basically a giant middle finger to China\" [00:34-00:39], with penalties of up to four times the transaction value and a 10-year lookback [00:42-00:46].\n- Argues it pushes China to make its own chips and decouple, \"which is how de-dollarization starts\" [01:10-01:13].\n- \"Theoretically, he could veto this. A veto would be probably pretty bullish for the chip market.\" [02:53-02:57]\n- No price levels."
+    },
+    {
+     "slug": "themoon",
+     "name": "The Moon (Carl)",
+     "body": "- Posted \"WEEX: How To Cut Trading Fees By 50%!!!\", a sponsored exchange-fee and WXT token promo. No BTC levels.\n- Stream \"PCE INFLATION DATA LIVE! (What This Means For Bitcoin Today)\" has no captions yet, so it was not reviewed this run."
+    },
+    {
+     "slug": "asklivermore",
+     "name": "AskLivermore",
+     "body": "- On X: \"There's been so much negative news everyday that everyone is too tired to care anymore. This is a good sign that a bottom is coming, or is already in.\" No price levels. Portfolio sheet unchanged."
+    }
+   ]
+  },
+  {
    "id": "2026-12-23T05:25:00Z",
    "posted_at": "2026-12-23T05:25:00Z",
    "slot": "2026-12-22-pm",
@@ -497,5 +521,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-23T05:25:00Z"
+ "updated_at": "2026-12-23T17:27:07Z"
 }
