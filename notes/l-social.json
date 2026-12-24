@@ -2,6 +2,30 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2026-12-24T17:27:30Z",
+   "posted_at": "2026-12-24T17:27:30Z",
+   "slot": "2026-12-24-am",
+   "title": "Influencer tracking for Thu, Dec 24, 2026 · AM",
+   "intro": "**Christmas Eve AM check.** ==BTC 49,748== on MEXC at 09:27 PT. Two streams could not be read yet (The Moon, Meet Kevin) and will be retried.",
+   "notes": [
+    {
+     "slug": "mmcrypto",
+     "name": "MMCrypto",
+     "body": "- BTC daily chart. Says price is putting in a low and a **higher low** after about a year of downtrend, with a candle close \"roundabout at ==50,500==\" [02:04-02:11].\n- **Not screaming bullish**: \"We are still kind of in a downtrend. We didn't put in a higher high yet\" [02:17-02:21].\n- Says ==38,500== (realized price) is possible, and asks whether ==35,800== happens [02:26-02:54].\n- Wants a **daily candle close above ==50,450==**, the previous weekly rejection, with volume, and ==50,500== confirmed as support, before he is more confident in a reversal [03:02-03:26].\n- If that daily close happens, the W-pattern measured target is \"==57,800== US dollars give or take\" [04:04-04:17].\n- Says his open BTC trade is in profit, but he is still in the red on this cycle-bottom attempt after liquidations [00:29-01:08]."
+    },
+    {
+     "slug": "ikagi",
+     "name": "Ikagi Academy",
+     "body": "- Joe (@CryptoSays) on X: \"Chikou finally out of the Kumo, let's see if we can finally break the WP Range\" after THE CLOCK Q&A [X, 11:20 PM PT Dec 23]. Later: \"Oh that's a check for the 4H Pivot too!\" No price written in either post.\n- Joe: \"**The Bitcoin bottom is not where most people are looking.** We think the 2027 structure is a range,\" with timing pivots he says are already on the chart. No price given. This was a promo for his Dec 29 report.\n- Joe: \"A rise in liquidity is not automatically a reason to be bullish.\" The attached report page says a disorderly debt-ceiling episode, with the 10-year yield holding above ==5.25%-5.50%==, would move the regime toward the bear case.\n- THE CLOCK Q&A stream, **AI Mode summary, no transcript**, so every figure below is NEEDS REVIEW: BTC range about ==43,300-47,000==; a 4H close and retest above ==47,000== targets ==51,000-53,000==; a 4H close below ==45,300== opens ==43,000==, ==40,000== or ==38,000-39,000==. The $100 XRP year-end target was dismissed."
+    },
+    {
+     "slug": "jakeclaver",
+     "name": "Jake Claver",
+     "body": "- Live Q&A, **AI Mode summary, no transcript**, so every figure is NEEDS REVIEW: XRP ==$0.80== called strong resistance not crossed in over 30 days; bullish XRP year-end outlook, with market expectations of $10 to $13 mentioned. BTC expected to see more downside below its 200-day MA. Gold pullback to ==$2,100-$2,200== and another ==30%== S&P downside mentioned. No entries or stops."
+    }
+   ]
+  },
+  {
    "id": "2026-12-24T05:24:02Z",
    "posted_at": "2026-12-24T05:24:02Z",
    "slot": "2026-12-23-pm",
@@ -550,5 +574,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-24T05:24:03Z"
+ "updated_at": "2026-12-24T17:27:31Z"
 }
