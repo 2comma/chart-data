@@ -2,6 +2,13 @@
  "schema": "chart-l-analysis/1",
  "posts": [
   {
+   "id": "2026-12-24T00:13:25Z",
+   "posted_at": "2026-12-24T00:13:25Z",
+   "for_date": "2026-12-23",
+   "title": "Macro read for Wed, Dec 23, 2026",
+   "body": "**What happened and why.** Today (Dec 23), the Bureau of Economic Analysis reported November PCE (Personal Consumption Expenditures, the Federal Reserve's main inflation measure). Core inflation (excluding food and energy) rose to ==3.4%== year over year, above the ==3.3%== consensus and October's ==3.3%== — the highest reading since November 2023 (monthly core ==+0.2%==; headline eased to ==3.8%== from ==3.9%==, ==+0.1%== monthly; source: BEA / CryptoBriefing). Stocks brushed off the hot print as chip and healthcare shares rebounded: the S&P 500 rose ==+0.82%== to ==7,378.44== (Yahoo Finance), and the VIX (a Wall Street gauge of expected 30-day stock swings) fell to ==15.68== from ==17.35== (Yahoo Finance / CBOE). Crypto gave back part of Tuesday's bounce: Bitcoin fell ==-2.04%== (MEXC) and the Crypto Fear & Greed index (a 0–100 crowd mood index; under 25 is extreme fear) ticked up to ==13==, still deep in extreme fear (Alternative.me).\n\n**What's next (expectation, not a call).** Prediction market Polymarket now prices an ==87.5%== chance of a ==+25 bp== (bp = basis point, 0.01%) Fed rate hike at the January 26–27 meeting, up from ==84.5%== yesterday (Polymarket, ==$24.4M== volume). The next major data point is the December jobs report on Friday, January 8 at 8:30 AM ET, followed by December Consumer Price Index (CPI) inflation on Wednesday, January 13 (Bureau of Labor Statistics). If jobs or CPI come in hotter than expected, January hike odds would likely lock in near 90% or higher and weigh on both stocks and crypto. A cooler print could ease hike odds and give both markets room for a broader relief bounce, especially in heavily fearful crypto.\n\n**What could be wrong:** Holiday-thin year-end trading can exaggerate single-day stock and crypto moves, and even one cooler January data print may not stop the Fed from hiking if core inflation stays near ==3.4%==."
+  },
+  {
    "id": "2026-12-23T00:09:26Z",
    "posted_at": "2026-12-23T00:09:26Z",
    "for_date": "2026-12-22",
@@ -93,5 +100,5 @@
  ],
  "events": {},
  "explanations": {},
- "updated_at": "2026-12-23T00:09:27Z"
+ "updated_at": "2026-12-24T00:13:25Z"
 }
