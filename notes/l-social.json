@@ -2,6 +2,35 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2026-12-24T05:24:02Z",
+   "posted_at": "2026-12-24T05:24:02Z",
+   "slot": "2026-12-23-pm",
+   "title": "Influencer tracking for Wed, Dec 23, 2026 · PM",
+   "intro": "**Evening run.** ==BTC 47,301== on MEXC at 21:22 PT. Notes on what creators said; not trade calls.",
+   "notes": [
+    {
+     "slug": "themoon",
+     "name": "The Moon (Carl)",
+     "body": "- Carl's PCE stream (retry, captions now available): BTC broke above the bearish pennant but \"it's not sustained\"; the wick to ==$49,600== [16:28] came on an Anthropic post and perp volume, not spot.\n- Even though BTC \"surpassed the invalidation level, uh which was ==46.7==\" [21:35-21:37], he is \"not completely abandoning the bearish bias\"; his five-chart ==$30,000== scenario is \"still on play\" [22:26-22:32], but he says he is not shorting or selling.\n- Downside could stop \"at 37, maybe it stops at 39\" [22:47]. If BTC loses ==43.7==, \"we will have to put a blind eye to Bitcoin for another month\" until end of January [23:51-23:58].\n- **ZEC**: head-and-shoulders target reached, bullish divergence; \"we could still very much correct into the ==$300==\" [33:48-33:51]. Small long-term DCA only, he is not buying more.\n- **ETH**: below pennant support, retest failing; if confirmed by two more weekly candles, \"rejection towards the ==1,100s==\" [37:56-38:10]. ETH/BTC is trying to break its 2022-2026 resistance; confirmation \"more clear\" by end of January [38:41-39:05]."
+    },
+    {
+     "slug": "meetkevin",
+     "name": "Meet Kevin",
+     "body": "- QQQ: says they flagged buying \"around ==$630== per share on the Qs\" earlier and \"now here we are at 677\"; \"if we can hold this ==675== line ... then we've squeezed out the sellers\" [15:37-15:53].\n- Says \"I did send a couple sells on Monday\" on his chip positioning near 670-675 [12:45] (paid alerts, tickers not named).\n- Circle: \"I sold Circle stock in the 60s ... It's now at like 46 bucks\"; not rebuying [10:34-10:43].\n- On Tom Lee / BitMine: criticizes the ==$188 million== 2026 pay package."
+    },
+    {
+     "slug": "cryptocrewuniversity",
+     "name": "Crypto Crew University",
+     "body": "- Steve on X: \"For only the SECOND time ever, BTC is approaching a weekly 50/200 MA Death Cross, projected for early January,\" and asks whether a death cross always means more downside, pointing to February 2023. No price given.\n- CCU short \"The Smart Money Wick Pattern You're Missing\" — title only, no level."
+    },
+    {
+     "slug": "ikagi",
+     "name": "Ikagi Academy",
+     "body": "- Joe on X: \"What sits underneath BTC at ==$46.9K== into Christmas?\" — ==$10.6B== in BTC options expire Dec 25 on thin holiday liquidity; \"Puts cluster at ==$45K==, ==$40K==, and ==$35K==; max pain near ==$60K==\"; ==$77.4M== left BTC ETFs yesterday. \"Respect levels, not noise.\"\n- On ZEC: \"Time ALWAYS speaks the truth. I like what I see\" (chart image, no level in text).\n- THE CLOCK Q&A stream on XRP and the $100 target had no captions yet; review pending."
+    }
+   ]
+  },
+  {
    "id": "2026-12-23T17:27:07Z",
    "posted_at": "2026-12-23T17:27:07Z",
    "slot": "2026-12-23-am",
@@ -521,5 +550,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-23T17:27:07Z"
+ "updated_at": "2026-12-24T05:24:03Z"
 }
