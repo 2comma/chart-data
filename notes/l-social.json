@@ -2,6 +2,25 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2026-12-25T17:24:41Z",
+   "posted_at": "2026-12-25T17:24:41Z",
+   "slot": "2026-12-25-am",
+   "title": "Influencer tracking for Fri, Dec 25, 2026 · AM",
+   "intro": "Christmas morning run. ==BTC 49,495== on MEXC at 09:24 PT.",
+   "notes": [
+    {
+     "slug": "themoon",
+     "name": "The Moon (Carl)",
+     "body": "- **BTC** is in a rising wedge, which he calls generally bearish, but he says this one sits in a bottoming pattern that usually breaks up: \"I think it's likely we break to the upside\" [0:30-0:36].\n- He also reads an Adam and Eve double bottom. \"If we break the neckline, which in this case is uh ==50k== approximately\" [1:46-1:51]. \"we're getting Bitcoin above ==50k==\" [2:10].\n- A yellow line that was massive support is now \"a major test for Bitcoin as resistance\" [3:48-3:53]. He does not say its price.\n- \"I'm quite confident we've seen I'm confident we've seen the bottom\" [4:08-4:14]. \"If we break above this red line, ==54,000==, then I know for a fact we've seen the bottom\" [4:14-4:20].\n- He says he already opened a position, will add when BTC breaks back above the yellow line, and add more above the red line [4:25-4:36].\n- He says his earlier BTC inverse head-and-shoulders trade was stopped out [1:00-1:09], and that he panic sold a $1 million BTC position entered \"around ==42k==\" [2:44-2:54].\n- **ETH** is below its yellow line and testing it. He would not open ETH now; a break above that yellow line and a few daily or weekly closes above would be the strong sign [5:07-6:45]. No ETH price stated. He corrected himself: \"There is no bullish divergence on Ethereum\" [6:17-6:21]."
+    },
+    {
+     "slug": "meetkevin",
+     "name": "Meet Kevin",
+     "body": "- \"i JUST sold $4.1 million...\" is about presales, not a stock sale. \"we generated over ==$4.1 million== pre-selling the Reinvest terminal\" [3:52-3:58]. \"The Reinvest terminal isn't even out yet\" [4:02]. He says he recorded this on December 14th [4:26].\n- Launch timing: \"the Reinvest Terminal is just going to be a new little baby product at the beginning of January 2027\" [11:18-11:22].\n- He names the Reinvest Homes terminal (map deal finder, \"going through a December rewrite\"), plus the Reinvest stocks terminal and research terminal \"all into a new app\" [8:25-9:10].\n- No market price levels in this video."
+    }
+   ]
+  },
+  {
    "id": "2026-12-25T05:27:27Z",
    "posted_at": "2026-12-25T05:27:27Z",
    "slot": "2026-12-24-pm",
@@ -613,5 +632,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-25T05:27:27Z"
+ "updated_at": "2026-12-25T17:24:41Z"
 }
