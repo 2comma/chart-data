@@ -2,6 +2,45 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2026-12-25T05:27:27Z",
+   "posted_at": "2026-12-25T05:27:27Z",
+   "slot": "2026-12-24-pm",
+   "title": "Influencer tracking for Thu, Dec 24, 2026 · PM",
+   "intro": "**Christmas Eve PM check.** ==BTC 49,603== on MEXC at 21:26 PT. Morning retries for The Moon and Meet Kevin now have transcripts.",
+   "notes": [
+    {
+     "slug": "themoon",
+     "name": "The Moon (Carl)",
+     "body": "- Stream \"Bitcoin: Santa Rally LIVE on Christmas Eve\". Captions are translated, so wording is the caption text.\n- Says BTC was \"==$49,300==\" at the open [00:10] and \"==49.4==\" while streaming [01:29].\n- Says the bear pennant is cancelled: a 4-hour close above ==46.7== \"did indeed occur\" [12:33-12:46]. A 4-hour close through ==$43,000==, which he says never happened, would have opened the ==27–32== bearish zone [12:26-12:33].\n- Bullish target he names is the Fibonacci golden pocket. He first said support at ==54 to 57 thousand== [23:34], then \"it should be ==52.5 to 55.5==\" [23:44], then \"Now it is ==54.3–57.8==\" [23:54].\n- Bearish scenario he still describes: another ==42%== drop, which \"would have led to a price of ==$28,000==\" [25:06-25:09]. He says it looks like the bullish path.\n- Also: \"If we can close above ==$63== ... move towards the ==$83== level\" [22:39-22:47]. The caption says Bitcoin, but the figures are not in thousands. NEEDS REVIEW.\n- ETH: if rejected, \"I expect a price around ==$1200==\" and consolidation through 2027 [10:34-10:39]. He will not sell BTC for ETH until at least three weekly candles of ETH strength vs BTC."
+    },
+    {
+     "slug": "meetkevin",
+     "name": "Meet Kevin",
+     "body": "- Course-member stream. He does not name the index in these lines; the same ==607== / ==630== / ==675== levels were QQQ in his Dec 22-23 videos.\n- \"now in the 600s is sort of bottom\" [02:23]. \"extremely optimistic about the ==607== double bottom\" [02:47]. \"we called last stop at ==630==\" [02:49]. Roadmap: \"Test ==675==, bounce there ... and ==800== May all-time highs by the end of Q1\" [03:04-03:12].\n- Best case for next week: price goes down and bounces at ==675==, showing sellers are exhausted [17:54-18:00]. Later: \"we didn't even get to go test ==675==\" [56:15].\n- \"Bitcoin just double bottomed at ==42==\" [21:10], which he calls good for HOOD. Says they got into HOOD \"at like ==66==\" and it was \"sitting at ==79== bucks\" [22:07-22:12].\n- Reinvest terminal: still coming, no date yet, target had been end of the month. Lifetime access ends around the Jan 4 filing date. No screen demo."
+    },
+    {
+     "slug": "bencowen",
+     "name": "Benjamin Cowen",
+     "body": "- \"Bitcoin: 'Twas The Night Before Christmas\". Says BTC was \"around ==$49,000==\" [00:33].\n- Main point: historical four-year cycle lows landed between ==November 21 and January 14== [03:58, 08:13]. He does not say the bottom is in, and says nobody knows the exact day.\n- Of the last three mid-cycle Christmases, the low was still ahead in one and already in for two [13:56-14:03].\n- Repeats a past summer plan to start buying below the ==0.3== risk level [11:31-11:33]. That is a threshold, not a current reading. No whale score."
+    },
+    {
+     "slug": "asklivermore",
+     "name": "AskLivermore",
+     "body": "- On X: \"The markets are looking better and better,\" bad news being bought, moving averages starting to flip bullish, and \"We may have survived the AI crash together.\" No price in the post.\n- Replies: expects chop and possible sideways accumulation; \"We'll hedge at major resistances, but will stay net long\"; still in PLTR with partial hedges. No stops or targets.\n- Portfolio sheet: no new buys, sells, or trims."
+    },
+    {
+     "slug": "ikagi",
+     "name": "Ikagi Academy",
+     "body": "- Joe (@CryptoSays): \"The Tenkan curls up, and the Chikou gets closer.\" Says tomorrow (Christmas) has a 1D WP Pivot. Also says Deribit settles its Christmas options expiry tomorrow at 3:00 AM ET, with open interest ==63%== calls vs ==37%== puts. No BTC price in the post."
+    },
+    {
+     "slug": "cryptocrewuniversity",
+     "name": "Crypto Crew University",
+     "body": "- Steve on X told a reply to check the GPS Locator for the Golden Zone buy area if they are a student. No public price or trigger date."
+    }
+   ]
+  },
+  {
    "id": "2026-12-24T17:27:30Z",
    "posted_at": "2026-12-24T17:27:30Z",
    "slot": "2026-12-24-am",
@@ -574,5 +613,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-24T17:27:31Z"
+ "updated_at": "2026-12-25T05:27:27Z"
 }
