@@ -2,8 +2,8 @@
  "schema": "chart-l-analysis/1",
  "posts": [
   {
-   "id": "2026-12-25T00:15:09Z",
-   "posted_at": "2026-12-25T00:15:09Z",
+   "id": "2026-12-25T00:15:47Z",
+   "posted_at": "2026-12-25T00:15:47Z",
    "for_date": "2026-12-24",
    "title": "Macro read for Thu, Dec 24, 2026",
    "body": "**What happened:** US stocks and crypto both rallied on Thursday, Dec 24, in a shortened half-day holiday session after the US and China agreed to extend their trade truce by six months (Reuters). The S&P 500 rose ==+0.71%== to close at ==7,430.93== (Yahoo Finance), climbing back above its 200-day moving average (==7,391.33==, a widely watched long-term trend line). The VIX (a gauge of expected stock market swings over the next 30 days) fell ==-5.48%== from 15.68 to ==14.82== (Yahoo Finance), crossing under 15 into a low-volatility regime for the first time since the late-November spike. Crypto followed higher: Bitcoin rose ==+4.56%== to ==$49,185== (MEXC perpetuals), Ethereum gained ==+2.27%== to ==$1,560==, and Zcash jumped ==+13.44%== to ==$808.54==, while the Crypto Fear & Greed Index (a 0-100 crowd mood index; under 25 signals extreme fear) edged up from 13 to ==15== (Alternative.me).\n\n**What's next (expectation, not a call):** Attention shifts to the Federal Reserve's Jan 26–27, 2027 interest-rate meeting. Prediction-market odds on Polymarket currently price an ==88%== chance of a ==25 bp== rate hike (bp = basis point, 0.01%), up slightly from 87.5% yesterday (PredictRips, Dec 24 23:00 UTC). If incoming inflation or jobs data cools enough to lower those hike odds, both stocks and crypto could extend the relief bounce. If data stays hot and locks in a hike or hints at more tightening, high-beta tech and crypto could quickly give back holiday gains.\n\n**What could be wrong:** Christmas Eve trading volume is unusually thin, and the official CBOE VIX history file has not yet posted the Dec 24 close. Low-volume holiday rallies and sub-15 VIX readings can snap back sharply once full institutional liquidity returns after Christmas."
@@ -107,5 +107,5 @@
  ],
  "events": {},
  "explanations": {},
- "updated_at": "2026-12-25T00:15:09Z"
+ "updated_at": "2026-12-25T00:15:48Z"
 }
