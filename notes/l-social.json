@@ -2,6 +2,25 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2026-12-26T05:20:00Z",
+   "posted_at": "2026-12-26T05:20:00Z",
+   "slot": "2026-12-25-pm",
+   "title": "Influencer tracking for Fri, Dec 25, 2026 · PM",
+   "intro": "Christmas evening run. ==BTC 48,965== on MEXC at 21:19 PT.",
+   "notes": [
+    {
+     "slug": "themoon",
+     "name": "The Moon (Carl)",
+     "body": "- Christmas stream, hosted by co-host Crypto Kid: \"S&P 500 Breaks 7,400! Huge News for Bitcoin!\" Captions were missing on the morning run; the transcript was available this evening.\n- BTC \"rose towards ==$50,700==\" that morning, \"but we're correcting again to ==49.2==\" [0:30-0:34].\n- \"We have invalidated the bearish pennant\" [0:36], restated after 4-hour candles held above the yellow line [6:33-6:42]. \"bearish pennant no more. But bearish pennant no more doesn't mean bear flag no more.\" \"we're in a bear flag now\" [0:53]. He says \"I am not a bear\" and \"I think that 2027 will be beautiful\" [6:53-7:03]. No bear-flag price was stated.\n- S&P 500: \"if the S&P can close above ==$7,400==\" and hold it on \"a few daily candles\", the W formation confirms and the bull market continues [7:09-7:32], restated [20:04-20:12]. S&P higher low at ==6,900== was \"strong support\" [8:43-8:52].\n- Unlucky case, not a forecast: a correction \"to the 30s if we're extremely unlucky, upper 20s\" [12:23-12:26]. \"If we were to hit ==29k==, that's a 40% correction from now on\" [12:47-12:50].\n- End-of-2027 BTC prediction: \"between\" ==$90,000== \"leading into 100\" and \"105k would be the upper bound\" [16:05-16:16]. \"on the lower end\" ==$90,000== [16:24-16:27].\n- Short-term caution: \"a window of weakness that lasts up until mid-January\" [21:39-21:41].\n- Santa rally: if the S&P closes red by the end of the first week of January, \"which would put us to like ==$7,200==\" or \"like ==7,300==\", he thinks that is \"more bullish for the rest of 2027\" [31:59-32:28]. He would wish for a red close by January 5th [32:45-32:47].\n- No entry or stop stated."
+    },
+    {
+     "slug": "bencowen",
+     "name": "Benjamin Cowen",
+     "body": "- \"Bitcoin: The Ghost of Christmas Past\" (recorded December 24). Main point: by Christmas of a midterm year, most of the bear-market losses are usually already behind, so it \"doesn't normally pay to be as bearish\" [2:50-2:57]. \"price could go lower\" [2:57-3:03].\n- Midterm-year Christmases: 2022 went up after Christmas; 2018 dipped but the low was already in; 2014 went down and later made a new low. \"in two of the three times, the low was already in and in one of the three, the low was still ahead of us\" [1:43-1:48].\n- At recording, BTC \"just below ==$50,000==\" [1:57-1:59]. He says the drop from the high reached \"about ==67%==\" [3:45-3:48], inside his earlier ==66%== to ==74%== range. A 66% drop low \"around ==43,000== or so\" [4:54-4:57]; a 74% drop low \"around ==32 to 33,000==\" [5:01-5:04].\n- Cycle-low timing he had drawn: \"mid-November to mid-February\" [5:21-5:27].\n- 2018 analog: about a ==20-21%== drop after the Christmas local high, without a new low [8:53-8:57]. \"a 21% drop from ==51,000== would just basically be a sweep of the prior low\" [9:23-9:30].\n- 2027 guess: local high around \"June, July\", local low around \"August to September\", not necessarily a new low [11:31-11:41].\n- No entry, stop, target, or whale activity score."
+    }
+   ]
+  },
+  {
    "id": "2026-12-25T17:24:41Z",
    "posted_at": "2026-12-25T17:24:41Z",
    "slot": "2026-12-25-am",
@@ -632,5 +651,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-25T17:24:41Z"
+ "updated_at": "2026-12-26T05:20:00Z"
 }
