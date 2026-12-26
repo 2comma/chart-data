@@ -2,6 +2,13 @@
  "schema": "chart-l-analysis/1",
  "posts": [
   {
+   "id": "2026-12-26T00:40:14Z",
+   "posted_at": "2026-12-26T00:40:14Z",
+   "for_date": "2026-12-25",
+   "title": "Macro read for Fri, Dec 25, 2026",
+   "body": "**US markets were closed for Christmas, while crypto edged higher on thin holiday volume.** With US equities and Treasuries shut on Friday, Dec 25, Thursday's half-day levels stayed in place: the S&P 500 at ==7,430.93== (above its ==7,391.33== 200-day moving average), the VIX (Wall Street's 30-day stock volatility gauge) at ==14.82== (down from ==15.68==), and the 10-year Treasury yield at ==5.04%== (2-year at ==4.85%==, a ==+0.19%== spread). In 24/7 crypto trading, Bitcoin closed the UTC day at ==$49,907== on Binance spot (==+1.41%== over 24 hours; ==$49,879== on MEXC perpetuals) and Ethereum rose ==+1.81%== to ==$1,588==, but Bitcoin's 24-hour spot volume dropped ==-19.1%== ($1.19B vs. $1.47B in the prior 24 hours).\n\n**Sentiment remains split while daily momentum sits neutral.** Crypto's Fear & Greed Index (a 0–100 crowd-mood score; under 25 is extreme fear) held flat at ==15== (Extreme Fear, vs. a 30-day average of ==9.8==), contrasting with CNN's stock Fear & Greed Index at ==54== (Neutral, Dec 24). Bitcoin's daily RSI (a 0–100 momentum gauge; under 30 is oversold, over 70 overbought) sits at ==49.1== with a divergence score of ==0== (price and momentum agree), while 4-hour RSI climbed to ==63.8== and OKX perpetual funding stayed mildly positive at ==+0.0043%== per 8 hours. Liquidity signals are mixed: USD stablecoin supply slipped to ==$278.8B== (==-0.47%== over 7 days, ==-0.99%== over 30 days, DefiLlama), while Bitcoin saw a net ==-38,900 BTC== (==-$1.91B==) exchange outflow on Dec 24 (7-day net ==-187,203 BTC==).\n\n**What's next.** Once US markets reopen, focus shifts to early-January data leading into the **Jan 26–27 FOMC** rate meeting. December **Nonfarm Payrolls (NFP)** on **Friday, Jan 8** is the first major test, with TradingView consensus looking for ==+70k== jobs (up from November's ==-6k==) and unemployment ticking up to ==4.1%== from ==4.0%==. December **CPI** (consumer inflation, **Jan 13**, prior ==-0.1%== m/m and ==+3.7%== y/y) and **PPI** (wholesale prices, **Jan 14**, prior ==-0.1%== m/m and ==+5.7%== y/y) follow; TradingView consensus forecasts for both are not yet published. Polymarket currently prices an ==88.5%== chance of a ==+25 bp== Fed hike (bp = basis point, 0.01%) above the ==4.00–4.25%== target range, versus ==10.5%== for no change. Cooler jobs or inflation prints could ease those hike odds; hotter numbers would keep pressure on yields and risk assets.\n\n**What could be wrong:** holiday price moves on ==-19.1%== lower spot volume and a sub-15 VIX (==14.82==) set during a half-day session can reverse quickly once full institutional liquidity returns. Shrinking stablecoin supply (==-0.99%== over 30 days) and a ==5.04%== 10-year yield remain headwinds, and extreme crypto fear (==15==) can persist longer than a holiday bounce."
+  },
+  {
    "id": "2026-12-25T00:15:47Z",
    "posted_at": "2026-12-25T00:15:47Z",
    "for_date": "2026-12-24",
@@ -107,5 +114,5 @@
  ],
  "events": {},
  "explanations": {},
- "updated_at": "2026-12-25T00:15:48Z"
+ "updated_at": "2026-12-26T00:40:14Z"
 }
