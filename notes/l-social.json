@@ -2,6 +2,30 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2026-12-27T05:22:32Z",
+   "posted_at": "2026-12-27T05:22:32Z",
+   "slot": "2026-12-26-pm",
+   "title": "Influencer tracking for Sat, Dec 26, 2026 · PM",
+   "intro": "Saturday evening run. ==BTC 49,195== on MEXC at 21:21 PT.",
+   "notes": [
+    {
+     "slug": "themoon",
+     "name": "The Moon (Carl)",
+     "body": "- Finished weekend stream \"Live Trading - Bullish on Bitcoin\" (deferred this morning while live). https://www.youtube.com/watch?v=cSSUfcPIoxc\n- **Bias, not a trade:** if Bitcoin holds ==$47,000 to $48,000==, he expects an easy move back toward maybe ==$57,000== [1:14-1:25], restated [6:44-7:14]. He says this is not a long trade and \"I'm not longing here\" [6:55], [9:29].\n- ==47== is the value-area high of the range, and ==47.6== / ==47.5== is the highest volume node of the past five or six years [4:58-5:30]. Price is also above the anchored VWAP from the drop that started near ==$61,000== [5:54-6:38].\n- He holds **no longs** [18:17]. Anyone long from below ==47==, for example from ==43==, he wants to keep open [9:56].\n- Half-developed long idea only: look for deviations below ==47== / ==48.5==, preferably around the Monday open. \"too early for me to call\" [26:46-27:02]. If he entered that long idea, \"my technical target could be ==57==\" [41:28]. No stop stated.\n- If price snaps back inside ==47==, he would cancel the bullish ideas and look toward ==43== or even ==40k== [40:06-40:20]. Value-area low of the lower path is about ==43== to ==44== [15:23].\n- S&P: if it holds ==7460== it could rotate higher and help Bitcoin [30:45]."
+    },
+    {
+     "slug": "bencowen",
+     "name": "Benjamin Cowen",
+     "body": "- Two-part interview on TerryHarmonic's channel, recorded December 16, posted by Cowen on X today. No entry or stop.\n- EP1: short term, Bitcoin \"likely going to remain bearish into the end of the year\" [12:01]. On-chain risk \"currently ==0.077==\" [14:26]. Summary risk \"approaching\" the ==0 to 0.1== band, where Bitcoin usually bottomed except 2022 [22:52-23:05]. Weakness \"at least for a couple more weeks\" and possibly into next year [22:39-22:52].\n- Dollar around his peak-hawkishness zone, about ==105 to 106== [4:35-6:12]. Inflation \"it's ==3.68%==\" [9:44].\n- EP2: four-year cycle \"still seems intact\" [4:56-5:07]. Base case bottom from Q4 of the midterm year into Q1 of the next year [1:54-2:04]. Average cycle bottom day ==406==; \"We're currently on day ==436==\" and about ==65%== down versus about ==76%== down on average [4:23-4:56].\n- Bitcoin \"just dropped below\" the realized price [3:06]. Watch the balance price and whether it trades into the ==30 to 40k== range [3:49-3:59].\n- ETH \"trading at ==$1,300==\", below the 2018 top [8:53]. BTC dominance excluding stablecoins \"at ==65%==\"; USDT plus USDC dominance \"at ==15%==\" [10:22-10:34].\n- 2027: bulls have a better chance, with weakness most likely in March and August-September [20:49-21:15]. He is \"not here to call\" the bottom [18:27]."
+    },
+    {
+     "slug": "cryptocrewuniversity",
+     "name": "Crypto Crew University",
+     "body": "- @CryptoCrewU on X, 6:48 PM PT: \"The RSI has crossed back above our key ==25== level\" on the Bitcoin 2-day chart, \"an encouraging sign that bearish momentum may be easing.\" Asks whether BTC can retest the green moving average, or whether this is a relief bounce before another leg down. No price level, trigger date, or trigger price stated. https://x.com/CryptoCrewU/status/2137017736953995547"
+    }
+   ]
+  },
+  {
    "id": "2026-12-26T05:20:00Z",
    "posted_at": "2026-12-26T05:20:00Z",
    "slot": "2026-12-25-pm",
@@ -651,5 +675,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-26T05:20:00Z"
+ "updated_at": "2026-12-27T05:22:33Z"
 }
