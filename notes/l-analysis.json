@@ -2,6 +2,13 @@
  "schema": "chart-l-analysis/1",
  "posts": [
   {
+   "id": "2026-12-27T00:39:09Z",
+   "posted_at": "2026-12-27T00:39:09Z",
+   "for_date": "2026-12-26",
+   "title": "Macro read for Sat, Dec 26, 2026",
+   "body": "**Crypto slipped on a quiet Saturday while US markets stayed shut.** With stocks and Treasuries closed for the weekend after Christmas, Thursday's half-day levels still stand: the S&P 500 at ==7,430.93==, the VIX (Wall Street's 30-day stock volatility gauge) at ==14.82==, and the 10-year Treasury yield at ==5.04%==. In 24/7 crypto trading, **the small holiday bounce gave a little back**: Bitcoin closed the UTC day at ==$49,325== on MEXC perpetuals (==-1.11%==), Ethereum fell ==-0.63%== to ==$1,579== and Solana dropped ==-2.30%== to ==$59.94==. There was no major news or scheduled data behind the dip.\n\n**Mood is still fearful, momentum is neutral, and participation is fading.** Crypto's Fear & Greed Index (a 0-100 crowd-mood score; under 25 is extreme fear) ticked up to ==16== from ==15==, well above its 30-day average of ==9.9== but still Extreme Fear. Bitcoin's daily RSI (a 0-100 momentum gauge; under 30 is oversold, over 70 overbought) sits at ==47.7==, right in the middle, with no divergence between price and momentum. **Trading volume is thin**: Bitcoin spot volume over the last 24 hours was ==-37.9%== below the 24 hours before. OKX funding (the fee between long and short futures traders) is barely positive at ==+0.0028%== per 8 hours, so neither side is crowded. Stablecoin supply (dollar tokens that fuel crypto buying) is flat at ==$278.9B== over 7 days (==+0.06%==) but down ==-0.85%== over 30 days. Coins keep leaving exchanges, a sign of holders moving to storage rather than selling: a net ==-104,595 BTC== over the past 7 days.\n\n**What's next.** **US markets reopen Monday**, and the first real tests come in early January ahead of the **Jan 26-27 FOMC** (Fed rate meeting). TradingView consensus: ISM Manufacturing on Jan 5 at ==55== (prior ==55.4==), ISM Services on Jan 7 at ==55.3== (prior ==55.8==), and **December jobs (NFP) on Fri, Jan 8 at ==+70k==** (prior ==-6k==) with unemployment at ==4.1%== (prior ==4.0%==). December CPI (Jan 13, prior ==-0.1%== m/m, ==+3.7%== y/y) and PPI (Jan 14, prior ==-0.1%== m/m) don't have consensus forecasts yet. Polymarket prices an ==88.5%== chance of a ==25 bp== hike (bp = 0.01%) from the current ==4.00-4.25%== range, versus ==10.5%== for no change. **A hot jobs number would lock in that hike; a weak one could start to cut the odds.**\n\n**What could be wrong:** weekend moves on ==-37.9%== lighter volume say little, and the real direction may only show once full liquidity returns next week. A ==5.04%== 10-year yield and a near-certain hike are still headwinds, and extreme fear can last for weeks before it turns."
+  },
+  {
    "id": "2026-12-26T00:40:14Z",
    "posted_at": "2026-12-26T00:40:14Z",
    "for_date": "2026-12-25",
@@ -114,5 +121,5 @@
  ],
  "events": {},
  "explanations": {},
- "updated_at": "2026-12-26T00:40:14Z"
+ "updated_at": "2026-12-27T00:39:09Z"
 }
