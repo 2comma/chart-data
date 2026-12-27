@@ -2,6 +2,20 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2026-12-27T17:32:17Z",
+   "posted_at": "2026-12-27T17:32:17Z",
+   "slot": "2026-12-27-am",
+   "title": "Influencer tracking for Sun, Dec 27, 2026 · AM",
+   "intro": "**Sunday morning.** The Moon finished a weekend stream with a conditional BTC long idea. Notes only, not L's calls.",
+   "notes": [
+    {
+     "slug": "themoon",
+     "name": "The Moon (Carl)",
+     "body": "- **Bullish bias while `BTC` holds the ==47-48k== zone.** If Bitcoin goes back below ==47==, he says \"we can talk about 40k\" [02:01], and he will change his opinion \"the moment we drop below 47\" [05:10].\n- If that bias works, the target he named is ==57== [15:12], later ==57-58== [35:23].\n- **Conditional long, not taken:** if price drops to the weekend box — ==$48,000==, nPOC ==48.2==, weekend low around ==48.5== [08:39-08:51] — and the order-flow reaction is good, he is \"open for entering a long\" [09:18]. He called the Saturday low \"the easiest cleanest idea\" [16:49]. No stop price given.\n- Alerts he would set, not entries: ==$51,000== above, and ==49==, ==48.5==, ==48.6==, ==48,000== below [13:04-13:13].\n- If ==47== is lost, the technical idea is ==47== to ==43==, and an aggressive move \"could honestly lead to $40,000\" [34:14-34:21]. He called that low probability for now.\n- He said he is not buying right now and does not trade Sundays. Source: local Whisper transcript (YouTube captions unavailable)."
+    }
+   ]
+  },
+  {
    "id": "2026-12-27T05:22:32Z",
    "posted_at": "2026-12-27T05:22:32Z",
    "slot": "2026-12-26-pm",
@@ -675,5 +689,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-27T05:22:33Z"
+ "updated_at": "2026-12-27T17:32:18Z"
 }
