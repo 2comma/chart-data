@@ -2,6 +2,25 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2026-12-28T05:29:49Z",
+   "posted_at": "2026-12-28T05:29:49Z",
+   "slot": "2026-12-27-pm",
+   "title": "Influencer tracking for Sun, Dec 27, 2026 · PM",
+   "intro": "**Sunday evening.** Ikagi's last Clock stream of the year and a new Ben Cowen video. Notes only, not L's calls.",
+   "notes": [
+    {
+     "slug": "ikagi",
+     "name": "Ikagi Academy",
+     "body": "- Last **THE CLOCK** stream of 2026, Dec 27. Theme: stick to the rule that can change your mind.\n- **`BTC` support he does not want lost on the 1-hour:** ==48,400== to ==48,800== [22:04]. If that goes, he said it is bad for the trend and \"very likely\" a double top, back toward the ==46-47== range [22:11-22:21].\n- **Daily support area:** ==48,700== to ==47,100== [1:02:19]. Next level he named: ==47,200== [1:02:28-1:02:36].\n- If a daily candle breaks the supports and bearish momentum comes back, he said price can go back to ==44==, ==42==, and \"very much likely\" ==40== or ==38== [39:34-39:40]. \"so far we don't have confirmations of that\" [39:44].\n- A viewer asked if `BTC` will be at ==$37,000== by January 5th. He did not adopt that. On the 4-hour he called it a bull trend unless the waves-and-particles range breaks. If an ascending triangle broke down, \"the target for this is going to be probably yeah 38, 36, 37\" [28:15-28:21]. He asked what evidence would point that way.\n- Geometry chart: ==44== as the bottom of a macro range from ==83== to ==44== [31:53-32:07]. He said the geometry \"suggests that we might be around 66 by March\" [32:33].\n- He said not to think a big recovery is about to start, and not to think the worst is over: \"highly unlikely\" [33:06-33:11]. He also said he is not interested in shorts right now, and there is a possible bullish setup if support holds [43:51-43:57].\n- Recap only, not new levels: September invalidation at ==$73,000== [04:12-04:35], later ==81k==, and the drop from ==$73,000== to ==$40,000== [11:05-11:12]."
+    },
+    {
+     "slug": "bencowen",
+     "name": "Benjamin Cowen",
+     "body": "- **\"Bitcoin: The Lost Decade\"** (https://www.youtube.com/watch?v=ZmyRiN7nago). His point: Bitcoin has already been in a lost decade for six years. That still includes bull markets, and even a new all-time high, but lasting progress is not made.\n- \"Bitcoin is trading at the same prices it was trading at near the end of 2020 going into early 2021\" [2:59-3:04]. Versus the S&P 500, \"Bitcoin just went to the same valuation\" as December 2020 [18:22-18:23].\n- He does not know where the bottom is. It \"is either in or it could be, you know, further down even into the 30s\" [11:28-11:33]. He imagined a four-year-cycle low \"within the next month or two\" [11:17-11:19].\n- Imagined path, which he called an idea, not a locked forecast: rally into the summer of 2027, \"maybe back up to 60k or something. Maybe higher\" [12:37-12:44], then a drop in August-September.\n- \"I think there's a good chance there'll be some moves back up to the upside in 2027\" [16:36-16:41]. He thinks Bitcoin eventually reaches the ==300k== range, but \"I don't think 300k will happen until the 2030s\" [26:07-26:20]. \"that leaves room potentially for an all-time high\" [26:23-26:27].\n- He said a lost decade is **not** a reason to avoid Bitcoin: skipping 2022 for that reason meant missing \"an 8X move\" [26:45-26:52].\n- Short: \"That leaves room… for an ATH.\" Title only."
+    }
+   ]
+  },
+  {
    "id": "2026-12-27T17:32:17Z",
    "posted_at": "2026-12-27T17:32:17Z",
    "slot": "2026-12-27-am",
@@ -689,5 +708,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-27T17:32:18Z"
+ "updated_at": "2026-12-28T05:29:49Z"
 }
