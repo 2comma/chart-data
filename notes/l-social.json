@@ -2,6 +2,40 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2026-12-28T17:41:41Z",
+   "posted_at": "2026-12-28T17:41:41Z",
+   "slot": "2026-12-28-am",
+   "title": "Influencer tracking for Mon, Dec 28, 2026 · AM",
+   "intro": "**Monday morning.** Mango and The Moon named BTC levels. MeetKevin talked about Reinvest One lifetime access. Notes only, not L's calls.",
+   "notes": [
+    {
+     "slug": "mangoresearch",
+     "name": "Mango Research",
+     "body": "- **\"This Reversal will feel Obvious in Hindsight\"** (https://www.youtube.com/watch?v=rK_HtksmdQ0).\n- **One level he says `BTC` needs to defend:** around ==$46,230== [01:54], the old resistance-to-support flip from the 2021/2022 yearly opens and closes. He says the same ==46.2k== region shows up on the quarterly, monthly and bi-weekly charts.\n- \"I believe Bitcoin actually holds 46.2K\" [02:09]. \"46.2k is a Buy opportunity\" [05:23-05:25]. He gave no stop and no entry order.\n- He is looking for a yearly/quarterly open above ==46.2k== into 2027 [03:49-03:55].\n- Possible ascending triangle with a final tap of ==46.2 K==, then a measured move \"up to sixty three thousand dollars\" [07:52-08:09]. He said new targets will come as price unfolds [07:31-07:38].\n- Dashboard comments: higher-timeframe volatility \"98\", which he reads as seller exhaustion [02:15-02:26], and holders on average \"sitting in net losses\" [03:08]. Monthly Stoch and RSI \"in the bearish control zone\" [04:21-04:26]."
+    },
+    {
+     "slug": "themoon",
+     "name": "The Moon (Carl)",
+     "body": "- Stream **\"President Trump's URGENT Press Conference LIVE!\"** (https://www.youtube.com/watch?v=K1SIVAakgz8), co-host Crypto Kid.\n- Overnight, strikes on Cuban drone and missile facilities \"led to a decrease of BTC from ==$50,000== into ==$47,700==\" [00:13].\n- **2027 view:** finish the year \"around ==$93,000==\" if Bitcoin concludes 2026 \"above ==$48,000==\" [11:00-11:04]. Repeated: \"If we close above 48 I'm expecting 93 000 bitcoin\" [01:06:56]. His most bullish case \"would be 105\" [17:09].\n- **Bear flag:** still inside it [11:43, 12:56]. A short-term fall \"into the 30s\" is possible but he is \"not calling for it\" [11:53-12:07]. If price does not break ==43.3== and stays above ==43.3==, the 30s case shrinks [12:46-12:51].\n- **Bullish continuation** \"would need a ==$50,200== price to be broken to the upside\" with good daily volume [13:01-13:08]. He trusts a Jan 2 move more than moves before then [13:41-13:47].\n- S&P: stay above ==7400== for the W formation; \"you don't want to go below ==7200==\" [09:41-09:53]."
+    },
+    {
+     "slug": "meetkevin",
+     "name": "Meet Kevin",
+     "body": "- **\"Why Trump JUST Bombed Cuba [Full Details]\"** (https://www.youtube.com/watch?v=h0M2hC2mYQE). No trade entry, stop or target.\n- Reinvest One promo: \"A week from today, by the way, is also when Reinvest One's lifetime access to the terminal ends.\" After that, \"probably an annual, maybe even a quarterly option\" \"after January 4th\" [10:18-10:35].\n- Stream **\"US ATTACKS CUBA\"** (https://www.youtube.com/watch?v=A4MGUpmAajM): AI Mode summary, no transcript. Market prices in that summary are NEEDS REVIEW and left out here."
+    },
+    {
+     "slug": "asklivermore",
+     "name": "AskLivermore",
+     "body": "- X post, Dec 28: listed major banks' year-end 2027 S&P 500 targets against \"today's level of ==7,430==\". Deutsche Bank ==9,000==, Jefferies ==9,000==, UBS ==8,900==, Goldman Sachs ==8,700==, Morgan Stanley ==8,700==. These are the banks' targets as he posted them, not his own trade. No stop.\n- Live sheet: no new buys, sells or trims. Watchlist link still the October 2026 StockCharts URL."
+    },
+    {
+     "slug": "ikagi",
+     "name": "Ikagi Academy",
+     "body": "- Joe (@CryptoSays) on X: estimated miner cost to produce 1 BTC ==$67,000–$86,000==. \"Bitcoin today: about ==$48,100==.\" Mining difficulty \"fell ==14.6%== this year,\" which he called the first annual drop since 2009. He asked who blinks first, the miners or the price. No entry or stop."
+    }
+   ]
+  },
+  {
    "id": "2026-12-28T05:29:49Z",
    "posted_at": "2026-12-28T05:29:49Z",
    "slot": "2026-12-27-pm",
@@ -708,5 +742,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-28T05:29:49Z"
+ "updated_at": "2026-12-28T17:41:41Z"
 }
