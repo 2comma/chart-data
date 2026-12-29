@@ -2,6 +2,30 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2026-12-29T05:18:56Z",
+   "posted_at": "2026-12-29T05:18:56Z",
+   "slot": "2026-12-28-pm",
+   "title": "Influencer tracking for Mon, Dec 28, 2026 · PM",
+   "intro": "**PM creator check.** MEXC BTC ==49,173.58== at 21:18 PT.",
+   "notes": [
+    {
+     "slug": "ikagi",
+     "name": "Ikagi Academy",
+     "body": "Joe (@CryptoSays) posted on X that Bitcoin **bounced from the WP Support and the Tenkan**, and that the Chikou reached price. He says a **bullish TK cross** is \"probably going to give us \\\"choppy choppy\\\" below the cloud.\" Price is **stuck inside a WP range**, so he does not expect much until one side gives up. He says they manage positions while waiting for the next important 1D WP pivots. The post gives **no price levels**."
+    },
+    {
+     "slug": "bencowen",
+     "name": "Benjamin Cowen",
+     "body": "Video \"Bitcoin: Dubious Speculation\". **AI Mode summary, no transcript.** Figures below are **NEEDS REVIEW**.\n- Main point, as summarized: Bitcoin is in its four-year cycle bottoming window, but may spend several more months consolidating below realized price rather than V-bottoming.\n- He looks for a more durable recovery around spring 2027 (April–July), after projected rate hikes. NEEDS REVIEW.\n- Summarized levels, all NEEDS REVIEW: price about ==$48,000–$49,000==; relief ==$55,000–$60,000==; downside scenario the ==$30,000s==. No entry or stop.\n- Short title only: \"The bottom formation process.\""
+    },
+    {
+     "slug": "jakeclaver",
+     "name": "Jake Claver",
+     "body": "- Short title only: \"Waiting for a Bigger XRP Dip Before Buying Watch This First\". The title names XRP and gives no level."
+    }
+   ]
+  },
+  {
    "id": "2026-12-28T17:41:41Z",
    "posted_at": "2026-12-28T17:41:41Z",
    "slot": "2026-12-28-am",
@@ -742,5 +766,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-28T17:41:41Z"
+ "updated_at": "2026-12-29T05:18:56Z"
 }
