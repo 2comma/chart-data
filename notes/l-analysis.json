@@ -2,6 +2,13 @@
  "schema": "chart-l-analysis/1",
  "posts": [
   {
+   "id": "2026-12-29T00:09:14Z",
+   "posted_at": "2026-12-29T00:09:14Z",
+   "for_date": "2026-12-28",
+   "title": "Macro read for Mon, Dec 28, 2026",
+   "body": "**Stocks recovered most of an early geopolitical selloff, but market fear rose.** US markets reopened after the Christmas break. X News reported that stocks fell at the open after President Trump announced US strikes on Cuban military sites and amid news about AI chip exports. According to Yahoo Finance, the S&P 500 fell to ==7,379.10== during the day, below its 200-day moving average (the average closing price over the last 200 trading days) of ==7,395.06==, then recovered to close at ==7,418.97==, down only ==0.16%== from Dec 24. The VIX (a gauge of expected stock-market swings over the next 30 days) closed at ==15.43== on Yahoo Finance, up from ==14.82==; CBOE's official daily data had not yet posted today's close. Bitcoin closed the UTC day at ==$48,997== on MEXC perpetual futures (==-0.52%==), after dipping to ==$47,655==, and Ethereum fell ==0.25%== to ==$1,574==. Crypto Fear & Greed (a 0-100 crowd mood index) slipped to ==12==, still extreme fear, according to Alternative.me.\n\n**What's next.** The next labor-market report is weekly initial jobless claims on **Thursday, Dec 31**, at 5:30 AM PT. TradingView's consensus (the typical economist forecast) is ==190,000==, up from ==181,000== previously. TradingView's consensus for the December jobs report on **Fri, Jan 8** is a gain of ==67,000== jobs, after a loss of ==6,000== before. For the **Jan 26-27** Fed meeting, Polymarket prices an ==88.5%== chance of a ==25 bp== interest-rate increase (bp = basis point, 0.01%) and ==10.5%== for no change. **Expectation, not a prediction:** if the jobs data come in stronger than expected, traders may become even more confident in a rate increase, which could weigh on both stocks and crypto; if the data come in weaker, rate-increase expectations could ease and give both markets some relief, unless the weakness raises worries about the economy.\n\n**What could be wrong:** today's rebound could hold if tensions ease, or further geopolitical news could push the S&P 500 into a close below its 200-day average; year-end trading is often thinner than usual, which can exaggerate moves."
+  },
+  {
    "id": "2026-12-28T00:45:09Z",
    "posted_at": "2026-12-28T00:45:09Z",
    "for_date": "2026-12-27",
@@ -128,5 +135,5 @@
  ],
  "events": {},
  "explanations": {},
- "updated_at": "2026-12-28T00:45:09Z"
+ "updated_at": "2026-12-29T00:09:14Z"
 }
