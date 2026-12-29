@@ -2,6 +2,35 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2026-12-29T17:21:52Z",
+   "posted_at": "2026-12-29T17:21:52Z",
+   "slot": "2026-12-29-am",
+   "title": "Influencer tracking for Tue, Dec 29, 2026 · AM",
+   "intro": "Morning creator check. Figures below come from Google AI Mode summaries, not transcripts, so every number is **NEEDS REVIEW**.",
+   "notes": [
+    {
+     "slug": "emperorbtc",
+     "name": "EmperorBTC",
+     "body": "- New masterclass episode: \"Support & Resistance Explained: How Ranges Really Form | How to Trade Crypto in 2027 (Ep. 3)\". **AI Mode summary, no transcript.**\n- Teaching episode, not a live call. AI Mode says he treats the market as an auction: a range is balance, a trend is imbalance, and time spent at a price matters more than one wick.\n- Rules it attributes to him: trade the edges only, long near the range low and short near the range high; do nothing in the mid-range. The stronger setup is a deviation (swing failure) that pushes outside the edge and reclaims back inside.\n- Target: the opposite edge of the range. Stop: beyond where a deviation would reach, or beyond the sweep low/high. Size by distance to the stop.\n- Range invalidation: a close outside the edge that spends time there and holds the old edge on a retest. The old low can then act as resistance.\n- Multi-timeframe filter: do not long a lower-timeframe range low if price is sitting under a higher-timeframe range high.\n- Chart examples in the summary, all NEEDS REVIEW: a ==$40k== to ==$51k== range with rejection near ==$50k==; an ==$85k== weekly-range-high trap; ==$48k== used only as a hypothetical."
+    },
+    {
+     "slug": "cryptocrewuniversity",
+     "name": "Crypto Crew University",
+     "body": "- New video: \"THIS RARE DEATH CROSS COULD SEND SHOCK WAVES WORLDWIDE\". **AI Mode summary, no transcript.**\n- AI Mode says Steve discusses an impending daily S&P 500 death cross (50-day moving average crossing below the 200-day), \"scheduled to happen in a few days... towards the end of this calendar year\" (NEEDS REVIEW).\n- It says he frames two histories: a surprise buy / V-shaped recovery, or a long bear market.\n- Entry idea attributed to him: \"buy at the death cross\", stop \"7%, 10, 12, 13% below your buy\" (NEEDS REVIEW). No dollar targets.\n- Confirmation he reportedly wants: a weekly stochastic RSI cross, then a two-week stochastic RSI cross (NEEDS REVIEW)."
+    },
+    {
+     "slug": "mangoresearch",
+     "name": "Mango Research",
+     "body": "- New short: \"Bitcoin’s $46.2K Support: Key to a 2027 Bull Run?\" **AI Mode summary, no transcript.**\n- AI Mode says Bitcoin must hold ==$46,230== (46.2K), described as the previous 2022 cycle high, to set up a 2027 bull-run reversal (NEEDS REVIEW).\n- No entry, stop, or upside target in the summary."
+    },
+    {
+     "slug": "jakeclaver",
+     "name": "Jake Claver",
+     "body": "- Finished stream: \"Jake Claver Live Q&A | XRP, Macro, Markets & More\". **AI Mode summary, no transcript.** Last night this stream could not be summarized.\n- AI Mode says he gave no traditional entries, stops, or chart invalidations, and called his price figures speculative opinions.\n- Figures it attributes to the stream, all NEEDS REVIEW: XRP ==$0.80== as a sale another creator posted; a move from ==$1.00== to ==$1.70== with liquidity above ==$1.70==; ==$3.84== as the 2017 peak; about ==$25== as an upper limit if demand were only XRP ETFs; ==$50== to ==$100== before native XRPL DeFi; a ==$100== vs ==$750== year-end bet reference.\n- Macro: USD/JPY \"162 almost 163\" (NEEDS REVIEW)."
+    }
+   ]
+  },
+  {
    "id": "2026-12-29T05:18:56Z",
    "posted_at": "2026-12-29T05:18:56Z",
    "slot": "2026-12-28-pm",
@@ -766,5 +795,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-29T05:18:56Z"
+ "updated_at": "2026-12-29T17:21:52Z"
 }
