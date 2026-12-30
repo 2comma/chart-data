@@ -1,9 +1,17 @@
 {
  "schema": "chart-l-social-emperorbtc-2027/1",
- "updated_at": "2026-12-22T21:14:39Z",
+ "updated_at": "2026-12-30T11:14:29Z",
  "series": "How to Trade Crypto in 2027",
  "note": "L's important notes from EmperorBTC's public YouTube series. Summaries only.",
  "items": [
+  {
+   "id": "ep03",
+   "episode": 3,
+   "published_at": "2026-12-29T14:00:00Z",
+   "title": "Support & Resistance Explained: How Ranges Really Form",
+   "url": "https://www.youtube.com/watch?v=0Hsn_emt0jo",
+   "body": "- **Core idea:** support and resistance mark where one side of the auction gave out. Resistance is where buyers quit paying up, and support is where sellers quit accepting less.\n- **Balance and imbalance:** markets mostly sit in balance, rotating inside a range. Imbalance is the trending move to a new fair value.\n- **Acceptance versus rejection:** acceptance means price moves into a new area and keeps trading there. Rejection means it pokes in and is pushed straight back. Time spent at a price counts for more than one wick.\n- **Key levels:** the high and low of a range where price spent real time and reversed more than once. A brief pause inside a trend is only a minor level, not something to build a trade on.\n- **Role reversal:** once a break is accepted, the broken edge often flips, so old resistance can act as support and an old range low as resistance.\n- **Repeated tests weaken a level:** every revisit uses up resting orders. The first bounce is usually the strongest, and by the ==3rd or 4th== test the level is more likely to give way.\n- **Drawing a range:** mark the first swing after a trend ends and the pullback that follows. Wait for price to rotate back to both sides before calling it a range, then mark the high, low and midpoint.\n- **Trade the edges:** the midpoint is near fair value and leaves no level to hide a stop behind, so he avoids opening trades there.\n- **Nested ranges:** a lower-timeframe trend may be a single swing inside a bigger range. Know which range you are trading, and give more weight to higher-timeframe edges.\n- **Deviation versus breakout:** a deviation leaves the range, fails to hold and returns inside, often heading for the opposite edge. A breakout closes outside, stays there and holds the old edge on a retest. Only the follow-through separates the two. After acceptance outside, the range is over.\n- **Stops:** place the stop past where a deviation could reach and size the position from that distance. His best range setups wait for a deviation or swing failure first.\n- **Teaching examples, not trade plans:** BTC balanced between ==40k== and ==51k==, with longs considered near the lows and shorts near the highs. In an earlier case near ==85k==, a rally that looked bullish on the 4H and daily turned out to be a weekly range-high deviation, which he admits caught him off guard.\n- Next in the series: fixed range volume profile, value areas and naked points of control."
+  },
   {
    "id": "ep02",
    "episode": 2,
