@@ -2,6 +2,20 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2026-12-30T17:30:43Z",
+   "posted_at": "2026-12-30T17:30:43Z",
+   "slot": "2026-12-30-am",
+   "title": "Influencer tracking for Wed, Dec 30, 2026 · AM",
+   "intro": "Morning creator check. Notes on what they said, not trade calls.",
+   "notes": [
+    {
+     "slug": "ikagi",
+     "name": "Ikagi Academy",
+     "body": "- Joe (@CryptoSays) posted: \"Extremely important Pivot for $INJ. I'd set an alarm for this one, just saying...\"\n- The attached weekly Binance INJ/USDT Ichimoku chart marks a vertical time line **Mon 03/01/27**, and two horizontal support labels ==4.160== and ==3.813==. Those two prices are chart labels, not numbers written in the post text.\n- In a reply he said pivots are inflection points in time, and the levels shown belong to the nearest support area to the price.\n- No direction, entry, stop or target was given."
+    }
+   ]
+  },
+  {
    "id": "2026-12-30T05:47:46Z",
    "posted_at": "2026-12-30T05:47:46Z",
    "slot": "2026-12-29-pm",
@@ -834,5 +848,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-30T05:47:47Z"
+ "updated_at": "2026-12-30T17:30:44Z"
 }
