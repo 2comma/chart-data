@@ -2,6 +2,45 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2026-12-30T05:47:46Z",
+   "posted_at": "2026-12-30T05:47:46Z",
+   "slot": "2026-12-29-pm",
+   "title": "Influencer tracking for Tue, Dec 29, 2026 · PM",
+   "intro": "Evening creator check. Notes on what they said, not trade calls.",
+   "notes": [
+    {
+     "slug": "emperorbtc",
+     "name": "EmperorBTC",
+     "body": "- **2027 Ep. 3**, support and resistance as an auction. A real transcript is now available.\n- Key levels are range edges. A short pause inside a trend is a **minor level**, and he would not build a trade around it.\n- **Repeated tests weaken a level**: the first bounce is typically the strongest, and by the 3rd or 4th test there is not much left.\n- Trade the edges. The middle is no man's land. A deviation is a failed break that comes back inside; a breakout is accepted outside.\n- Stop goes **beyond where a deviation would reach**, not on the edge. A+ range setups wait for the deviation or SFP.\n- Teaching example, not a plan: balance between ==40k== and ==51k== [14:28]. Near range lows he looks for longs, near range highs shorts, mid-range nothing. Rejection away from ==50K== [15:17].\n- ==85k== example: 4H and daily looked like a range-low long, but the weekly was a range-high deviation [16:09]."
+    },
+    {
+     "slug": "meetkevin",
+     "name": "Meet Kevin",
+     "body": "- QQQ: \"around ==675== on the queues to ==800== on the queues by May of 2027\" [7qgW9BN405U 15:41]. Stream repeats a target of ==800== on the Qs by May [numb06mVvls 99:34].\n- NVDA: June 6, 2024 top \"==$125== per share\"; says Nvidia \"just bottomed between ==120== and ==$125==\" [h1zSmPgH3Eg 01:37-01:45]. \"probably past bottom on Nvidia\" [26:20].\n- Terminal: course player planned inside the terminal app, with audio/video download, picture-in-picture, transcript, and segment jumps [numb06mVvls 35:25-35:46]. AI blueprints already filmed, \"a few weeks\" to put in the terminal app [33:32-33:41]. Lifetime access ends January 4. No on-screen demo."
+    },
+    {
+     "slug": "ikagi",
+     "name": "Ikagi Academy",
+     "body": "- BTC chopped between ==50k== and ==47k== since Christmas [00:26]. Inner support he was watching: ==48,400== [00:49].\n- Previous range ==47k== to ==43k== [01:46]. Pivot dates: 4H on the 30th at 11 p.m. Eastern, and the 31st on the 4H and 1H [01:56-02:19].\n- \"I don't want to see in any way Bitcoin trading below ==47k==\" if bulls are to keep momentum [02:34]. Below the cloud, he says ==43== to ==44== area, then ==40== and ==38k==, and possibly ==33k== [03:26-03:42].\n- Joe on X: likely flush to liquidate more longs \"around ==47300==\" (reply, 11:15 AM PT). ZEC: not completely bullish yet, trailing stop, hopes for the top of the WP range. No ZEC price given."
+    },
+    {
+     "slug": "asklivermore",
+     "name": "AskLivermore",
+     "body": "- Posted Wall Street's 2027 stock picks by bank. Relayed targets, not his own entries: Morgan Stanley MSFT ==$650==; Evercore Amazon ==$355==; Deutsche Bank S&P 500 ==9,000==; Citigroup United \"==61%== upside\"; Bank of America says semis could fall another ==10 to 15%== before bottoming.\n- Sheet: no new core or 10X buys, sells, or trims. Watchlist URL unchanged."
+    },
+    {
+     "slug": "bencowen",
+     "name": "Benjamin Cowen",
+     "body": "- **Social interest in Bitcoin is at historic lows.** Social risk \"currently at ==0.06==\" [02:01], repeated \"social risk today, ==0.06==\" [16:35]. He says he has never seen it this low back to 2016.\n- The gauge averages app-store rank, Google Trends, YouTube, and analyst follower counts. Low means apathy.\n- He says it makes less sense to call a parabolic rally until social interest makes higher lows and higher highs.\n- Low interest also makes fake breakouts above prior highs more common, and he says Bitcoin dominance tends to trend up, though it dropped recently.\n- Members-only \"Tuesday Update\" could not be reviewed."
+    },
+    {
+     "slug": "cryptocrewuniversity",
+     "name": "Crypto Crew University",
+     "body": "- Steve on X: \"The 1W has crossed up, but the 2W has not.\" The 1W bullish cross \"isn't confirmed until it crosses above the 20 level.\" Wait for confirmation."
+    }
+   ]
+  },
+  {
    "id": "2026-12-29T17:21:52Z",
    "posted_at": "2026-12-29T17:21:52Z",
    "slot": "2026-12-29-am",
@@ -795,5 +834,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-29T17:21:52Z"
+ "updated_at": "2026-12-30T05:47:47Z"
 }
