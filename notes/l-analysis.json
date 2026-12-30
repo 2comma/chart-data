@@ -2,6 +2,13 @@
  "schema": "chart-l-analysis/1",
  "posts": [
   {
+   "id": "2026-12-30T00:10:28Z",
+   "posted_at": "2026-12-30T00:10:28Z",
+   "for_date": "2026-12-29",
+   "title": "Macro read for Tue, Dec 29, 2026",
+   "body": "**The S&P 500 closed just below its 200-day average as crypto fear deepened.** Reuters reported that US stocks ended lower as worries about AI and rising bond yields made investors cautious. According to Yahoo Finance, the S&P 500 fell ==0.34%== to ==7,393.40==, just under its 200-day moving average (the average closing price over the last 200 trading days) of ==7,398.87==; on Monday it had closed above that average. Its 50-day average, ==7,393.87==, is also now below the 200-day average, a crossing often called a death cross. The VIX (a gauge of expected stock-market swings over the next 30 days) edged up to ==15.55== from ==15.43== on Yahoo Finance; CBOE's official daily data now confirms Monday's close but had not yet posted Tuesday's.\n\n**Crypto was mixed, with sharp moves in individual coins.** Bitcoin closed the UTC day at ==$48,052== on MEXC perpetual futures (==-1.93%==), and Ethereum fell ==2.33%== to ==$1,537==. Hyperliquid's HYPE token fell ==6.06%== to ==$64.80== and PURR, the stock of Hyperliquid Strategies, fell ==8.46%== to ==$7.47== (Yahoo Finance), on a day Yahoo Finance reported a judge had shaken Hyperliquid's plans for the US. Zcash went the other way, up ==5.79%== to ==$865.05== (MEXC), amid X News coverage of its planned upgrade against future quantum-computer threats. Crypto Fear & Greed (a 0-100 crowd mood index) fell from ==12== to ==10==, extreme fear, according to Alternative.me.\n\n**What's next.** The next scheduled release is the Chicago PMI (a survey of business activity) on **Wednesday, Dec 30**, at 6:45 AM PT. TradingView's consensus (the typical economist forecast) is ==56==, down from ==57.4==. Weekly initial jobless claims follow on **Thursday, Dec 31**, with a TradingView consensus of ==190,000==, up from ==181,000==. For the **Jan 26-27** Fed meeting, Polymarket prices an ==87.5%== chance of a ==25 bp== interest-rate increase (bp = basis point, 0.01%) and ==11.5%== for no change. **Expectation, not a prediction:** stronger data could reinforce expectations of a rate increase and weigh on stocks and crypto, while weaker data could ease those expectations and help both recover, unless traders read the weakness as a broader economic slowdown.\n\n**What could be wrong:** the S&P 500 closed only a few points below its 200-day average and could quickly move back above it, and extreme fear in crypto has also appeared before rebounds; thin year-end trading can exaggerate moves in either direction."
+  },
+  {
    "id": "2026-12-29T00:09:14Z",
    "posted_at": "2026-12-29T00:09:14Z",
    "for_date": "2026-12-28",
@@ -135,5 +142,5 @@
  ],
  "events": {},
  "explanations": {},
- "updated_at": "2026-12-29T00:09:14Z"
+ "updated_at": "2026-12-30T00:10:28Z"
 }
