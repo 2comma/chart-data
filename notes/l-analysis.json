@@ -2,6 +2,13 @@
  "schema": "chart-l-analysis/1",
  "posts": [
   {
+   "id": "2026-12-31T09:13:21Z",
+   "posted_at": "2026-12-31T09:13:21Z",
+   "for_date": "2026-12-30",
+   "title": "Macro read for Wed, Dec 30, 2026",
+   "body": "**Stocks slipped for a third straight day, and a regional business survey came in weaker than expected.** The Chicago PMI (a survey of business activity in the Chicago area, where a reading above 50 means growth) fell to ==53.9== from ==57.4==, below the ==56.4== estimate reported by CNBC. Reuters said stocks dropped as uncertainty about AI spending grew. According to Yahoo Finance, the S&P 500 fell ==0.84%== to ==7,331.44==, its second straight close below its 200-day moving average (the average closing price over the last 200 trading days) of ==7,402.03==. The VIX (a gauge of expected stock-market swings over the next 30 days) rose to ==16.82== from ==15.55== on CBOE's official data, still in a calm range.\n\n**Crypto bounced while gold miners sank.** Bitcoin closed the UTC day at ==$49,980== on MEXC perpetual futures (==+4.01%==), and Ethereum rose ==3.79%== to ==$1,595==. Zcash jumped ==12.63%== to ==$974.34== (MEXC), with X News tying the rally to its planned upgrade against future quantum-computer threats. Crypto Fear & Greed (a 0-100 crowd mood index) rose from ==10== to ==19==, still extreme fear, according to Alternative.me. GOLD, a gold-miner stock on the watchlist, fell ==5.97%== to ==$34.51== (Yahoo Finance) as X News reported the US dollar index at a two-year high near ==107== and gold prices dipping below ==$3,600== (Yahoo Finance).\n\n**What's next.** Weekly initial jobless claims (the number of people filing for unemployment benefits for the first time) are due on **Thursday, Dec 31**, at 5:30 AM PT; Helious lists a consensus (the typical economist forecast) of ==185,000==, while the prior reading was ==181,000==. For the **Jan 26-27** Fed meeting, Polymarket prices an ==88.5%== chance of a ==25 bp== interest-rate increase (bp = basis point, 0.01%) and ==11.5%== for no change. **Expectation, not a prediction:** weaker jobs data could ease expectations of a rate increase and help stocks and crypto, unless traders read it as a broader slowdown; stronger data could reinforce hike expectations and weigh on both.\n\n**What could be wrong:** the crypto bounce came on thin year-end trading and could fade quickly, and one soft regional survey does not settle the Fed outlook; a stronger jobs report or a firmer dollar could push stocks and crypto back down."
+  },
+  {
    "id": "2026-12-30T00:10:28Z",
    "posted_at": "2026-12-30T00:10:28Z",
    "for_date": "2026-12-29",
@@ -142,5 +149,5 @@
  ],
  "events": {},
  "explanations": {},
- "updated_at": "2026-12-30T00:10:28Z"
+ "updated_at": "2026-12-31T09:13:22Z"
 }
