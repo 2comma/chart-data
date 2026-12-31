@@ -2,6 +2,35 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2026-12-31T05:00:00Z",
+   "posted_at": "2026-12-31T05:00:00Z",
+   "slot": "2026-12-30-pm",
+   "title": "Influencer tracking for Wed, Dec 30, 2026 · PM",
+   "intro": "**Dec 30 PM creator check (late rerun).** Notes on what they said, not trade calls. ==BTC 50,792.63== and ==XRP 0.7594== on MEXC at 01:22 PT Dec 31.",
+   "notes": [
+    {
+     "slug": "jakeclaver",
+     "name": "Jake Claver",
+     "body": "- Live Q&A stream (Dec 30): said XRP is \"still very much\" on his thesis, but reaching \"three or four digits\" in the next 24 hours would take \"a miracle\" [00:01:55-00:02:18].\n- On his bet, he recalled the other side's range as \"somewhere between 2,00500 bucks\" (caption unclear, NEEDS REVIEW), halved to ==750== [00:03:07-00:03:13]. He still thinks a ==$10,000== XRP is \"quite possible in the next couple quarters\" [00:03:26-00:03:34].\n- Said he expects a gap up to ==50 or 100 bucks== for XRP, then stair-steps higher [00:46:16]. For FedNow going 24/7 on cross-border payments on Jan 4, he thinks \"they need somewhere between ==$50 and $100== XRP\" [00:52:24].\n- A viewer wrote that XRP is \"still under a dollar 77 cents\" [00:20:28]. No entry, stop or target was given."
+    },
+    {
+     "slug": "ikagi",
+     "name": "Ikagi Academy",
+     "body": "- Joe (@CryptoSays) on Bitcoin: the last trade of 2026 was the fifth successful trade since QUMO signaled a \"Confirmed Reversal\" at ==42K== two weeks ago. He thinks this is \"a good area for the price to breathe for a bit and close the year around ==$50K==\" [Dec 30, 4:46 PM PT].\n- He called Dec 30 a 1D Pivot day with a 100 Score from QUMO, with price holding the WP support flagged the prior Sunday [Dec 30, 2:24 PM PT].\n- On ZEC he said he sold at ==1500==, briefly shorted at ==1400== and closed at ==1300==, and that his original trade ran from ==20-30== to ==1400-1600== [Dec 30, 7:14-7:21 PM PT]. A post listed ==$40 - $200 - $600== as reached."
+    },
+    {
+     "slug": "cryptocrewuniversity",
+     "name": "Crypto Crew University",
+     "body": "- @CryptoCrewU posted that the S&P 500 is approaching its first daily Death Cross of 2026. After earlier ones, 2018, 2020 and 2025 had V-shaped recoveries, while 2007 and 2022 had prolonged bear markets. He will watch the Weekly and 2-Week Stoch RSI into 2027 [Dec 30, 5:51 PM PT]. No price level given."
+    },
+    {
+     "slug": "asklivermore",
+     "name": "AskLivermore",
+     "body": "- Posted that there is \"constant bad news\" every day, yet \"markets are holding up decently well,\" calling that \"a good first sign\" [Dec 30, 6:20 PM PT]. In a reply he said the QQQ down days are being absorbed \"for now\" [6:22 PM PT]. No levels."
+    }
+   ]
+  },
+  {
    "id": "2026-12-30T17:30:43Z",
    "posted_at": "2026-12-30T17:30:43Z",
    "slot": "2026-12-30-am",
@@ -848,5 +877,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-30T17:30:44Z"
+ "updated_at": "2026-12-31T09:23:07Z"
 }
