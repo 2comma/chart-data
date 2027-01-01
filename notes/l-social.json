@@ -2,6 +2,30 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2027-01-01T17:33:40Z",
+   "posted_at": "2027-01-01T17:33:40Z",
+   "slot": "2027-01-01-am",
+   "title": "Influencer tracking for Fri, Jan 1, 2027 · AM",
+   "intro": "**Jan 1 AM creator check.** Notes on what they publicly said, not trade calls. ==BTC 49,341.54== on MEXC at 09:32 PT.",
+   "notes": [
+    {
+     "slug": "mangoresearch",
+     "name": "Mango Research",
+     "body": "- \"Bitcoin's Monthly Stoch Just Flipped Bullish. The Last 2 Rallies Were Around 50%\": the level he had said Bitcoin needed to open 2027 above was around ==46,230== [01:03]. He called the 2027 open spectacular and what they wanted to see, and did not quote the open price.\n- He called ==46.2k== a critical support across the annual, quarterly, monthly, bi-weekly and weekly charts, and called this a buy-the-dip area [03:02]. No entry, stop or target.\n- He said the monthly stochastic bullish crossover, while price is under the monthly 21 EMA, has come before rallies toward that EMA. He put the monthly 21 EMA around ==72,000==, about 45% above price at the time he spoke [04:50-04:55].\n- He said a daily ascending triangle could still tap the diagonal near ==46.9k==, and that the higher-probability outcome is an upside breakout [06:02]. He also said monthly oscillators are still in the bearish control zone [03:58], and that crypto fear and greed is still at extreme fear."
+    },
+    {
+     "slug": "tradeiq",
+     "name": "TradeIQ",
+     "body": "- \"7 Most Profitable TradingView Indicators for 2027 (Backtested)\": he ranked seven of 74 indicators tested on the 4-hour chart across 21 markets from January 2021 to October 2026, default settings, entry on the next candle, stop at two times ATR, exit on the opposite signal, fees included.\n- His order, by profit per dollar lost: 7 Trend Duration Forecast (ChartPrime) about ==1.30==; 6 Trend Magic about ==1.27== with the 200 EMA; 5 Market Memory AI (his, free) about ==1.48==; 4 Smart Money breakout signals (AlgoAlpha) about ==1.61== with the 200 EMA; 3 Squeeze Momentum (LazyBear) about ==1.40==; 2 Trend Lines with Breaks (LuxAlgo) about ==1.53== with a volume filter; 1 Apex Levels (his paid indicator) about ==1.93==.\n- He said these systems win about ==21% to 34%== of trades, and each had at least 19 losing trades in a row on at least one market. He said the S&P was weak, and that all seven lost money on 16 US stocks and funds on the daily chart in 2026. He said Trend Lines with Breaks lost money in November and December after the test window."
+    },
+    {
+     "slug": "asklivermore",
+     "name": "AskLivermore",
+     "body": "- On X (Jan 1, 7:33 AM PT) he posted 2027 predictions: a choppy year, and a scary ==-10%== drop that he would treat as a buying opportunity if a violent sell-off happens. No ticker entry, stop or target.\n- He said inflation may settle around ==2.5% to 3%==, and earnings may grow ==5% to 8%== instead of the ==14%== he says Wall Street expects, which he thinks could mean sideways chop.\n- He said the dollar has a strong chance to weaken, which could help international stocks, commodities, emerging markets and gold. Themes he named as opportunities: luxury casual and hobbies, oil and gas / natural gas, healthcare, parts of AI, nuclear, cybersecurity, international stocks, and software. He warned about private credit as loans refinance at higher rates."
+    }
+   ]
+  },
+  {
    "id": "2027-01-01T05:20:09Z",
    "posted_at": "2027-01-01T05:20:09Z",
    "slot": "2026-12-31-pm",
@@ -925,5 +949,5 @@
    ]
   }
  ],
- "updated_at": "2027-01-01T05:20:09Z"
+ "updated_at": "2027-01-01T17:33:40Z"
 }
