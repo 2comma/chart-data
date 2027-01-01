@@ -2,6 +2,30 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2027-01-01T05:20:09Z",
+   "posted_at": "2027-01-01T05:20:09Z",
+   "slot": "2026-12-31-pm",
+   "title": "Influencer tracking for Thu, Dec 31, 2026 · PM",
+   "intro": "**Dec 31 PM creator check.** Notes on what they publicly said, not trade calls. ==BTC 49,152.06== on MEXC at 21:19 PT. Meet Kevin and Ben Cowen items below are from Google AI Mode summaries, no transcript, so those figures are NEEDS REVIEW.",
+   "notes": [
+    {
+     "slug": "meetkevin",
+     "name": "Meet Kevin",
+     "body": "- \"why i just SOLD stock\" (AI Mode summary, no transcript): he said he sold his whole pre-IPO Anthropic perpetual position. Entry about ==$96== and exit about ==$151== (NEEDS REVIEW) [0:10, 7:22, 7:52]. He described Anthropic near ==$144==, down about 7% that day (NEEDS REVIEW). No stop. He preferred AI infrastructure names such as Broadcom, Nvidia, AMD, Marvell and Lumentum, without price targets.\n- \"ah crap\" (AI Mode summary, no transcript): no entry or stop. He talked about QQQ getting back above ==675== in 2027 (NEEDS REVIEW) [5:50]. QQQ was ==662.52== on Yahoo at the check. He also cited the 10-year yield near ==5.18%==, toward a prior high call of ==5.27%== (NEEDS REVIEW).\n- Stream \"The Trump Rug Pull is Back.\" (retry; AI Mode summary, no transcript): same Anthropic sale, entry about ==$96== and limit sell about ==$151== (NEEDS REVIEW). Summary also gives Fibonacci support ==$141.10== and a next line at ==$115== (NEEDS REVIEW) [1:41:24, 1:39:44], plus QQQ above ==675== (NEEDS REVIEW). Reinvest Terminal talk was the lifetime-access deadline after January 4, already noted earlier. No new terminal demo."
+    },
+    {
+     "slug": "bencowen",
+     "name": "Benjamin Cowen",
+     "body": "- \"Reflections on 2026\" (AI Mode summary, no transcript): he reviewed 2026 and said he was too sure Bitcoin would keep making lower highs. The summary says a drop back below ==$83,000== marked the September break above the May high as a fakeout (NEEDS REVIEW) [03:58], and names ==$57,000== as a plausible summer low (NEEDS REVIEW) [02:41]. It says he expects Bitcoin versus gold to reach range lows sometime in 2027, and that DXY was aimed at ==106 to 107== by year-end (NEEDS REVIEW) [11:35]. Yahoo DXY was ==107.447== at the check. No entry, stop, or whale-score reading in the summary.\n- Short \"What if it plays out like it always does?\" title only."
+    },
+    {
+     "slug": "ikagi",
+     "name": "Ikagi Academy",
+     "body": "- Joe (@CryptoSays) on X: \"The main level is and has been the same for weeks ==51100==... The 4H \\\"broke\\\" the level, but there was not confirmation.\" [Dec 31, 11:15 AM PT]. He said his important confirmations are 1D and 1W, while 1H and 4H are his scalps [11:16 AM PT].\n- First chart of 2027: Bitcoin \"sitting at a major WP Support, on a 1Y WP Pivot.\" The posted 12-month chart shows a horizontal line labeled ==44,160.00==. He did not write that number in the post text, and he gave no entry, stop or target.\n- Another post said breakout traders were liquidated and that exposure belongs at the max R:R levels. The attached 1-hour chart labels a band from ==50,715.36== to ==52,500.00== and lower lines at ==48,300.00== and ==47,500.00==. Those labels are on the chart, not in the post text."
+    }
+   ]
+  },
+  {
    "id": "2026-12-31T18:04:44Z",
    "posted_at": "2026-12-31T18:04:44Z",
    "slot": "2026-12-31-am",
@@ -901,5 +925,5 @@
    ]
   }
  ],
- "updated_at": "2026-12-31T18:04:45Z"
+ "updated_at": "2027-01-01T05:20:09Z"
 }
