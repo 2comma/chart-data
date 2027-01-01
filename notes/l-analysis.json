@@ -2,6 +2,13 @@
  "schema": "chart-l-analysis/1",
  "posts": [
   {
+   "id": "2027-01-01T00:13:24Z",
+   "posted_at": "2027-01-01T00:13:24Z",
+   "for_date": "2026-12-31",
+   "title": "Macro read for Thu, Dec 31, 2026",
+   "body": "**Stocks ended 2026 with another decline, while crypto coins moved in different directions.** The S&P 500 fell ==0.90%== to ==7,265.61== on TradingView, its third straight close below its 200-day moving average (the average closing price over the last 200 trading days) of ==7,404.78==. Yahoo Finance attributed the stock decline to rising oil prices and copper tariffs, and Reuters reported a fourth straight down day. The VIX (a gauge of expected stock-market swings over the next 30 days) rose to ==17.69== from ==16.82== on Yahoo Finance. Bitcoin reached ==$51,723== during the day after Bloomberg reported signs of agreement on a proposed security upgrade, then gave back the gains and closed the UTC day at ==$49,360== on MEXC perpetual futures (==-1.24%==). PEPE fell ==6.51%==, while HYPE rose ==5.77%== and Zcash rose ==3.87%== to ==$1,012.08== (all MEXC). X News tied Zcash's rise to its planned upgrade against future quantum-computer threats. Crypto Fear & Greed (a 0-100 crowd mood index) stayed at ==19==, extreme fear, according to Alternative.me.\n\n**What's next.** US stock markets are closed on **Friday, Jan 1** for New Year's Day and reopen **Monday, Jan 4**. The next major report is the ISM manufacturing PMI (a survey of factory activity, where a reading above 50 means growth) on **Tuesday, Jan 5**, at 7:00 AM PT; Helious lists a consensus (the typical economist forecast) of ==55.1==, compared with the previous ==55.4==. The December jobs report follows on **Friday, Jan 8**, at 5:30 AM PT, according to the Bureau of Labor Statistics. For the **Jan 26-27** Fed meeting, Polymarket prices a ==90.5%== chance of a ==25 bp== interest-rate increase (bp = basis point, 0.01%), up from ==88.5%== early on Dec 31 PT, and ==8.5%== for no change. **Expectation, not a call:** hotter economic data could reinforce expectations of a rate increase and weigh on stocks and crypto; cooler data could reduce those expectations and help both, unless traders read it as a broader slowdown.\n\n**What could be wrong:** holiday trading is thin, so the split between individual crypto coins and Bitcoin's reversal could fade once normal trading resumes."
+  },
+  {
    "id": "2026-12-31T09:13:21Z",
    "posted_at": "2026-12-31T09:13:21Z",
    "for_date": "2026-12-30",
@@ -149,5 +156,5 @@
  ],
  "events": {},
  "explanations": {},
- "updated_at": "2026-12-31T09:13:22Z"
+ "updated_at": "2027-01-01T00:13:25Z"
 }
