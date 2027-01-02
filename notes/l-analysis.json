@@ -2,6 +2,13 @@
  "schema": "chart-l-analysis/1",
  "posts": [
   {
+   "id": "2027-01-02T00:38:23Z",
+   "posted_at": "2027-01-02T00:38:23Z",
+   "for_date": "2027-01-01",
+   "title": "Macro read for Fri, Jan 1, 2027",
+   "body": "**Crypto started 2027 with a broad sell-off while US stock markets were closed for New Year's Day.** Bitcoin closed the UTC day at ==$47,381== on Binance, down ==4.05%== from ==$49,383==, after failing to hold the Dec 31 bounce. The whole crypto market fell ==6.43%== over 24 hours (CoinGecko), so coins other than Bitcoin fell harder; on MEXC, Ether lost ==3.11%== and PEPE ==6.19%==. **No single news driver was confirmed**, and holiday trading was thin: Bitcoin's trading volume over the last 24 hours was ==40%== lower than the 24 hours before (Binance). The VIX (a gauge of expected stock swings) last closed at ==17.69== on Dec 31 and did not update because stocks didn't trade.\n\n**Mood is back to extreme fear and momentum is weak.** Crypto Fear & Greed (a 0-100 crowd mood score) dropped to ==12== from ==19== (Alternative.me), and CNN's stock-market Fear & Greed sits at ==41==, fear. Bitcoin's daily RSI (a 0-100 momentum gauge; under 30 means heavily sold) is ==42.9==, and the 4-hour RSI is ==35.6==. Funding on Bitcoin perpetual futures is slightly negative at ==-0.0050%==, meaning traders betting on a drop are paying those betting on a rise. **One steadier sign:** about ==6,424 BTC== more left exchanges than arrived on Dec 31 (Coin Metrics, preliminary), which usually means coins moving to storage rather than to sell. Stablecoin supply (dollar-pegged coins waiting on the sidelines) is ==$278.1B==, down ==0.86%== over 30 days (DefiLlama), so fresh buying money isn't growing.\n\n**What's next.** US markets reopen **Monday, Jan 4**. The ISM manufacturing survey (above 50 means factories are growing) comes **Tuesday, Jan 5** at 7:00 AM PT, with a consensus (typical economist forecast) of ==55.0== vs ==55.4== last time (TradingView). The December jobs report (NFP) is **Friday, Jan 8** at 5:30 AM PT: consensus ==+67k== jobs after ==-6k== in November, and unemployment ==4.1%== from ==4.0%==. December CPI (consumer inflation) follows **Wednesday, Jan 13** and PPI (wholesale prices) **Thursday, Jan 14**; TradingView has no consensus for either yet, though Polymarket's most likely CPI outcome is ==0.0%== for the month (==39.5%== odds). For the **Jan 26-27** Fed meeting, Polymarket prices a ==91.5%== chance of a ==25 bp== rate hike (bp = basis point, 0.01%), up from ==90.5%== a day earlier. **Expectation, not a call:** a strong jobs report would back the hike bets and could keep pressure on stocks and crypto; a weak one could ease hike bets, unless traders read it as a slowdown.\n\n**What could be wrong:** holiday-thin volume can exaggerate moves in both directions, so Jan 1 may say little about the trend once full trading resumes Monday; and coins leaving exchanges can reflect custody shuffles, not long-term buyers."
+  },
+  {
    "id": "2027-01-01T00:13:24Z",
    "posted_at": "2027-01-01T00:13:24Z",
    "for_date": "2026-12-31",
@@ -156,5 +163,5 @@
  ],
  "events": {},
  "explanations": {},
- "updated_at": "2027-01-01T00:13:25Z"
+ "updated_at": "2027-01-02T00:38:23Z"
 }
