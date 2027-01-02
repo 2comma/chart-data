@@ -2,6 +2,30 @@
  "schema": "chart-l-social/1",
  "posts": [
   {
+   "id": "2027-01-02T05:41:33Z",
+   "posted_at": "2027-01-02T05:41:33Z",
+   "slot": "2027-01-01-pm",
+   "title": "Influencer tracking for Fri, Jan 1, 2027 · PM",
+   "intro": "Evening check. ==BTC 46,814== on MEXC at 21:40 PT.",
+   "notes": [
+    {
+     "slug": "meetkevin",
+     "name": "Meet Kevin",
+     "body": "- Says the **Reinvest Terminal has launched** on the web at reinvestterminal.com. Google Play is out; the Apple app was submitted and is still waiting [17:15].\n- **Lifetime access ends on the fourth.** After that he expects a monthly or annual plan, \"probably\" annual, and says they will decide on the fifth. He calls this **V1** [17:44].\n- Shows a **wire feed** of timed breaking headlines inside the terminal [25:50].\n- Macro levels he stated, not a trade plan: the **10-year** rose to ==5.21== on Thursday; **Brent** went up to ==$90.33== and **WTI** closed at ==80.87== [24:06]. Oil stress could push oil toward ==$110== and the 10-year back toward ==5.27–5.3==, which he calls a prior ceiling [24:34].\n- On Bitcoin he says it dipped when the strikes started and some of that already recovered. He does not name a BTC price [29:11].\n- The earlier stream covers the same launch and the same macro figures. That stream is an AI Mode summary, no transcript."
+    },
+    {
+     "slug": "ikagi",
+     "name": "Ikagi Academy",
+     "body": "- Joe (@CryptoSays) says he **shorted Bitcoin** at \"==51100K==\", which he calls the WP resistance. He also says he shorted ==51K== as a strategic hedge while expecting support at levels he does not name.\n- **If price stays above that Kumo**, he says bears are likely to get wiped. He calls the tape choppy and says that means low risk and patience.\n- He quotes his earlier post: they want to break ==51K== and do not want to lose ==47K==.\n- A QUMO \"THE BELL\" screen he posted reads **imminent reversal**, local high forming. The screen says the highest point since the call was ==51,657== on Dec 31."
+    },
+    {
+     "slug": "cryptocrewuniversity",
+     "name": "Crypto Crew University",
+     "body": "- Steve says the **S&P 500** 2-week **Stoch RSI** has crossed to the upside and is emerging above ==20==, after his recent daily Death Cross post.\n- He says **confirmation is key**, and that a confirmed bullish cross could strengthen the case for a recovery in stocks and crypto. No price level."
+    }
+   ]
+  },
+  {
    "id": "2027-01-01T17:33:40Z",
    "posted_at": "2027-01-01T17:33:40Z",
    "slot": "2027-01-01-am",
@@ -949,5 +973,5 @@
    ]
   }
  ],
- "updated_at": "2027-01-01T17:33:40Z"
+ "updated_at": "2027-01-02T05:41:34Z"
 }
